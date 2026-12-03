@@ -158,5 +158,15 @@
 "name": "i32",
 "prompt": "Graphic novel comic illustration, full color, muted olive, rust and steel-grey WW2 palette, bold ink outlines, subtle halftone texture, cinematic lighting, wide 16:9 full-bleed composition with no border, strong foreground and distant background for depth, historically accurate 1944 equipment, no text, no letters, no banners, no signs, no flags. Soviet machine gunners with a wheeled Maxim machine gun firing from a hedgerow, smoke, summer",
 "seed": 42
+},
+{
+"name": "i33",
+"seed": 77,
+"prompt": "Graphic novel comic illustration, full color, muted olive, rust and steel-grey WW2 palette, bold ink outlines, subtle halftone texture, cinematic lighting, wide 16:9 full-bleed composition with no border, strong foreground and distant background for depth, historically accurate 1944 equipment, no text, no letters, no banners, no signs, no flags. German Wehrmacht soldiers in grey uniforms and helmets retreating along a dusty country road with horse-drawn wagons, burning wrecks and black smoke behind them, summer 1944"
+},
+{
+"name": "i34",
+"seed": 78,
+"prompt": "Graphic novel comic illustration, full color, muted olive, rust and steel-grey WW2 palette, bold ink outlines, subtle halftone texture, cinematic lighting, wide 16:9 full-bleed composition with no border, strong foreground and distant background for depth, historically accurate 1944 equipment, no text, no letters, no banners, no signs, no flags. German soldiers in grey uniforms firing a small towed anti-tank gun from the edge of a pine forest, muzzle flash, smoke, shell casings, summer"
 }
 ]

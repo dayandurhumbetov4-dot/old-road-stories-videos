@@ -1,0 +1,6 @@
+clips/
+dl/
+img_pol/
+aud/*.wav
+seq_old.json
+*.log

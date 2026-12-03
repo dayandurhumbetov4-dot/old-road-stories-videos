@@ -1,0 +1,704 @@
+[
+{
+"kind": "img",
+"arg": [
+"i01"
+],
+"dur": 9.251,
+"p": 0,
+"j": 0,
+"out": "clips/c00_0.mp4"
+},
+{
+"kind": "title",
+"arg": [
+"OPERATION BAGRATION",
+"DAY BY DAY \u00b7 1944"
+],
+"dur": 4.0,
+"p": 0,
+"j": 1,
+"out": "clips/c00_1.mp4",
+"url": "card.html?k=title&n=OPERATION+BAGRATION&l=DAY+BY+DAY+%C2%B7+1944"
+},
+{
+"kind": "img",
+"arg": [
+"i29"
+],
+"dur": 9.251,
+"p": 0,
+"j": 2,
+"out": "clips/c00_2.mp4"
+},
+{
+"kind": "map",
+"arg": [
+"overview"
+],
+"dur": 22.395,
+"p": 1,
+"j": 0,
+"out": "clips/c01_0.mp4",
+"url": "map.html?s=overview&d=22.395"
+},
+{
+"kind": "map",
+"arg": [
+"armies"
+],
+"dur": 21.331,
+"p": 2,
+"j": 0,
+"out": "clips/c02_0.mp4",
+"url": "map.html?s=armies&d=21.331"
+},
+{
+"kind": "stat",
+"arg": [
+"500,000",
+"GERMAN SOLDIERS IN THE FRONT LINE",
+"ARMY GROUP CENTER \u00b7 JUNE 1944"
+],
+"dur": 4.5,
+"p": 3,
+"j": 0,
+"out": "clips/c03_0.mp4",
+"url": "card.html?k=stat&n=500%2C000&l=GERMAN+SOLDIERS+IN+THE+FRONT+LINE&s=ARMY+GROUP+CENTER+%C2%B7+JUNE+1944"
+},
+{
+"kind": "map",
+"arg": [
+"balance"
+],
+"dur": 12.513,
+"p": 3,
+"j": 1,
+"out": "clips/c03_1.mp4",
+"url": "map.html?s=balance&d=12.513"
+},
+{
+"kind": "img",
+"arg": [
+"i05"
+],
+"dur": 5.0,
+"p": 3,
+"j": 2,
+"out": "clips/c03_2.mp4"
+},
+{
+"kind": "map",
+"arg": [
+"fortress"
+],
+"dur": 12.229,
+"p": 4,
+"j": 0,
+"out": "clips/c04_0.mp4",
+"url": "map.html?s=fortress&d=12.229"
+},
+{
+"kind": "img",
+"arg": [
+"i27"
+],
+"dur": 5.0,
+"p": 4,
+"j": 1,
+"out": "clips/c04_1.mp4"
+},
+{
+"kind": "map",
+"arg": [
+"fronts"
+],
+"dur": 25.019,
+"p": 5,
+"j": 0,
+"out": "clips/c05_0.mp4",
+"url": "map.html?s=fronts&d=25.019"
+},
+{
+"kind": "img",
+"arg": [
+"i13"
+],
+"dur": 5.0,
+"p": 5,
+"j": 1,
+"out": "clips/c05_1.mp4"
+},
+{
+"kind": "stat",
+"arg": [
+"1.6 MILLION",
+"SOVIET SOLDIERS",
+"SOVIET FIGURES"
+],
+"dur": 4.5,
+"p": 6,
+"j": 0,
+"out": "clips/c06_0.mp4",
+"url": "card.html?k=stat&n=1.6+MILLION&l=SOVIET+SOLDIERS&s=SOVIET+FIGURES"
+},
+{
+"kind": "stat",
+"arg": [
+"5,000+",
+"TANKS AND SELF-PROPELLED GUNS",
+""
+],
+"dur": 4.5,
+"p": 6,
+"j": 1,
+"out": "clips/c06_1.mp4",
+"url": "card.html?k=stat&n=5%2C000%2B&l=TANKS+AND+SELF-PROPELLED+GUNS&s="
+},
+{
+"kind": "img",
+"arg": [
+"i01b"
+],
+"dur": 6.079,
+"p": 6,
+"j": 2,
+"out": "clips/c06_2.mp4"
+},
+{
+"kind": "img",
+"arg": [
+"i02"
+],
+"dur": 6.079,
+"p": 6,
+"j": 3,
+"out": "clips/c06_3.mp4"
+},
+{
+"kind": "img",
+"arg": [
+"i03"
+],
+"dur": 5.0,
+"p": 7,
+"j": 0,
+"out": "clips/c07_0.mp4"
+},
+{
+"kind": "map",
+"arg": [
+"partisans"
+],
+"dur": 13.059,
+"p": 7,
+"j": 1,
+"out": "clips/c07_1.mp4",
+"url": "map.html?s=partisans&d=13.059"
+},
+{
+"kind": "img",
+"arg": [
+"i04"
+],
+"dur": 5.0,
+"p": 7,
+"j": 2,
+"out": "clips/c07_2.mp4"
+},
+{
+"kind": "img",
+"arg": [
+"i26"
+],
+"dur": 5.0,
+"p": 8,
+"j": 0,
+"out": "clips/c08_0.mp4"
+},
+{
+"kind": "map",
+"arg": [
+"deception"
+],
+"dur": 17.157,
+"p": 8,
+"j": 1,
+"out": "clips/c08_1.mp4",
+"url": "map.html?s=deception&d=17.157"
+},
+{
+"kind": "map",
+"arg": [
+"day1"
+],
+"dur": 13.728,
+"p": 9,
+"j": 0,
+"out": "clips/c09_0.mp4",
+"url": "map.html?s=day1&d=13.728"
+},
+{
+"kind": "img",
+"arg": [
+"i28"
+],
+"dur": 5.0,
+"p": 9,
+"j": 1,
+"out": "clips/c09_1.mp4"
+},
+{
+"kind": "map",
+"arg": [
+"vitebsk"
+],
+"dur": 18.534,
+"p": 10,
+"j": 0,
+"out": "clips/c10_0.mp4",
+"url": "map.html?s=vitebsk&d=18.534"
+},
+{
+"kind": "map",
+"arg": [
+"vitebsk2"
+],
+"dur": 14.218,
+"p": 11,
+"j": 0,
+"out": "clips/c11_0.mp4",
+"url": "map.html?s=vitebsk2&d=14.218"
+},
+{
+"kind": "img",
+"arg": [
+"i08"
+],
+"dur": 5.0,
+"p": 11,
+"j": 1,
+"out": "clips/c11_1.mp4"
+},
+{
+"kind": "img",
+"arg": [
+"i06"
+],
+"dur": 5.0,
+"p": 12,
+"j": 0,
+"out": "clips/c12_0.mp4"
+},
+{
+"kind": "img",
+"arg": [
+"i07"
+],
+"dur": 5.0,
+"p": 12,
+"j": 1,
+"out": "clips/c12_1.mp4"
+},
+{
+"kind": "map",
+"arg": [
+"marsh"
+],
+"dur": 11.902,
+"p": 12,
+"j": 2,
+"out": "clips/c12_2.mp4",
+"url": "map.html?s=marsh&d=11.902"
+},
+{
+"kind": "map",
+"arg": [
+"bobruisk"
+],
+"dur": 15.456,
+"p": 13,
+"j": 0,
+"out": "clips/c13_0.mp4",
+"url": "map.html?s=bobruisk&d=15.456"
+},
+{
+"kind": "img",
+"arg": [
+"i17"
+],
+"dur": 5.0,
+"p": 13,
+"j": 1,
+"out": "clips/c13_1.mp4"
+},
+{
+"kind": "map",
+"arg": [
+"mogilev"
+],
+"dur": 18.373,
+"p": 14,
+"j": 0,
+"out": "clips/c14_0.mp4",
+"url": "map.html?s=mogilev&d=18.373"
+},
+{
+"kind": "img",
+"arg": [
+"i33"
+],
+"dur": 5.0,
+"p": 14,
+"j": 1,
+"out": "clips/c14_1.mp4"
+},
+{
+"kind": "img",
+"arg": [
+"i10"
+],
+"dur": 5.518,
+"p": 15,
+"j": 0,
+"out": "clips/c15_0.mp4"
+},
+{
+"kind": "title",
+"arg": [
+"JUNE 28, 1944",
+"BUSCH OUT \u00b7 MODEL IN"
+],
+"dur": 4.0,
+"p": 15,
+"j": 1,
+"out": "clips/c15_1.mp4",
+"url": "card.html?k=title&n=JUNE+28%2C+1944&l=BUSCH+OUT+%C2%B7+MODEL+IN"
+},
+{
+"kind": "img",
+"arg": [
+"i14"
+],
+"dur": 5.518,
+"p": 15,
+"j": 2,
+"out": "clips/c15_2.mp4"
+},
+{
+"kind": "map",
+"arg": [
+"minsk"
+],
+"dur": 16.178,
+"p": 16,
+"j": 0,
+"out": "clips/c16_0.mp4",
+"url": "map.html?s=minsk&d=16.178"
+},
+{
+"kind": "img",
+"arg": [
+"i16"
+],
+"dur": 5.0,
+"p": 16,
+"j": 1,
+"out": "clips/c16_1.mp4"
+},
+{
+"kind": "map",
+"arg": [
+"pocket"
+],
+"dur": 17.246,
+"p": 17,
+"j": 0,
+"out": "clips/c17_0.mp4",
+"url": "map.html?s=pocket&d=17.246"
+},
+{
+"kind": "img",
+"arg": [
+"i12"
+],
+"dur": 5.0,
+"p": 17,
+"j": 1,
+"out": "clips/c17_1.mp4"
+},
+{
+"kind": "stat",
+"arg": [
+"25\u201328",
+"GERMAN DIVISIONS DESTROYED",
+"IN JUST OVER TWO WEEKS"
+],
+"dur": 4.5,
+"p": 18,
+"j": 0,
+"out": "clips/c18_0.mp4",
+"url": "card.html?k=stat&n=25%E2%80%9328&l=GERMAN+DIVISIONS+DESTROYED&s=IN+JUST+OVER+TWO+WEEKS"
+},
+{
+"kind": "stat",
+"arg": [
+"~400 KM",
+"GAP TORN IN THE GERMAN FRONT",
+""
+],
+"dur": 4.5,
+"p": 18,
+"j": 1,
+"out": "clips/c18_1.mp4",
+"url": "card.html?k=stat&n=~400+KM&l=GAP+TORN+IN+THE+GERMAN+FRONT&s="
+},
+{
+"kind": "img",
+"arg": [
+"i29b"
+],
+"dur": 7.821,
+"p": 18,
+"j": 2,
+"out": "clips/c18_2.mp4"
+},
+{
+"kind": "img",
+"arg": [
+"i20"
+],
+"dur": 5.0,
+"p": 19,
+"j": 0,
+"out": "clips/c19_0.mp4"
+},
+{
+"kind": "map",
+"arg": [
+"deep"
+],
+"dur": 14.893,
+"p": 19,
+"j": 1,
+"out": "clips/c19_1.mp4",
+"url": "map.html?s=deep&d=14.893"
+},
+{
+"kind": "img",
+"arg": [
+"i32"
+],
+"dur": 5.0,
+"p": 19,
+"j": 2,
+"out": "clips/c19_2.mp4"
+},
+{
+"kind": "map",
+"arg": [
+"gap"
+],
+"dur": 20.774,
+"p": 20,
+"j": 0,
+"out": "clips/c20_0.mp4",
+"url": "map.html?s=gap&d=20.774"
+},
+{
+"kind": "img",
+"arg": [
+"i18"
+],
+"dur": 8.713,
+"p": 21,
+"j": 0,
+"out": "clips/c21_0.mp4"
+},
+{
+"kind": "stat",
+"arg": [
+"57,000",
+"GERMAN PRISONERS MARCHED THROUGH MOSCOW",
+"JULY 17, 1944"
+],
+"dur": 4.5,
+"p": 21,
+"j": 1,
+"out": "clips/c21_1.mp4",
+"url": "card.html?k=stat&n=57%2C000&l=GERMAN+PRISONERS+MARCHED+THROUGH+MOSCOW&s=JULY+17%2C+1944"
+},
+{
+"kind": "img",
+"arg": [
+"i11"
+],
+"dur": 8.713,
+"p": 21,
+"j": 2,
+"out": "clips/c21_2.mp4"
+},
+{
+"kind": "map",
+"arg": [
+"south"
+],
+"dur": 15.195,
+"p": 22,
+"j": 0,
+"out": "clips/c22_0.mp4",
+"url": "map.html?s=south&d=15.195"
+},
+{
+"kind": "img",
+"arg": [
+"i19"
+],
+"dur": 5.0,
+"p": 22,
+"j": 1,
+"out": "clips/c22_1.mp4"
+},
+{
+"kind": "map",
+"arg": [
+"north"
+],
+"dur": 17.674,
+"p": 23,
+"j": 0,
+"out": "clips/c23_0.mp4",
+"url": "map.html?s=north&d=17.674"
+},
+{
+"kind": "map",
+"arg": [
+"vistula"
+],
+"dur": 11.864,
+"p": 24,
+"j": 0,
+"out": "clips/c24_0.mp4",
+"url": "map.html?s=vistula&d=11.864"
+},
+{
+"kind": "img",
+"arg": [
+"i24"
+],
+"dur": 5.0,
+"p": 24,
+"j": 1,
+"out": "clips/c24_1.mp4"
+},
+{
+"kind": "img",
+"arg": [
+"i34"
+],
+"dur": 5.0,
+"p": 25,
+"j": 0,
+"out": "clips/c25_0.mp4"
+},
+{
+"kind": "map",
+"arg": [
+"halt"
+],
+"dur": 16.886,
+"p": 25,
+"j": 1,
+"out": "clips/c25_1.mp4",
+"url": "map.html?s=halt&d=16.886"
+},
+{
+"kind": "stat",
+"arg": [
+"~180,000",
+"SOVIET KILLED AND MISSING",
+"SOVIET RECORDS"
+],
+"dur": 4.5,
+"p": 26,
+"j": 0,
+"out": "clips/c26_0.mp4",
+"url": "card.html?k=stat&n=~180%2C000&l=SOVIET+KILLED+AND+MISSING&s=SOVIET+RECORDS"
+},
+{
+"kind": "stat",
+"arg": [
+"~590,000",
+"SOVIET WOUNDED AND SICK",
+""
+],
+"dur": 4.5,
+"p": 26,
+"j": 1,
+"out": "clips/c26_1.mp4",
+"url": "card.html?k=stat&n=~590%2C000&l=SOVIET+WOUNDED+AND+SICK&s="
+},
+{
+"kind": "stat",
+"arg": [
+"~400,000",
+"GERMAN LOSSES",
+"ESTIMATES VARY"
+],
+"dur": 4.5,
+"p": 26,
+"j": 2,
+"out": "clips/c26_2.mp4",
+"url": "card.html?k=stat&n=~400%2C000&l=GERMAN+LOSSES&s=ESTIMATES+VARY"
+},
+{
+"kind": "img",
+"arg": [
+"i21"
+],
+"dur": 12.049,
+"p": 26,
+"j": 3,
+"out": "clips/c26_3.mp4"
+},
+{
+"kind": "map",
+"arg": [
+"summary"
+],
+"dur": 19.384,
+"p": 27,
+"j": 0,
+"out": "clips/c27_0.mp4",
+"url": "map.html?s=summary&d=19.384"
+},
+{
+"kind": "img",
+"arg": [
+"i23"
+],
+"dur": 5.0,
+"p": 28,
+"j": 0,
+"out": "clips/c28_0.mp4"
+},
+{
+"kind": "map",
+"arg": [
+"belarus"
+],
+"dur": 10.243,
+"p": 28,
+"j": 1,
+"out": "clips/c28_1.mp4",
+"url": "map.html?s=belarus&d=10.243"
+},
+{
+"kind": "end",
+"dur": 14.327999999999975,
+"p": 29,
+"j": 0,
+"out": "clips/c29_0.mp4",
+"url": "card.html?k=title&n=FRONTLINE+DAYS&l=SUBSCRIBE+FOR+MORE+BATTLES%2C+DAY+BY+DAY"
+}
+]

@@ -1,0 +1,36 @@
+I=lambda n:('img',n)
+S=lambda n,l,s='':('stat',n,l,s)
+T=lambda t,s='':('title',t,s)
+M=lambda m:('map',m)
+P={
+0:[I('i01'),T('OPERATION BAGRATION','DAY BY DAY · 1944'),I('i29')],
+1:[M('overview')],
+2:[M('armies')],
+3:[S('500,000','GERMAN SOLDIERS IN THE FRONT LINE','ARMY GROUP CENTER · JUNE 1944'),M('balance'),I('i05')],
+4:[M('fortress'),I('i27')],
+5:[M('fronts'),I('i13')],
+6:[S('1.6 MILLION','SOVIET SOLDIERS','SOVIET FIGURES'),S('5,000+','TANKS AND SELF-PROPELLED GUNS'),I('i01b'),I('i02')],
+7:[I('i03'),M('partisans'),I('i04')],
+8:[I('i26'),M('deception')],
+9:[M('day1'),I('i28')],
+10:[M('vitebsk')],
+11:[M('vitebsk2'),I('i08')],
+12:[I('i06'),I('i07'),M('marsh')],
+13:[M('bobruisk'),I('i17')],
+14:[M('mogilev'),I('i33')],
+15:[I('i10'),T('JUNE 28, 1944','BUSCH OUT · MODEL IN'),I('i14')],
+16:[M('minsk'),I('i16')],
+17:[M('pocket'),I('i12')],
+18:[S('25–28','GERMAN DIVISIONS DESTROYED','IN JUST OVER TWO WEEKS'),S('~400 KM','GAP TORN IN THE GERMAN FRONT'),I('i29b')],
+19:[I('i20'),M('deep'),I('i32')],
+20:[M('gap')],
+21:[I('i18'),S('57,000','GERMAN PRISONERS MARCHED THROUGH MOSCOW','JULY 17, 1944'),I('i11')],
+22:[M('south'),I('i19')],
+23:[M('north')],
+24:[M('vistula'),I('i24')],
+25:[I('i34'),M('halt')],
+26:[S('~180,000','SOVIET KILLED AND MISSING','SOVIET RECORDS'),S('~590,000','SOVIET WOUNDED AND SICK'),S('~400,000','GERMAN LOSSES','ESTIMATES VARY'),I('i21')],
+27:[M('summary')],
+28:[I('i23'),M('belarus')],
+29:[('end',)],
+}
