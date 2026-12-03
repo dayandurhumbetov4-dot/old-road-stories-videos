@@ -1,0 +1,31 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#17130e;overflow:hidden}</style></head>
+<body><canvas id="c" width="1280" height="720"></canvas>
+<script src="base.js"></script><script src="d3-array.min.js"></script><script src="d3-geo.min.js"></script>
+<script src="topojson-client.min.js"></script><script src="us-states.js"></script><script>
+// P: title, points:[{name,lon,lat,at}], focus:[lon,lat], zoom
+Object.assign(P,{title:'THE ARSENAL OF DEMOCRACY',focus:[-84.5,42.6],zoom:3.2,points:[{name:'DETROIT',lon:-83.05,lat:42.33,at:1.2}]});
+const c=document.getElementById('c').getContext('2d');
+const proj=d3.geoAlbersUsa().scale(1300).translate([487.5,305]);
+const states=topojson.feature(US_TOPO,US_TOPO.objects.states).features;
+const nation=topojson.mesh(US_TOPO,US_TOPO.objects.states,(a,b)=>a===b);
+const path=d3.geoPath(null,c);
+window.seek=t=>{
+  ORS.paper(c);const C=ORS.C,e=ORS.ease;
+  const k=e(t/3.2), z=1+(P.zoom-1)*k, f=proj(P.focus)||[600,250];
+  const cx=487.5+(f[0]-487.5)*k, cy=305+(f[1]-305)*k, s=1.25*z;
+  c.save();c.translate(640,380);c.scale(s,s);c.translate(-cx,-cy);
+  c.lineJoin='round';
+  states.forEach(st=>{c.beginPath();path(st);c.fillStyle='#2b241a';c.fill();c.strokeStyle='rgba(217,164,65,0.35)';c.lineWidth=0.8/s;c.stroke();});
+  c.beginPath();path(nation);c.strokeStyle=C.gold;c.lineWidth=1.6/s;c.stroke();
+  P.points.forEach(p=>{const q=proj([p.lon,p.lat]);if(!q)return;const a=e((t-p.at)/0.6);if(a<=0)return;
+    const pulse=((t-p.at)%1.6)/1.6;
+    c.beginPath();c.arc(q[0],q[1],(6+pulse*22)/s,0,7);c.strokeStyle=`rgba(184,67,47,${(1-pulse)*a})`;c.lineWidth=2/s;c.stroke();
+    c.beginPath();c.arc(q[0],q[1],5/s*a,0,7);c.fillStyle=C.red;c.fill();
+    c.globalAlpha=a;c.fillStyle=C.cream;c.font=`bold ${18/s}px ${ORS.sans}`;c.textAlign=p.left?'right':'left';c.textBaseline='middle';
+    c.fillText(p.name,q[0]+(p.left?-12:12)/s,q[1]);c.globalAlpha=1;});
+  c.restore();
+  c.textAlign='center';c.globalAlpha=e((t-0.3)/0.8);c.fillStyle=C.gold;c.font=`bold 34px ${ORS.sans}`;c.fillText(P.title,640,70);c.globalAlpha=1;
+  ORS.film(c,t);
+};
+seek(0);
+</script></body></html>

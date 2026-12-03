@@ -130,8 +130,10 @@ def render_segment(proj, s, kbps, out):
     elif kind == "clip":
         src = fetch(proj, s["src"])
         inp = ["-ss", str(s.get("ss", 0)), "-t", f"{d}", "-i", src]
+        cr = s.get("crop")  # [x, y, w, h] kəsr kimi (məs. alt vaxt kodunu kəsmək üçün)
+        pre = f"crop=iw*{cr[2]}:ih*{cr[3]}:iw*{cr[0]}:ih*{cr[1]}," if cr else ""
         # 4:3 arxiv kadrı: arxada bulanıq fon, ortada kadr
-        vf = [f"split[a][b];[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=20:2,eq=brightness=-0.08[bg];"
+        vf = [pre + f"split[a][b];[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=20:2,eq=brightness=-0.08[bg];"
               f"[b]scale={W}:{H}:force_original_aspect_ratio=decrease[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2"] \
             + film(s) + caption(s) + fades(s)
     elif kind == "image":

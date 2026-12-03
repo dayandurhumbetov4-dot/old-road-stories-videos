@@ -1,0 +1,29 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#17130e;overflow:hidden}</style></head>
+<body><canvas id="c" width="1280" height="720"></canvas>
+<script src="base.js"></script><script>
+// P: kind ('speed'|'poster'|'sticker'), lines
+Object.assign(P,{kind:'speed',lines:['VICTORY SPEED','35']});
+const c=document.getElementById('c').getContext('2d');
+window.seek=t=>{
+  ORS.paper(c);const C=ORS.C,e=ORS.ease;c.textAlign='center';c.textBaseline='middle';
+  const a=e(t/0.9), sc=0.85+0.15*a;
+  c.save();c.translate(640,370);c.scale(sc,sc);c.globalAlpha=a;c.rotate((1-a)*-0.06);
+  if(P.kind==='speed'){
+    c.fillStyle='#efe6cf';c.fillRect(-230,-290,460,580);c.strokeStyle='#17130e';c.lineWidth=10;c.strokeRect(-210,-270,420,540);
+    c.fillStyle='#17130e';c.font=`bold 52px ${ORS.sans}`;c.fillText('SPEED',0,-200);c.fillText('LIMIT',0,-140);
+    const n=Math.round(35*ORS.clamp((t-0.5)/1.4));c.font=`bold 230px ${ORS.sans}`;c.fillText(String(n),0,40);
+    c.fillStyle=C.red;c.font=`bold 40px ${ORS.sans}`;c.fillText(P.lines[0],0,215);
+  } else if(P.kind==='sticker'){
+    c.fillStyle='#efe6cf';c.beginPath();c.roundRect(-300,-210,600,420,30);c.fill();
+    c.fillStyle=C.red;c.font=`bold 300px ${ORS.serif}`;c.fillText('A',0,-10);
+    c.fillStyle='#17130e';c.font=`bold 34px ${ORS.sans}`;c.fillText(P.lines[0]||'GASOLINE RATIONING',0,170);
+  } else {
+    c.fillStyle='#e9dcbd';c.fillRect(-380,-300,760,600);c.fillStyle=C.red;c.fillRect(-380,-300,760,120);
+    c.fillStyle='#efe6cf';c.font=`bold 64px ${ORS.sans}`;c.fillText(P.lines[0],0,-240);
+    c.fillStyle='#17130e';c.font=`bold 96px ${ORS.serif}`;
+    (P.lines.slice(1)).forEach((l,i)=>{const b=e((t-0.6-i*0.4)/0.6);c.globalAlpha=a*b;c.fillText(l,0,-80+i*120);});
+  }
+  c.restore();c.globalAlpha=1;ORS.film(c,t);
+};
+seek(0);
+</script></body></html>

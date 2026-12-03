@@ -1,0 +1,32 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#17130e;overflow:hidden}</style></head>
+<body><canvas id="c" width="1280" height="720"></canvas>
+<script src="base.js"></script><script>
+// P: kicker, title, sub, style ('title' | 'date' | 'quote')
+Object.assign(P, {kicker:'OLD ROAD STORIES', title:'THE DAY DETROIT STOPPED MAKING CARS', sub:'1942', style:'title'});
+const c=document.getElementById('c').getContext('2d');
+function wrap(text, maxW){const w=text.split(' ');const L=[];let l='';for(const x of w){const t=l?l+' '+x:x;if(c.measureText(t).width>maxW&&l){L.push(l);l=x}else l=t}L.push(l);return L}
+window.seek=t=>{
+  ORS.paper(c); const C=ORS.C, e=ORS.ease;
+  c.textAlign='center'; c.textBaseline='middle';
+  // üst və alt xətlər
+  const k=e(t/1.2); c.strokeStyle=C.gold; c.lineWidth=2;
+  c.beginPath(); c.moveTo(640-360*k,170); c.lineTo(640+360*k,170); c.moveTo(640-360*k,560); c.lineTo(640+360*k,560); c.stroke();
+  c.globalAlpha=e((t-0.3)/0.8); c.fillStyle=C.gold; c.font=`bold 26px ${ORS.sans}`;
+  c.fillText(P.kicker.split('').join(String.fromCharCode(8202)),640,205);
+  if(P.style==='date'){
+    const s=P.title, n=Math.floor(ORS.clamp((t-0.5)/1.6)*s.length);
+    c.globalAlpha=1; c.fillStyle=C.cream; c.font=`bold 92px ${ORS.serif}`;
+    c.fillText(s.slice(0,n)+((Math.floor(t*3)%2&&n<s.length)?'|':''),640,365);
+  } else {
+    c.font=`bold ${P.style==='quote'?62:76}px ${ORS.serif}`;
+    const lines=wrap(P.style==='quote'?'“'+P.title+'”':P.title,1060);
+    const lh=P.style==='quote'?78:90, y0=365-(lines.length-1)*lh/2;
+    lines.forEach((l,i)=>{const a=e((t-0.6-i*0.35)/0.9);c.globalAlpha=a;c.fillStyle=C.cream;
+      c.save();c.translate(640,y0+i*lh+(1-a)*18);c.fillText(l,0,0);c.restore();});
+  }
+  c.globalAlpha=e((t-1.6)/1); c.fillStyle=C.red; c.font=`bold 34px ${ORS.sans}`;
+  c.fillText(P.sub,640,520); c.globalAlpha=1;
+  ORS.film(c,t);
+};
+seek(0);
+</script></body></html>

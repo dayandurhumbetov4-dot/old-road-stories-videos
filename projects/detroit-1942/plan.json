@@ -1,0 +1,932 @@
+{
+ "title": "The Day Detroit Stopped Making Cars (1942)",
+ "out": "OldRoadStories_Detroit_1942.mp4",
+ "target_mb": 94,
+ "chunk_seconds": 110,
+ "segments": [
+  {
+   "kind": "html",
+   "src": "../_lib/card.html",
+   "dur": 5,
+   "params": {
+    "title": "FEBRUARY 10, 1942",
+    "kicker": "MICHIGAN",
+    "sub": "",
+    "style": "date"
+   },
+   "fade_in": 0.3,
+   "fade_out": 0.3
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/Oldsmobi1941_4/Oldsmobi1941_4_512kb.mp4",
+   "ss": 9,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 6.809
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/ARC-38922/ARC-38922.mp4",
+   "ss": 212,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 6.809
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/ARC-38922/ARC-38922.mp4",
+   "ss": 238,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 6.809
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/NPC-4370/NPC-4370.mp4",
+   "ss": 2,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "crop": [
+    0,
+    0,
+    1,
+    0.76
+   ],
+   "dur": 6.809
+  },
+  {
+   "kind": "html",
+   "src": "../_lib/card.html",
+   "dur": 7,
+   "params": {
+    "title": "THE DAY DETROIT STOPPED MAKING CARS",
+    "kicker": "OLD ROAD STORIES",
+    "sub": "1942",
+    "style": "title"
+   },
+   "fade_in": 0.3,
+   "fade_out": 0.3
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/DefenseC1941/DefenseC1941_512kb.mp4",
+   "ss": 21,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 3
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/DefenseC1941/DefenseC1941_512kb.mp4",
+   "ss": 24,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 8
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/Chevrole1938/Chevrole1938_512kb.mp4",
+   "ss": 128,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 11.841
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/Oldsmobi1941_4/Oldsmobi1941_4_512kb.mp4",
+   "ss": 30,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 11.841
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/DefenseC1941/DefenseC1941_512kb.mp4",
+   "ss": 33,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 8.292
+  },
+  {
+   "kind": "html",
+   "src": "../_lib/card.html",
+   "dur": 7,
+   "params": {
+    "title": "BLACKOUT CARS",
+    "kicker": "WINTER 1941 \u2013 1942",
+    "sub": "PAINTED TRIM INSTEAD OF CHROME",
+    "style": "title"
+   },
+   "fade_in": 0.3,
+   "fade_out": 0.3
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/Oldsmobi1941_4/Oldsmobi1941_4_512kb.mp4",
+   "ss": 20,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 8.292
+  },
+  {
+   "kind": "html",
+   "src": "../_lib/card.html",
+   "dur": 5,
+   "params": {
+    "title": "DECEMBER 7, 1941",
+    "kicker": "PEARL HARBOR",
+    "sub": "",
+    "style": "date"
+   },
+   "fade_in": 0.3,
+   "fade_out": 0.3
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/ArmBehin1942/ArmBehin1942_512kb.mp4",
+   "ss": 403,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 12.16
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/AllOutfo1943/AllOutfo1943_512kb.mp4",
+   "ss": 216,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 8.587
+  },
+  {
+   "kind": "html",
+   "src": "../_lib/map.html",
+   "dur": 8,
+   "params": {
+    "title": "THE ARSENAL OF DEMOCRACY",
+    "focus": [
+     -85,
+     41.5
+    ],
+    "zoom": 1.8,
+    "points": [
+     {
+      "name": "DETROIT",
+      "lon": -83.05,
+      "lat": 42.33,
+      "at": 1.5
+     }
+    ]
+   },
+   "fade_in": 0.3,
+   "fade_out": 0.3
+  },
+  {
+   "kind": "html",
+   "src": "../_lib/card.html",
+   "dur": 7,
+   "params": {
+    "title": "WE MUST BE THE GREAT ARSENAL OF DEMOCRACY",
+    "kicker": "PRESIDENT ROOSEVELT",
+    "sub": "DECEMBER 29, 1940",
+    "style": "quote"
+   },
+   "fade_in": 0.3,
+   "fade_out": 0.3
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/ARC-38919/ARC-38919.mp4",
+   "ss": 14,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 7.721
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/DefenseC1941/DefenseC1941_512kb.mp4",
+   "ss": 42,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 5
+  },
+  {
+   "kind": "html",
+   "src": "../_lib/card.html",
+   "dur": 9,
+   "params": {
+    "title": "LAST CIVILIAN CARS",
+    "kicker": "FEBRUARY 1942",
+    "sub": "BUICK FEB 3  \u00b7  PACKARD FEB 9  \u00b7  FORD FEB 10",
+    "style": "title"
+   },
+   "fade_in": 0.3,
+   "fade_out": 0.3
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/Oldsmobi1941_4/Oldsmobi1941_4_512kb.mp4",
+   "ss": 39,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 7.721
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/Manpower1943/Manpower1943_512kb.mp4",
+   "ss": 39,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 7.721
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/Manpower1943/Manpower1943_512kb.mp4",
+   "ss": 91,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 10.129
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/Manpower1943/Manpower1943_512kb.mp4",
+   "ss": 147,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 10.129
+  },
+  {
+   "kind": "html",
+   "src": "../_lib/sign.html",
+   "dur": 8,
+   "params": {
+    "kind": "poster",
+    "lines": [
+     "1942",
+     "NEW CARS",
+     "RATIONED",
+     ""
+    ]
+   },
+   "fade_in": 0.3,
+   "fade_out": 0.3
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/AllOutfo1943/AllOutfo1943_512kb.mp4",
+   "ss": 64,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 8
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/ARC-38922/ARC-38922.mp4",
+   "ss": 280,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 10.166
+  },
+  {
+   "kind": "html",
+   "src": "../_lib/map.html",
+   "dur": 8,
+   "params": {
+    "title": "DETROIT TANK ARSENAL",
+    "focus": [
+     -83.1,
+     42.4
+    ],
+    "zoom": 7,
+    "points": [
+     {
+      "name": "DETROIT",
+      "lon": -83.05,
+      "lat": 42.33,
+      "at": 1.5
+     },
+     {
+      "name": "WARREN \u00b7 TANK ARSENAL",
+      "lon": -83.03,
+      "lat": 42.49,
+      "at": 2.3
+     }
+    ]
+   },
+   "fade_in": 0.3,
+   "fade_out": 0.3
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/ARC-38922/ARC-38922.mp4",
+   "ss": 73,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 20.746
+  },
+  {
+   "kind": "html",
+   "src": "../_lib/card.html",
+   "dur": 8,
+   "params": {
+    "title": "22,234 TANKS",
+    "kicker": "DETROIT ARSENAL \u00b7 1941\u20131945",
+    "sub": "MORE THAN THE THIRD REICH BUILT",
+    "style": "title"
+   },
+   "fade_in": 0.3,
+   "fade_out": 0.3
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/ARC-38922/ARC-38922.mp4",
+   "ss": 294,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 9.133
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/ARC-38922/ARC-38922.mp4",
+   "ss": 322,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 9.133
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/ARC-38919/ARC-38919.mp4",
+   "ss": 280,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 9.133
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/1941-03-11_Lend-Lease_Bill_Passed/1941-03-11_Lend-Lease_Bill_Passed_512kb.mp4",
+   "ss": 0,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 6
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/ARC-38922/ARC-38922.mp4",
+   "ss": 364,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 10.316
+  },
+  {
+   "kind": "html",
+   "src": "../_lib/card.html",
+   "dur": 6,
+   "params": {
+    "title": "\u201cSTUDER\u201d",
+    "kicker": "RED ARMY NICKNAME",
+    "sub": "STUDEBAKER US6 TRUCK",
+    "style": "title"
+   },
+   "fade_in": 0.3,
+   "fade_out": 0.3
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/1944-05-08_The_Arsenal_For_D-Day/1944-05-08_The_Arsenal_For_D-Day_512kb.mp4",
+   "ss": 72,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 10.316
+  },
+  {
+   "kind": "html",
+   "src": "../_lib/map.html",
+   "dur": 7,
+   "params": {
+    "title": "WILLOW RUN",
+    "focus": [
+     -83.4,
+     42.3
+    ],
+    "zoom": 7,
+    "points": [
+     {
+      "name": "DETROIT",
+      "lon": -83.05,
+      "lat": 42.33,
+      "at": 1.2
+     },
+     {
+      "name": "WILLOW RUN",
+      "lon": -83.53,
+      "lat": 42.24,
+      "at": 2,
+      "left": true
+     }
+    ]
+   },
+   "fade_in": 0.3,
+   "fade_out": 0.3
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/ARC-38919/ARC-38919.mp4",
+   "ss": 258,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 9.092
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/AllOutfo1943/AllOutfo1943_512kb.mp4",
+   "ss": 128,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 9.092
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/ARC-38919/ARC-38919.mp4",
+   "ss": 364,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 8.37
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/AllOutfo1943/AllOutfo1943_512kb.mp4",
+   "ss": 990,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 8.37
+  },
+  {
+   "kind": "html",
+   "src": "../_lib/card.html",
+   "dur": 8,
+   "params": {
+    "title": "ONE B-24 EVERY 63 MINUTES",
+    "kicker": "WILLOW RUN \u00b7 1944",
+    "sub": "8,685 BOMBERS BUILT",
+    "style": "title"
+   },
+   "fade_in": 0.3,
+   "fade_out": 0.3
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/ARC-38919/ARC-38919.mp4",
+   "ss": 476,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 8.37
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/NPC-4370/NPC-4370.mp4",
+   "ss": 0,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "crop": [
+    0,
+    0,
+    1,
+    0.76
+   ],
+   "dur": 12.274
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/NPC-4370/NPC-4370.mp4",
+   "ss": 26,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "crop": [
+    0,
+    0,
+    1,
+    0.76
+   ],
+   "dur": 12.274
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/1944-05-08_The_Arsenal_For_D-Day/1944-05-08_The_Arsenal_For_D-Day_512kb.mp4",
+   "ss": 52,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 11.986
+  },
+  {
+   "kind": "html",
+   "src": "../_lib/sign.html",
+   "dur": 7,
+   "params": {
+    "kind": "sticker",
+    "lines": [
+     "GASOLINE RATIONING \u00b7 1942"
+    ]
+   },
+   "fade_in": 0.3,
+   "fade_out": 0.3
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/Chevrole1938/Chevrole1938_512kb.mp4",
+   "ss": 128,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 11.986
+  },
+  {
+   "kind": "html",
+   "src": "../_lib/sign.html",
+   "dur": 8,
+   "params": {
+    "kind": "speed",
+    "lines": [
+     "VICTORY SPEED"
+    ]
+   },
+   "fade_in": 0.3,
+   "fade_out": 0.3
+  },
+  {
+   "kind": "html",
+   "src": "../_lib/sign.html",
+   "dur": 8,
+   "params": {
+    "kind": "poster",
+    "lines": [
+     "1943",
+     "IS THIS TRIP",
+     "NECESSARY?",
+     ""
+    ]
+   },
+   "fade_in": 0.3,
+   "fade_out": 0.3
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/Chevrole1938/Chevrole1938_512kb.mp4",
+   "ss": 129,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 10.214
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/way_you_want_it/way_you_want_it_512kb.mp4",
+   "ss": 156,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 11.909
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/Manpower1943/Manpower1943_512kb.mp4",
+   "ss": 189,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 11.909
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/Manpower1943/Manpower1943_512kb.mp4",
+   "ss": 16,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 9.278
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/ARC-38919/ARC-38919.mp4",
+   "ss": 196,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 9.278
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/Homesfor1946/Homesfor1946_512kb.mp4",
+   "ss": 1482,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 9.278
+  },
+  {
+   "kind": "html",
+   "src": "../_lib/stat.html",
+   "dur": 12,
+   "params": {
+    "title": "NEW PASSENGER CARS BUILT IN AMERICA",
+    "rows": [
+     {
+      "label": "1941",
+      "value": 3600000,
+      "text": "3.6 MILLION"
+     },
+     {
+      "label": "1943",
+      "value": 139,
+      "text": "139"
+     },
+     {
+      "label": "1944",
+      "value": 610,
+      "text": "610"
+     }
+    ],
+    "note": "Source: auto industry production figures"
+   },
+   "fade_in": 0.3,
+   "fade_out": 0.3
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/Oldsmobi1941_4/Oldsmobi1941_4_512kb.mp4",
+   "ss": 37,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 10.259
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/Supervis1944/Supervis1944_512kb.mp4",
+   "ss": 128,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 9.778
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/AllOutfo1943/AllOutfo1943_512kb.mp4",
+   "ss": 864,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 9.778
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/Manpower1943/Manpower1943_512kb.mp4",
+   "ss": 312,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 9.778
+  },
+  {
+   "kind": "html",
+   "src": "../_lib/card.html",
+   "dur": 6,
+   "params": {
+    "title": "JULY 3, 1945",
+    "kicker": "FORD \u00b7 DEARBORN",
+    "sub": "FIRST POSTWAR PASSENGER CAR",
+    "style": "date"
+   },
+   "fade_in": 0.3,
+   "fade_out": 0.3
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/way_you_want_it/way_you_want_it_512kb.mp4",
+   "ss": 26,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 17.088
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/Oldsmobi1941_4/Oldsmobi1941_4_512kb.mp4",
+   "ss": 9,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 11.875
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/way_you_want_it/way_you_want_it_512kb.mp4",
+   "ss": 52,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 11.875
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/way_you_want_it/way_you_want_it_512kb.mp4",
+   "ss": 130,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 11.875
+  },
+  {
+   "kind": "html",
+   "src": "../_lib/card.html",
+   "dur": 7,
+   "params": {
+    "title": "KAISER-FRAZER",
+    "kicker": "1945",
+    "sub": "A WARTIME SHIPBUILDER BUILDS CARS",
+    "style": "title"
+   },
+   "fade_in": 0.3,
+   "fade_out": 0.3
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/way_you_want_it/way_you_want_it_512kb.mp4",
+   "ss": 13,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 13.733
+  },
+  {
+   "kind": "html",
+   "src": "../_lib/card.html",
+   "dur": 7,
+   "params": {
+    "title": "TUCKER 48",
+    "kicker": "1948",
+    "sub": "PRESTON TUCKER\u2019S CAR OF THE FUTURE",
+    "style": "title"
+   },
+   "fade_in": 0.3,
+   "fade_out": 0.3
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/way_you_want_it/way_you_want_it_512kb.mp4",
+   "ss": 455,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 13.733
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/Homesfor1946/Homesfor1946_512kb.mp4",
+   "ss": 507,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 9.351
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/Homesfor1946/Homesfor1946_512kb.mp4",
+   "ss": 117,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 9.351
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/way_you_want_it/way_you_want_it_512kb.mp4",
+   "ss": 478,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 8
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/DefenseC1941/DefenseC1941_512kb.mp4",
+   "ss": 24,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 6.518
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/Oldsmobi1941_4/Oldsmobi1941_4_512kb.mp4",
+   "ss": 40,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 6.518
+  },
+  {
+   "kind": "clip",
+   "src": "https://archive.org/download/way_you_want_it/way_you_want_it_512kb.mp4",
+   "ss": 486,
+   "film": true,
+   "fade_in": 0.2,
+   "fade_out": 0.2,
+   "dur": 5.697
+  },
+  {
+   "kind": "html",
+   "src": "../_lib/card.html",
+   "dur": 14.0,
+   "params": {
+    "title": "SUBSCRIBE",
+    "kicker": "OLD ROAD STORIES",
+    "sub": "MORE STORIES FROM THE OLD AMERICAN ROAD",
+    "style": "title"
+   },
+   "fade_in": 0.3,
+   "fade_out": 0.3
+  }
+ ],
+ "audio": [
+  {
+   "src": "audio/narration.mp3",
+   "at": 0,
+   "gain": 2.0
+  },
+  {
+   "src": "audio/engine.mp3",
+   "at": 6.0,
+   "gain": 0.3
+  },
+  {
+   "src": "audio/siren.mp3",
+   "at": 97.6,
+   "gain": 0.28
+  },
+  {
+   "src": "audio/factory.mp3",
+   "at": 222.0,
+   "gain": 0.22
+  },
+  {
+   "src": "audio/machine.mp3",
+   "at": 259.0,
+   "gain": 0.18
+  },
+  {
+   "src": "audio/plane.mp3",
+   "at": 344.0,
+   "gain": 0.3
+  },
+  {
+   "src": "audio/static.mp3",
+   "at": 432.6,
+   "gain": 0.22
+  },
+  {
+   "src": "audio/crowd.mp3",
+   "at": 563.0,
+   "gain": 0.28
+  }
+ ],
+ "music": {
+  "src": "audio/music_bed.mp3",
+  "gain": 0.28,
+  "loop": false
+ }
+}

@@ -1,0 +1,26 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#17130e;overflow:hidden}</style></head>
+<body><canvas id="c" width="1280" height="720"></canvas>
+<script src="base.js"></script><script>
+// P: title, rows:[{label, value, text}], note
+Object.assign(P,{title:'NEW PASSENGER CARS BUILT IN AMERICA',rows:[{label:'1941',value:3600000,text:'3.6 MILLION'},{label:'1943',value:139,text:'139'}],note:''});
+const c=document.getElementById('c').getContext('2d');
+window.seek=t=>{
+  ORS.paper(c); const C=ORS.C,e=ORS.ease;
+  c.textAlign='center';c.textBaseline='middle';
+  c.globalAlpha=e(t/0.8);c.fillStyle=C.gold;c.font=`bold 34px ${ORS.sans}`;c.fillText(P.title,640,120);c.globalAlpha=1;
+  const max=Math.max(...P.rows.map(r=>r.value)), n=P.rows.length, top=210, gap=Math.min(170,380/n);
+  P.rows.forEach((r,i)=>{
+    const y=top+i*gap, k=e((t-0.6-i*0.9)/1.6), w=Math.max(6,860*(r.value/max)*k);
+    c.textAlign='right';c.fillStyle=C.cream;c.font=`bold 44px ${ORS.serif}`;c.globalAlpha=e((t-0.4-i*0.9)/0.6);
+    c.fillText(r.label,250,y+40);
+    c.fillStyle=i===n-1&&n>1?C.red:C.gold;c.fillRect(280,y+10,w,60);
+    c.textAlign='left';c.fillStyle=C.cream;c.font=`bold 40px ${ORS.sans}`;
+    const shown=k<1&&/^[0-9,]+$/.test(r.text)?Math.round(r.value*k).toLocaleString('en-US'):r.text;
+    c.fillText(shown,Math.min(290+w,1120-c.measureText(shown).width)+ (w>780?-c.measureText(shown).width-30:20),y+42);
+    c.globalAlpha=1;
+  });
+  if(P.note){c.textAlign='center';c.globalAlpha=e((t-2.4)/0.8);c.fillStyle=C.dim;c.font=`italic 28px ${ORS.serif}`;c.fillText(P.note,640,640);c.globalAlpha=1;}
+  ORS.film(c,t);
+};
+seek(0);
+</script></body></html>
