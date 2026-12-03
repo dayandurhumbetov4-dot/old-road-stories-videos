@@ -1,0 +1,37 @@
+I=lambda n:('img',n)
+S=lambda n,l,s='':('stat',n,l,s)
+T=lambda t,s='':('title',t,s)
+M=lambda m:('map',m)
+P={
+0:[I('a01'),I('a18'),T('HOW THE JEEP WON WW2','AND THEN CONQUERED AMERICA'),I('c22')],
+1:[T('PART I','FORTY-NINE DAYS'),M('blitz'),I('a02'),I('a03')],
+2:[I('a29'),I('a29b'),I('a03b'),S('135','MANUFACTURERS ASKED','U.S. ARMY · JULY 1940'),S('49 DAYS','TO BUILD A WORKING PROTOTYPE')],
+3:[I('a05'),I('a05b'),I('a07')],
+4:[I('a06'),I('a06b'),I('a07b'),I('a04b')],
+5:[M('birth'),I('a08'),I('a09'),I('a09b'),I('a11')],
+6:[I('a04'),I('a25'),I('a26b')],
+7:[T('PART II','THE MACHINE'),I('a11b'),I('a26'),S('60 HP','THE "GO DEVIL" ENGINE','WILLYS-OVERLAND')],
+8:[I('a14'),I('a13'),I('a12'),I('a25b')],
+9:[I('a17'),I('a23'),I('b40'),I('b32'),I('b30')],
+10:[I('a15'),I('a16'),I('a27'),S('360,000+','JEEPS BUILT BY WILLYS','1941–1945'),S('280,000','JEEPS BUILT BY FORD','APPROXIMATELY · 1942–1945'),I('a17b')],
+11:[I('a21'),I('a28'),I('a28b'),I('a18b')],
+12:[I('a20'),T('FEBRUARY 1941','"IT\'S A JEEP."'),I('a20b'),I('a21b')],
+13:[T('PART III','EVERYWHERE AT ONCE'),M('fronts'),I('b01'),I('b02')],
+14:[I('b03'),I('b04'),I('b05'),I('b37'),I('b24')],
+15:[I('b09'),I('b10'),I('b13'),I('b33'),I('b26')],
+16:[I('b06'),I('b07'),I('b34'),I('b08')],
+17:[I('b11'),I('b12'),I('b39'),I('b14'),I('b15'),I('b19')],
+18:[M('lendlease'),I('b17'),I('b38'),I('b16')],
+19:[I('b20'),I('b31'),I('b21'),I('b18'),I('b36'),I('b41')],
+20:[I('b27'),I('b28'),S('640,000+','JEEPS BUILT IN WORLD WAR II','WILLYS MB + FORD GPW'),I('b29')],
+21:[T('PART IV','COMING HOME'),I('c01'),I('c28'),I('c04')],
+22:[I('c02'),I('c03'),I('c25'),S('~$1,000','THE FIRST CIVILIAN JEEP','WILLYS CJ-2A · 1945')],
+23:[I('c05'),I('c26'),I('c27'),I('c08'),I('c24')],
+24:[I('c06'),I('c07'),I('c23'),I('c06b')],
+25:[I('c11'),I('c28b'),S('1950','WILLYS WINS THE "JEEP" TRADEMARK'),I('c13')],
+26:[M('korea'),I('c10'),I('c14'),I('c10b')],
+27:[I('c20'),I('c15'),I('c09')],
+28:[I('c16'),I('c18'),I('c16b')],
+29:[I('b22'),I('b35'),I('c17'),I('c19'),I('c21')],
+30:[('end',)],
+}
