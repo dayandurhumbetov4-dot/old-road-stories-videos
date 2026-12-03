@@ -1,0 +1,38 @@
+import json
+S="Graphic novel comic illustration, full color, muted olive, rust and steel-grey WW2 palette, bold ink outlines, subtle halftone texture, cinematic lighting, wide 16:9 full-bleed composition with no border, strong foreground and distant background for depth, historically accurate 1944 equipment, no text, no letters, no banners, no signs, no flags. "
+P=[
+("i01","Dawn of June 1944, a long column of Soviet T-34-85 tanks with long-barreled turret guns rolling along a dirt road through Belarusian birch forest, infantry in khaki tunics and pilotka caps riding on the hulls"),
+("i02","Soviet artillery barrage at night, rows of heavy howitzers firing, orange muzzle flashes lighting the sky over a flat forested horizon, gunners in helmets silhouetted"),
+("i03","Belarusian partisans in civilian clothes and padded jackets planting explosives on a railway track in a dark pine forest at night, rifles slung"),
+("i04","A railway line exploding at night in a forest, sections of rail twisted in the air, sparks and smoke"),
+("i05","German Wehrmacht soldiers in grey uniforms and coal-scuttle helmets in a trench with log revetments, looking anxiously across a misty marsh at dawn"),
+("i06","Soviet soldiers laying a corduroy road of logs across a swamp, carrying logs on their shoulders, wet reeds and dark water, overcast sky"),
+("i07","Soviet infantry wading through a waist-deep marsh holding rifles above their heads, reeds and mist, distant treeline"),
+("i08","Ruined city of Vitebsk in summer 1944, burning brick buildings, smoke columns, Soviet soldiers moving through rubble"),
+("i09","Il-2 Sturmovik ground attack aircraft, single engine low-wing monoplanes with green camouflage, diving low over a road full of burning German trucks"),
+("i10","A road choked with wrecked and burning German vehicles, horse-drawn carts and abandoned trucks after an air attack, black smoke, summer fields"),
+("i11","Soviet soldiers crossing a wide river on improvised rafts and small boats under fire, splashes in the water, smoke on the far bank"),
+("i12","German soldiers surrendering with raised hands at the edge of a forest, Soviet soldiers with PPSh submachine guns guarding them, summer"),
+("i13","A Soviet commander in a khaki field uniform with shoulder boards studying a large paper map spread on a table inside a dugout, oil lamp light, staff officers around him, maps without readable text"),
+("i14","German Tiger I heavy tank with boxy turret abandoned and burning in a wheat field, black smoke rising"),
+("i15","Soviet IS-2 heavy tanks with large turrets and very long guns advancing across an open meadow in summer, dust clouds"),
+("i16","Minsk liberation in July 1944, Soviet T-34-85 tanks entering a ruined city avenue, civilians welcoming soldiers among rubble"),
+("i17","Encircled German troops in a forest pocket at dusk, exhausted soldiers sitting beside abandoned artillery pieces, smoke through the trees"),
+("i18","Endless column of German prisoners of war in grey uniforms marching along a wide city boulevard, crowds watching from sidewalks, summer 1944"),
+("i19","Soviet cavalry riders on horseback galloping along a forest edge, sabres sheathed, rifles on backs, dust, summer"),
+("i20","Soviet sappers clearing landmines in a field with mine detectors, soldiers crouching, smoke in background"),
+("i21","Soviet field hospital tent with medics carrying a wounded soldier on a stretcher, summer forest, ambulance truck in background"),
+("i22","Soviet T-34-85 tanks crossing a pontoon bridge over a wide river, engineers in boats alongside"),
+("i23","A burnt Belarusian village of wooden houses, only brick chimneys standing, old woman and child walking on the road, smoky sky"),
+("i24","Soviet soldiers on the bank of the wide Vistula river in August 1944, looking across at a distant city skyline with smoke"),
+("i25","German Panther tanks with sloped armor counterattacking through a pine forest, muzzle flash, dust"),
+("i26","Soviet supply column of American-made Studebaker trucks with long rounded hoods and canvas covered beds driving along a dusty road, soldiers on top"),
+("i27","Wehrmacht general in grey uniform standing in a bunker looking at a map with a worried expression, candlelight, no readable text"),
+("i28","Soviet infantry charging across a field with PPSh submachine guns, explosions behind them, summer"),
+("i29","Aerial view of a vast summer battlefield in Belarus, smoke columns rising from many points over forests and rivers, sunset"),
+("i30","A lone Soviet soldier sitting on a stone at sunset looking at a destroyed German tank, quiet aftermath, golden light"),
+("i31","Military cemetery with simple wooden crosses and red stars in a birch grove, soft evening light, quiet mood"),
+("i32","Soviet machine gunners with a wheeled Maxim machine gun firing from a hedgerow, smoke, summer"),
+]
+json.dump([{"name":n,"prompt":S+p,"seed":11+i} for i,(n,p) in enumerate(P)],open("prompts.json","w"),indent=0)
+print(len(P))
