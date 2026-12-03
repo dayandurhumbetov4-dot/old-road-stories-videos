@@ -1,0 +1,23 @@
+<!doctype html><html><head><meta charset="utf-8"><script src="d3-array.min.js"></script><script src="d3-geo.min.js"></script><script src="topojson-client.min.js"></script><script src="world50m.js"></script>
+<style>html,body{margin:0;width:2560px;height:1440px;overflow:hidden;background:#141712}
+svg{position:absolute;inset:0}.v{position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(0,0,0,0) 30%,rgba(0,0,0,.75) 85%)}
+.t{position:absolute;left:0;right:0;top:585px;text-align:center;font:700 118px/1 "DejaVu Serif",serif;color:#e9dcc0;letter-spacing:14px;text-shadow:0 6px 0 #000}
+.s{position:absolute;left:0;right:0;top:730px;text-align:center;font:700 44px "DejaVu Sans Condensed","DejaVu Sans";color:#c9a24a;letter-spacing:14px;text-shadow:0 3px 0 #000}
+.n{position:absolute;left:0;right:0;top:800px;text-align:center;font:600 30px "DejaVu Sans";color:#b9b29a;letter-spacing:6px}</style></head>
+<body><svg id="s" width="2560" height="1440"></svg><div class="v"></div>
+<div class="t">FRONTLINE DAYS</div><div class="s">EVERY BATTLE · DAY BY DAY · ON THE MAP</div><div class="n">NEW WAR MAP DOCUMENTARIES EVERY WEEK</div>
+<script>
+const W=2560,H=1440,NS='http://www.w3.org/2000/svg',svg=document.getElementById('s');
+const pr=d3.geoConicConformal().rotate([-18,0]).center([0,52]).parallels([40,62]).scale(3300).translate([W/2,H/2]);
+const path=d3.geoPath(pr);const C=topojson.feature(W50m,W50m.objects.countries).features;
+function el(t,a){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);svg.appendChild(e);return e}
+el('rect',{x:0,y:0,width:W,height:H,fill:'#1d2a2e'});
+el('path',{d:path(d3.geoGraticule10()),fill:'none',stroke:'#3a4a4c','stroke-width':1});
+for(const f of C) el('path',{d:path(f),fill:'#3b3a2e',stroke:'#6b6650','stroke-width':1.2});
+const arr=(pts,c,w)=>{const d=path({type:'LineString',coordinates:pts});el('path',{d,fill:'none',stroke:c,'stroke-width':w,'stroke-linecap':'round',opacity:.85});
+ const e=pr(pts[pts.length-1]),b=pr(pts[pts.length-2]);const a=Math.atan2(e[1]-b[1],e[0]-b[0])*180/Math.PI;el('path',{d:`M0,0 L${-w*2.6},${-w*1.8} L${-w*2.6},${w*1.8}Z`,fill:c,transform:`translate(${e[0]},${e[1]}) rotate(${a})`,opacity:.9})};
+arr([[24,55.5],[28,57.2],[31.5,59.3]],'#7d7d74',16);
+arr([[30,48.5],[25,47.6],[20.5,47.4],[16.4,48.2]],'#b8322a',20);
+arr([[-1,49.3],[0.5,49.0],[2.35,48.86],[6,49.6]],'#4a6fa5',18);
+arr([[14,41],[12.5,41.9],[11.2,43.8],[11.3,45.4]],'#4a6fa5',14);
+</script></body></html>
