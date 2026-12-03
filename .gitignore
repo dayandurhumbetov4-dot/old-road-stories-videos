@@ -4,3 +4,10 @@ projects/*/plan.resolved.json
 __pycache__/
 projects/*/clips/
 projects/*/aud/*.wav
+projects/*/chk/
+projects/*/final.mp4
+projects/*/full_raw.mp4
+projects/*/*.log
+projects/*/img_pol*/
+projects/*/pending_idx
+projects/*/pol_names
