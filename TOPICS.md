@@ -13,3 +13,10 @@ Siyahı bitəndə vidIQ outliers / WebSearch ilə 5 yeni mövzu tapıb sona əla
 - [ ] Willow Run: How Ford Built a Bomber Every Hour
 - [ ] The Soviet Pobeda vs the American Dream Car (1946–1955)
 - [ ] How Korea Gave America the Station Wagon Boom (faktları yoxla)
+
+## Qənaət rejimi (Claude limiti — hər gecə 2 video sığmalıdır)
+- Kodu sıfırdan yazma: `projects/stalin-studebaker/` şablonunu kopyala, yalnız `script.txt` və `shots.py`-ni yenilə.
+- Şəkil yoxlaması: hər şəkli ayrıca açma — 4×4 kontakt vərəqləri (`ffmpeg ... tile=4x4`, hər kadr ~320px) ilə bax; yalnız şübhəli kadrı tam ölçüdə aç. Hazır videonu da 3–4 kontakt vərəqi ilə yoxla. Sıfır pis kadr qaydası dəyişmir.
+- Uzun çıxışları kəs (`| tail`), böyük faylları bütöv oxuma, eyni faylı təkrar oxuma.
+- Render/şəkil gözləyəndə tez-tez yoxlama: `sleep` ilə uzun fasilələr ver.
+- Ssenari və araşdırma: 3–5 axtarış kifayətdir.
