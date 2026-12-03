@@ -1,0 +1,77 @@
+name: render
+on:
+  workflow_dispatch:
+    inputs:
+      project:
+        description: "projects/ altındakı layihə adı"
+        required: true
+  push:
+    paths: ["projects/*/RENDER"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+      project: ${{ steps.p.outputs.project }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          P="${{ github.event.inputs.project }}"
+          if [ -z "$P" ]; then P=$(git log -1 --name-only --format= | grep -E '^projects/[^/]+/RENDER$' | head -1 | cut -d/ -f2); fi
+          echo "project=$P" >> "$GITHUB_OUTPUT"
+      - id: m
+        run: echo "matrix=$(python3 scripts/render.py matrix projects/${{ steps.p.outputs.project }})" >> "$GITHUB_OUTPUT"
+
+  chunk:
+    needs: plan
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: true
+      max-parallel: 20
+      matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Alətlər
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null
+          if grep -q '"html"' projects/${{ needs.plan.outputs.project }}/plan.json; then
+            pip install -q playwright && python3 -m playwright install --with-deps chromium >/dev/null
+          fi
+      - name: Render chunk ${{ matrix.chunk }}
+        run: python3 scripts/render.py chunk projects/${{ needs.plan.outputs.project }} ${{ matrix.chunk }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ matrix.chunk }}
+          path: projects/${{ needs.plan.outputs.project }}/out/chunk_*.mp4
+          retention-days: 1
+          compression-level: 0
+
+  final:
+    needs: [plan, chunk]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: chunk-*
+          merge-multiple: true
+          path: projects/${{ needs.plan.outputs.project }}/out
+      - name: Birləşdir + səs
+        run: python3 scripts/render.py final projects/${{ needs.plan.outputs.project }}
+      - name: Repoya yaz
+        run: |
+          git config user.name "old-road-stories-bot"
+          git config user.email "actions@github.com"
+          git add videos/
+          git commit -m "Render: ${{ needs.plan.outputs.project }}" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done

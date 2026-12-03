@@ -1,0 +1,16 @@
+{
+  "title": "Pipeline test",
+  "out": "OldRoadStories_demo_test.mp4",
+  "target_mb": 40,
+  "chunk_seconds": 15,
+  "segments": [
+    {"kind": "html", "src": "anim/title.html", "dur": 6},
+    {"kind": "clip", "src": "https://archive.org/download/HighwayH1956_2/HighwayH1956_2_512kb.mp4", "ss": 300, "dur": 10, "film": true, "caption": "Highway Hearing, 1956 (public domain)"},
+    {"kind": "image", "src": "thumb.jpg", "dur": 8, "zoom": "in"},
+    {"kind": "clip", "src": "https://archive.org/download/HighwayH1956_2/HighwayH1956_2_512kb.mp4", "ss": 600, "dur": 12, "film": true},
+    {"kind": "html", "src": "anim/title.html", "dur": 6, "params": {"title": "THE OPEN ROAD", "sub": "OLD ROAD STORIES"}},
+    {"kind": "clip", "src": "https://archive.org/download/HighwayH1956_2/HighwayH1956_2_512kb.mp4", "ss": 840, "dur": 14, "film": true},
+    {"kind": "color", "color": "black", "dur": 3, "caption": "Subscribe — Old Road Stories"}
+  ],
+  "audio": [{"src": "audio/vo.m4a", "at": 0.5, "gain": 1.0}]
+}
