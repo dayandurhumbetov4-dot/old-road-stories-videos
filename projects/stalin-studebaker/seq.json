@@ -1,0 +1,464 @@
+[
+{
+"kind": "img",
+"src": "img/p00_0.jpg",
+"dur": 10.218333333333334,
+"p": 0
+},
+{
+"kind": "title",
+"src": "clips/h00_1.mp4",
+"dur": 4.0,
+"p": 0
+},
+{
+"kind": "img",
+"src": "img/p00_1.jpg",
+"dur": 10.218333333333334,
+"p": 0
+},
+{
+"kind": "img",
+"src": "img/p00_2.jpg",
+"dur": 10.218333333333334,
+"p": 0
+},
+{
+"kind": "title",
+"src": "clips/h01_0.mp4",
+"dur": 4.0,
+"p": 1
+},
+{
+"kind": "map",
+"src": "clips/h01_1.mp4",
+"dur": 6.0,
+"p": 1
+},
+{
+"kind": "img",
+"src": "img/p01_0.jpg",
+"dur": 11.821999999999996,
+"p": 1
+},
+{
+"kind": "stat",
+"src": "clips/h02_0.mp4",
+"dur": 4.5,
+"p": 2
+},
+{
+"kind": "img",
+"src": "img/p02_0.jpg",
+"dur": 11.136,
+"p": 2
+},
+{
+"kind": "img",
+"src": "img/p02_1.jpg",
+"dur": 11.136,
+"p": 2
+},
+{
+"kind": "img",
+"src": "img/p03_0.jpg",
+"dur": 9.665,
+"p": 3
+},
+{
+"kind": "img",
+"src": "img/p03_1.jpg",
+"dur": 9.665,
+"p": 3
+},
+{
+"kind": "img",
+"src": "img/p04_0.jpg",
+"dur": 12.662000000000006,
+"p": 4
+},
+{
+"kind": "img",
+"src": "img/p04_1.jpg",
+"dur": 12.662000000000006,
+"p": 4
+},
+{
+"kind": "img",
+"src": "img/p05_0.jpg",
+"dur": 13.428499999999993,
+"p": 5
+},
+{
+"kind": "img",
+"src": "img/p05_1.jpg",
+"dur": 13.428499999999993,
+"p": 5
+},
+{
+"kind": "img",
+"src": "img/p06_0.jpg",
+"dur": 15.191500000000005,
+"p": 6
+},
+{
+"kind": "img",
+"src": "img/p06_1.jpg",
+"dur": 15.191500000000005,
+"p": 6
+},
+{
+"kind": "img",
+"src": "img/p07_0.jpg",
+"dur": 13.120499999999993,
+"p": 7
+},
+{
+"kind": "img",
+"src": "img/p07_1.jpg",
+"dur": 13.120499999999993,
+"p": 7
+},
+{
+"kind": "stat",
+"src": "clips/h08_0.mp4",
+"dur": 4.5,
+"p": 8
+},
+{
+"kind": "img",
+"src": "img/p08_0.jpg",
+"dur": 11.860000000000014,
+"p": 8
+},
+{
+"kind": "stat",
+"src": "clips/h08_2.mp4",
+"dur": 4.5,
+"p": 8
+},
+{
+"kind": "map",
+"src": "clips/h09_0.mp4",
+"dur": 6.0,
+"p": 9
+},
+{
+"kind": "img",
+"src": "img/p09_0.jpg",
+"dur": 20.347999999999985,
+"p": 9
+},
+{
+"kind": "img",
+"src": "img/p10_0.jpg",
+"dur": 12.115499999999997,
+"p": 10
+},
+{
+"kind": "img",
+"src": "img/p10_1.jpg",
+"dur": 12.115499999999997,
+"p": 10
+},
+{
+"kind": "img",
+"src": "img/p11_0.jpg",
+"dur": 11.218000000000018,
+"p": 11
+},
+{
+"kind": "img",
+"src": "img/p11_1.jpg",
+"dur": 11.218000000000018,
+"p": 11
+},
+{
+"kind": "map",
+"src": "clips/h12_0.mp4",
+"dur": 6.0,
+"p": 12
+},
+{
+"kind": "img",
+"src": "img/p12_0.jpg",
+"dur": 12.211999999999989,
+"p": 12
+},
+{
+"kind": "img",
+"src": "img/p13_0.jpg",
+"dur": 6.056333333333328,
+"p": 13
+},
+{
+"kind": "img",
+"src": "img/p13_1.jpg",
+"dur": 6.056333333333328,
+"p": 13
+},
+{
+"kind": "img",
+"src": "img/p13_2.jpg",
+"dur": 6.056333333333328,
+"p": 13
+},
+{
+"kind": "img",
+"src": "img/p14_0.jpg",
+"dur": 8.027000000000006,
+"p": 14
+},
+{
+"kind": "img",
+"src": "img/p14_1.jpg",
+"dur": 8.027000000000006,
+"p": 14
+},
+{
+"kind": "img",
+"src": "img/p14_2.jpg",
+"dur": 8.027000000000006,
+"p": 14
+},
+{
+"kind": "img",
+"src": "img/p15_0.jpg",
+"dur": 9.739499999999992,
+"p": 15
+},
+{
+"kind": "img",
+"src": "img/p15_1.jpg",
+"dur": 9.739499999999992,
+"p": 15
+},
+{
+"kind": "title",
+"src": "clips/h16_0.mp4",
+"dur": 4.0,
+"p": 16
+},
+{
+"kind": "img",
+"src": "img/p16_0.jpg",
+"dur": 12.680499999999995,
+"p": 16
+},
+{
+"kind": "img",
+"src": "img/p16_1.jpg",
+"dur": 12.680499999999995,
+"p": 16
+},
+{
+"kind": "img",
+"src": "img/p17_0.jpg",
+"dur": 6.676000000000006,
+"p": 17
+},
+{
+"kind": "img",
+"src": "img/p17_1.jpg",
+"dur": 6.676000000000006,
+"p": 17
+},
+{
+"kind": "img",
+"src": "img/p17_2.jpg",
+"dur": 6.676000000000006,
+"p": 17
+},
+{
+"kind": "img",
+"src": "img/p18_0.jpg",
+"dur": 11.700999999999993,
+"p": 18
+},
+{
+"kind": "img",
+"src": "img/p18_1.jpg",
+"dur": 11.700999999999993,
+"p": 18
+},
+{
+"kind": "stat",
+"src": "clips/h19_0.mp4",
+"dur": 4.5,
+"p": 19
+},
+{
+"kind": "img",
+"src": "img/p19_0.jpg",
+"dur": 15.745000000000005,
+"p": 19
+},
+{
+"kind": "stat",
+"src": "clips/h19_2.mp4",
+"dur": 4.5,
+"p": 19
+},
+{
+"kind": "img",
+"src": "img/p20_0.jpg",
+"dur": 9.885500000000008,
+"p": 20
+},
+{
+"kind": "stat",
+"src": "clips/h20_1.mp4",
+"dur": 4.5,
+"p": 20
+},
+{
+"kind": "img",
+"src": "img/p20_1.jpg",
+"dur": 9.885500000000008,
+"p": 20
+},
+{
+"kind": "stat",
+"src": "clips/h21_0.mp4",
+"dur": 4.5,
+"p": 21
+},
+{
+"kind": "stat",
+"src": "clips/h21_1.mp4",
+"dur": 4.5,
+"p": 21
+},
+{
+"kind": "img",
+"src": "img/p21_0.jpg",
+"dur": 12.21999999999997,
+"p": 21
+},
+{
+"kind": "title",
+"src": "clips/h22_0.mp4",
+"dur": 4.0,
+"p": 22
+},
+{
+"kind": "map",
+"src": "clips/h22_1.mp4",
+"dur": 6.0,
+"p": 22
+},
+{
+"kind": "img",
+"src": "img/p22_0.jpg",
+"dur": 5.994000000000028,
+"p": 22
+},
+{
+"kind": "img",
+"src": "img/p22_1.jpg",
+"dur": 5.994000000000028,
+"p": 22
+},
+{
+"kind": "img",
+"src": "img/p23_0.jpg",
+"dur": 11.762,
+"p": 23
+},
+{
+"kind": "img",
+"src": "img/p23_1.jpg",
+"dur": 11.762,
+"p": 23
+},
+{
+"kind": "title",
+"src": "clips/h24_0.mp4",
+"dur": 4.0,
+"p": 24
+},
+{
+"kind": "img",
+"src": "img/p24_0.jpg",
+"dur": 4.962999999999965,
+"p": 24
+},
+{
+"kind": "img",
+"src": "img/p24_1.jpg",
+"dur": 4.962999999999965,
+"p": 24
+},
+{
+"kind": "img",
+"src": "img/p25_0.jpg",
+"dur": 14.110000000000014,
+"p": 25
+},
+{
+"kind": "img",
+"src": "img/p25_1.jpg",
+"dur": 14.110000000000014,
+"p": 25
+},
+{
+"kind": "stat",
+"src": "clips/h26_0.mp4",
+"dur": 4.5,
+"p": 26
+},
+{
+"kind": "img",
+"src": "img/p26_0.jpg",
+"dur": 13.343000000000018,
+"p": 26
+},
+{
+"kind": "img",
+"src": "img/p26_1.jpg",
+"dur": 13.343000000000018,
+"p": 26
+},
+{
+"kind": "img",
+"src": "img/p27_0.jpg",
+"dur": 10.548999999999978,
+"p": 27
+},
+{
+"kind": "img",
+"src": "img/p27_1.jpg",
+"dur": 10.548999999999978,
+"p": 27
+},
+{
+"kind": "stat",
+"src": "clips/h27_2.mp4",
+"dur": 4.5,
+"p": 27
+},
+{
+"kind": "img",
+"src": "img/p28_0.jpg",
+"dur": 17.379999999999995,
+"p": 28
+},
+{
+"kind": "img",
+"src": "img/p29_0.jpg",
+"dur": 9.081999999999994,
+"p": 29
+},
+{
+"kind": "img",
+"src": "img/p29_1.jpg",
+"dur": 9.081999999999994,
+"p": 29
+},
+{
+"kind": "end",
+"src": "clips/h30_0.mp4",
+"dur": 13.155000000000086,
+"p": 30
+}
+]

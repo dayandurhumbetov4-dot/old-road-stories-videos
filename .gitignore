@@ -2,3 +2,5 @@ projects/*/out/
 projects/*/src/
 projects/*/plan.resolved.json
 __pycache__/
+projects/*/clips/
+projects/*/aud/*.wav
