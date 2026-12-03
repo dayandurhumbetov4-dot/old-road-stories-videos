@@ -1,2 +1,4 @@
 projects/*/out/
+projects/*/src/
+projects/*/plan.resolved.json
 __pycache__/

@@ -34,7 +34,8 @@ def sh(cmd, **kw):
 
 
 def load(proj):
-    with open(os.path.join(proj, "plan.json")) as f:
+    rp = os.path.join(proj, "plan.resolved.json")
+    with open(rp if os.path.exists(rp) else os.path.join(proj, "plan.json")) as f:
         p = json.load(f)
     p.setdefault("target_mb", 94)
     p.setdefault("chunk_seconds", 120)
@@ -166,7 +167,8 @@ def render_html_frames(proj, s):
     tmp = tempfile.mkdtemp(prefix="html_")
     path = os.path.abspath(os.path.join(proj, s["src"]))
     with sync_playwright() as pw:
-        b = pw.chromium.launch(args=["--disable-gpu"])
+        exe = next((x for x in ("/usr/bin/google-chrome", "/usr/bin/chromium") if os.path.exists(x)), None)
+        b = pw.chromium.launch(args=["--disable-gpu"], **({"executable_path": exe} if exe else {}))
         pg = b.new_page(viewport={"width": W, "height": H})
         pg.goto("file://" + path)
         pg.wait_for_function("typeof window.seek === 'function'", timeout=30000)
@@ -178,6 +180,36 @@ def render_html_frames(proj, s):
             pg.screenshot(path=os.path.join(tmp, f"f{i:05d}.jpg"), type="jpeg", quality=92)
         b.close()
     return tmp
+
+
+def cmd_prep(proj):
+    """Uzaq mənbələri bir dəfə yüklə, lazım olan hissəni kəs -> src/, plan.resolved.json"""
+    with open(os.path.join(proj, "plan.json")) as f:
+        p = json.load(f)
+    sd = os.path.join(proj, "src")
+    os.makedirs(sd, exist_ok=True)
+    for i, s in enumerate(p["segments"]):
+        src = s.get("src", "")
+        if s["kind"] == "clip":
+            f = fetch(proj, src)
+            dst = os.path.join(sd, f"clip_{i:04d}.mp4")
+            sh(["ffmpeg", "-y", "-v", "error", "-ss", str(s.get("ss", 0)), "-i", f, "-t", str(s["dur"]),
+                "-an", "-c:v", "libx264", "-preset", "ultrafast", "-crf", "12", "-pix_fmt", "yuv420p", dst])
+            s["src"], s["ss"] = os.path.relpath(dst, proj), 0
+        elif s["kind"] == "image" and src.startswith("http"):
+            f = fetch(proj, src)
+            dst = os.path.join(sd, f"img_{i:04d}" + os.path.splitext(f)[1])
+            shutil.copy(f, dst)
+            s["src"] = os.path.relpath(dst, proj)
+    for a in p.get("audio", []) + ([p["music"]] if p.get("music") else []):
+        if a["src"].startswith("http"):
+            f = fetch(proj, a["src"])
+            dst = os.path.join(sd, "aud_" + os.path.basename(f))
+            shutil.copy(f, dst)
+            a["src"] = os.path.relpath(dst, proj)
+    with open(os.path.join(proj, "plan.resolved.json"), "w") as f:
+        json.dump(p, f, indent=1)
+    print("prep hazırdır")
 
 
 def cmd_matrix(proj):
@@ -256,7 +288,9 @@ def cmd_final(proj, repo_root="."):
 
 if __name__ == "__main__":
     c = sys.argv[1]
-    if c == "matrix":
+    if c == "prep":
+        cmd_prep(sys.argv[2])
+    elif c == "matrix":
         cmd_matrix(sys.argv[2])
     elif c == "chunk":
         cmd_chunk(sys.argv[2], int(sys.argv[3]))

@@ -18,6 +18,7 @@ concurrency:
 jobs:
   plan:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     outputs:
       matrix: ${{ steps.m.outputs.matrix }}
       project: ${{ steps.p.outputs.project }}
@@ -28,23 +29,40 @@ jobs:
           P="${{ github.event.inputs.project }}"
           if [ -z "$P" ]; then P=$(git log -1 --name-only --format= | grep -E '^projects/[^/]+/RENDER$' | head -1 | cut -d/ -f2); fi
           echo "project=$P" >> "$GITHUB_OUTPUT"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - name: Mənbələri yüklə və kəs
+        run: python3 scripts/render.py prep projects/${{ steps.p.outputs.project }}
       - id: m
         run: echo "matrix=$(python3 scripts/render.py matrix projects/${{ steps.p.outputs.project }})" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: src
+          path: |
+            projects/${{ steps.p.outputs.project }}/src
+            projects/${{ steps.p.outputs.project }}/plan.resolved.json
+          retention-days: 1
+          compression-level: 0
 
   chunk:
     needs: plan
     runs-on: ubuntu-latest
+    timeout-minutes: 25
     strategy:
       fail-fast: true
       max-parallel: 20
       matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: src
+          path: projects/${{ needs.plan.outputs.project }}
       - name: Alətlər
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null
           if grep -q '"html"' projects/${{ needs.plan.outputs.project }}/plan.json; then
-            pip install -q playwright && python3 -m playwright install --with-deps chromium >/dev/null
+            pip install -q playwright
+            [ -x /usr/bin/google-chrome ] || python3 -m playwright install --with-deps chromium >/dev/null
           fi
       - name: Render chunk ${{ matrix.chunk }}
         run: python3 scripts/render.py chunk projects/${{ needs.plan.outputs.project }} ${{ matrix.chunk }}
@@ -58,9 +76,14 @@ jobs:
   final:
     needs: [plan, chunk]
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - uses: actions/download-artifact@v4
+        with:
+          name: src
+          path: projects/${{ needs.plan.outputs.project }}
       - uses: actions/download-artifact@v4
         with:
           pattern: chunk-*
