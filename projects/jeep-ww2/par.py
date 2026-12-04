@@ -6,7 +6,8 @@ def depth(img):
     d=sess.run(None,{sess.get_inputs()[0].name:x.transpose(2,0,1)[None].astype(np.float32)})[0][0]
     d=cv2.resize(d,(img.shape[1],img.shape[0]));d=(d-d.min())/(d.max()-d.min()+1e-6)
     return cv2.GaussianBlur(d,(0,0),6)
-def render(src,out,dur,move='push',crop=0.0,shake=0,fps=30,W=1280,H=720,region=None,flat=False):
+def render(src,out,dur,move='push',crop=0.0,shake=0,fps=30,W=1280,H=720,region=None,flat=False,hits=None):
+    # hits: partlayış/top atəşi anları (san, klipin içində) — kamera həmin anda silkələnir və 0.6 san-da sönür; səs effekti də eyni anlara qoyulur
     img=cv2.imread(src)
     if crop:
         h,w=img.shape[:2];c=int(w*crop);r=int(h*crop);img=img[r:h-r,c:w-c]
@@ -32,7 +33,10 @@ def render(src,out,dur,move='push',crop=0.0,shake=0,fps=30,W=1280,H=720,region=N
         mx=(xx-cx)/zz+cx - sx*dd ; my=(yy-cy)/zz+cy - sy*dd
         ox=(w-W)/2; oy=(h-H)/2
         jx=jy=0
-        if shake: amp=shake*max(0,np.sin(t*np.pi*6))**4; jx,jy=rng.normal(0,amp,2)
+        if hits:
+            ts=i/fps; amp=sum((shake or 9)*np.exp(-(ts-h)/0.18) for h in hits if 0<=ts-h<0.6)
+            if amp>0.3: jx,jy=rng.normal(0,amp,2)
+        elif shake: amp=shake*max(0,np.sin(t*np.pi*6))**4; jx,jy=rng.normal(0,amp,2)
         f=cv2.remap(img,(mx+ox+jx).astype(np.float32),(my+oy+jy).astype(np.float32),cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE)
         p.stdin.write(f.tobytes())
     p.stdin.close();p.wait()
