@@ -1,0 +1,18 @@
+# STATE — Old Road Stories
+- Kanal: Old Road Stories (Windsor youtube hesab 144796)
+- Mövzu: Stalin's Copy: How the USSR Built Its Cars From American Blueprints
+- Layihə: projects/stalin-copy
+- Yükləmə: 2026-12-05 12:03 Bakı, private + publish_at 2026-12-06T05:00:00+04:00
+- Başladı: 2026-12-04 22:47 Bakı
+
+- [x] 1 mövzu+araşdırma
+- [x] 2 ssenari
+- [x] 3 promptlar
+- [ ] 4 şəkillər (Modal)
+- [ ] 5 yoxlayıcı seçimi (picks.json)
+- [ ] 6 səs
+- [ ] 7 canlı kliplər
+- [ ] 8 render
+- [ ] 9 yekun yoxlama
+- [ ] 10 video+thumbnail repoda
+- [ ] 11 yükləmə

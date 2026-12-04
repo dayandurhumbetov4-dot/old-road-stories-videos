@@ -1,0 +1,67 @@
+<!doctype html><html><head><meta charset="utf-8"><script src="d3-array.min.js"></script><script src="d3-geo.min.js"></script><script src="topojson-client.min.js"></script><script src="world50m.js"></script><script src="world110m.js"></script>
+<style>html,body{margin:0;width:1280px;height:720px;overflow:hidden;background:#b9c4bf}
+#wrap{position:absolute;inset:0;transform-origin:55% 50%}svg{position:absolute;inset:0}
+.vig{position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(0,0,0,0) 55%,rgba(40,25,10,.55) 100%)}
+.grain{position:absolute;inset:0;opacity:.10;background-image:repeating-radial-gradient(circle at 17% 32%,#000 0 1px,transparent 1px 3px)}
+.title{position:absolute;left:46px;top:30px;font:700 36px/1.1 "DejaVu Serif",serif;color:#3a2a18;letter-spacing:2px;text-shadow:0 1px 0 #f3e6c8}
+.sub{position:absolute;left:48px;top:74px;font:700 18px "DejaVu Sans",sans-serif;color:#8a3b22;letter-spacing:3px}
+</style></head><body><div id="wrap"><svg id="s" width="1280" height="720"></svg></div><div class="grain"></div><div class="vig"></div>
+<div class="title" id="ti"></div><div class="sub" id="su"></div>
+<script>
+const W=1280,H=720,svg=document.getElementById('s'),NS='http://www.w3.org/2000/svg';
+const USSR=['Russia','Azerbaijan','Armenia','Georgia','Turkmenistan','Kazakhstan','Uzbekistan','Ukraine','Belarus','Lithuania','Latvia','Estonia','Moldova','Kyrgyzstan','Tajikistan'];
+const CFG={
+ blitz:{w:'50m',proj:()=>d3.geoConicConformal().rotate([-6,0]).center([0,49]).parallels([44,54]).scale(3600).translate([W*0.5,H*0.55]),
+  title:'BLITZKRIEG IN THE WEST',sub:'MAY – JUNE 1940',hl:{Germany:'#8f8f86',France:'#d9b9a6',Belgium:'#d9b9a6',Netherlands:'#d9b9a6',Luxembourg:'#d9b9a6'},
+  labels:[['GERMANY',[10.5,51],28,'#3b3b36'],['FRANCE',[2.2,46.6],30,'#7a2a1a'],['PARIS',[2.35,49.25],16,'#2c1c10'],['BELGIUM',[4.6,50.6],15,'#5a3a20'],['ENGLISH CHANNEL',[-2.5,50.1],13,'#3e5a6a']],
+  dots:[[2.35,48.86]],
+  routes:[{c:'#2b2b2b',w:10,t0:0.6,t1:4.0,pts:[[7.2,50.0],[5.6,49.75],[4.0,49.75],[2.6,50.0],[1.7,50.5]]},{c:'#2b2b2b',w:9,t0:1.4,t1:4.8,pts:[[6.2,51.6],[4.4,51.1],[3.3,50.8]]},{c:'#2b2b2b',w:9,t0:2.2,t1:5.2,pts:[[4.5,49.6],[3.5,49.1],[2.5,48.95]]}]},
+ birth:{w:'50m',proj:()=>d3.geoConicConformal().rotate([80,0]).center([0,41]).parallels([35,45]).scale(5200).translate([W*0.5,H*0.52]),
+  title:'WHERE THE JEEP WAS BORN',sub:'1940 – 1941',hl:{'United States of America':'#e2d3ae',Canada:'#cfd0c0'},
+  labels:[['CANADA',[-77.0,45.3],18,'#5a5a4a'],['Butler, Pa.',[-79.9,40.86],19,'#2c1c10',0],['Camp Holabird, Md.',[-76.55,39.28],19,'#2c1c10',0.9],['Toledo, Ohio',[-83.55,41.65],19,'#2c1c10',0],['Detroit',[-83.05,42.33],19,'#2c1c10',0],['WASHINGTON',[-77.03,38.6],15,'#3b3b36']],
+  dots:[[-79.9,40.86],[-76.55,39.28],[-83.55,41.65],[-83.05,42.33],[-77.03,38.9]],truck:true,
+  routes:[{c:'#a3261b',w:6,t0:0.8,t1:4.6,pts:[[-79.9,40.86],[-78.9,40.3],[-77.8,39.9],[-76.55,39.28]]}]},
+ fronts:{w:'110m',proj:()=>d3.geoNaturalEarth1().rotate([-20,0]).scale(225).translate([W*0.5,H*0.58]),
+  title:'EVERY FRONT OF THE WAR',sub:'THE JEEP GOES TO WAR · 1942–1945',hl:{'United States of America':'#c9c3a0'},
+  labels:[['USA',[-100,40],20,'#4a4a2a'],['NORTH AFRICA',[5,25],14,'#7a2a1a'],['ITALY',[15,44.5],13,'#7a2a1a'],['NORMANDY',[-2,52],13,'#7a2a1a'],['BURMA',[96,21],13,'#7a2a1a'],['PACIFIC',[160,-5],15,'#3e5a6a'],['SOVIET UNION',[70,60],18,'#7a2a1a']],
+  dots:[[10,34],[14,41],[-0.5,49.3],[96,20],[160,-9],[37.6,55.75]],
+  routes:[{c:'#a3261b',w:5,t0:0.5,t1:2.6,pts:[[-74,40.7],[-40,35],[-10,34],[10,34]]},{c:'#a3261b',w:5,t0:1.2,t1:3.2,pts:[[10,34],[14,41]]},{c:'#a3261b',w:5,t0:1.5,t1:3.6,pts:[[-74,40.7],[-40,48],[-10,50],[-0.5,49.3]]},{c:'#5a6b2a',w:5,t0:2.4,t1:4.8,pts:[[10,34],[40,20],[70,10],[90,15],[96,20]]}]},
+ lendlease:{w:'110m',proj:()=>d3.geoNaturalEarth1().rotate([-15,0]).scale(225).translate([W*0.5,H*0.6]),
+  title:'JEEPS FOR THE ALLIES',sub:'LEND-LEASE · 1941–1945',hl:Object.assign({'United States of America':'#c9c3a0','United Kingdom':'#b9c9a0'},Object.fromEntries(USSR.map(x=>[x,'#d9b9a6']))),
+  labels:[['USA',[-100,40],20,'#4a4a2a'],['BRITAIN',[-2,57.5],14,'#3a4a2a'],['SOVIET UNION',[75,60],24,'#7a2a1a'],['MURMANSK',[42,67],13,'#2c1c10'],['IRAN',[54,32],13,'#6b4b26']],
+  dots:[[33.1,68.97],[48.2,30.4],[-3,53.4]],
+  routes:[{c:'#3a4f7a',w:5,t0:0.5,t1:2.4,pts:[[-74,40.7],[-45,48],[-15,53],[-3,53.4]]},{c:'#3a4f7a',w:5,t0:1.0,t1:3.2,pts:[[-74,40.7],[-50,50],[-22,63],[0,70],[20,72.5],[33.1,68.97]]},{c:'#a3261b',w:5,t0:1.4,t1:4.6,pts:[[-74,40.7],[-40,15],[-15,-15],[18.4,-36],[40,-30],[55,-5],[62,15],[57.5,24.5],[52,27],[48.2,30.4]]}]},
+ korea:{w:'50m',proj:()=>d3.geoConicConformal().rotate([-127.5,0]).center([0,38]).parallels([33,43]).scale(3600).translate([W*0.5,H*0.5]),
+  title:'WAR AGAIN',sub:'KOREA · 1950–1953',hl:{'South Korea':'#c9c3a0','North Korea':'#d9b9a6',China:'#e0d0b8',Japan:'#d0cfc0'},
+  labels:[['NORTH KOREA',[127,40.4],24,'#7a2a1a'],['SOUTH KOREA',[128,36.3],22,'#4a4a2a'],['SEOUL',[127,37.35],15,'#2c1c10'],['PYONGYANG',[125.75,38.8],15,'#2c1c10'],['CHINA',[123.5,41.8],22,'#5a4a30'],['JAPAN',[132.5,34.7],18,'#4a4a3a'],['SEA OF JAPAN',[131,39],14,'#3e5a6a']],
+  dots:[[126.98,37.57],[125.75,39.03]],
+  routes:[]},
+};
+const m=new URLSearchParams(location.search).get('m')||'birth';const cfg=CFG[m];
+document.getElementById('ti').textContent=cfg.title;document.getElementById('su').textContent=cfg.sub;
+const WD=cfg.w==='50m'?W50m:W110m;const C=topojson.feature(WD,WD.objects.countries).features;
+const pr=cfg.proj(),path=d3.geoPath(pr);
+function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);(p||svg).appendChild(e);return e}
+el('rect',{x:0,y:0,width:W,height:H,fill:'#b9c4bf'});
+el('path',{d:path(d3.geoGraticule10()),fill:'none',stroke:'#8fa0a0','stroke-width':.5,'stroke-opacity':.4});
+for(const f of C){const n=f.properties.name;el('path',{d:path(f),fill:cfg.hl[n]||'#e9dcc0',stroke:'#8b7355','stroke-width':cfg.hl[n]?1.0:0.6,'stroke-opacity':.8})}
+const R=cfg.routes.map(r=>{const d=path({type:'LineString',coordinates:r.pts});
+ const sh=el('path',{d,fill:'none',stroke:'#000','stroke-opacity':.18,'stroke-width':r.w+4,'stroke-linecap':'round','stroke-linejoin':'round',transform:'translate(2,3)'});
+ const p=el('path',{d,fill:'none',stroke:r.c,'stroke-width':r.w,'stroke-linecap':'round','stroke-linejoin':'round'});
+ const L=p.getTotalLength();[p,sh].forEach(x=>{x.setAttribute('stroke-dasharray',L);x.setAttribute('stroke-dashoffset',L)});
+ const e=pr(r.pts[r.pts.length-1]),b=pr(r.pts[r.pts.length-2]);const a=Math.atan2(e[1]-b[1],e[0]-b[0])*180/Math.PI;
+ const hd=el('path',{d:`M0,0 L${-r.w*2.6},${-r.w*1.7} L${-r.w*2.6},${r.w*1.7}Z`,fill:r.c,transform:`translate(${e[0]},${e[1]}) rotate(${a})`,opacity:0});
+ return {r,p,sh,L,hd}});
+const dots=cfg.dots.map(ll=>{const p=pr(ll);const g=el('circle',{cx:p[0],cy:p[1],r:6,fill:'#2c1c10',stroke:'#f3e6c8','stroke-width':2,opacity:0});return g});
+const labs=cfg.labels.map(([t,ll,s,c,at])=>{const p=pr(ll);const x=el('text',{x:p[0]+(at!==undefined?14:0),y:p[1]+(at!==undefined?6:0),'font-family':at!==undefined?'DejaVu Sans':'DejaVu Serif','font-weight':700,'font-size':s,fill:c,'text-anchor':at!==undefined?'start':'middle','letter-spacing':at!==undefined?0:3,opacity:0,stroke:'#f3e6c8','stroke-width':at!==undefined?3:0,'paint-order':'stroke'});x.textContent=t;return [x,at]});
+let truck=null;if(cfg.truck){truck=el('g',{opacity:0});el('rect',{x:-12,y:-8,width:24,height:16,rx:3,fill:'#4b5320',stroke:'#f3e6c8','stroke-width':2},truck)}
+const ease=k=>k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;
+window.seek=function(t){
+ let prog=0;
+ for(const o of R){const k=Math.min(1,Math.max(0,(t-o.r.t0)/(o.r.t1-o.r.t0))),e=ease(k);o.p.setAttribute('stroke-dashoffset',o.L*(1-e));o.sh.setAttribute('stroke-dashoffset',o.L*(1-e));o.hd.setAttribute('opacity',k>=1?1:0);prog=e;
+  if(truck){const q=o.p.getPointAtLength(o.L*e);truck.setAttribute('transform',`translate(${q.x},${q.y})`);truck.setAttribute('opacity',k>0&&k<1?1:0)}}
+ dots.forEach(d=>d.setAttribute('opacity',Math.min(1,t/0.5)));
+ labs.forEach(([x,at])=>x.setAttribute('opacity',at===undefined?Math.min(1,t/0.6):Math.min(1,Math.max(0,(prog-at)*10+(at===0&&t>0.4?1:0)))));
+ document.getElementById('wrap').style.transform=`scale(${1+0.05*t/6})`;
+};seek(0);
+</script></body></html>
