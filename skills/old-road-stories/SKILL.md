@@ -43,7 +43,7 @@ Kanal: **Old Road Stories** (@OldRoadStoriesUS), ingilisdilli, ABŞ auditoriyas�
 
 ## 2. Ssenari
 - ~1700–1850 söz (12 dəq), sadə ingilis dili, ikinci şəxs ("You're 22, it's 1957…") və ya sənədli hekayə.
-- İlk 15 saniyə güiclü hook (yt-script skillinə bax). Retention üçün hər 60–90 saniyədə yeni sual/yenilik.
+- **İzləyici cəlbi (istifadəçi: "hər şey izləyicini cəlb etməlidir"):** ilk 15 saniyədə ən güclü canlı klip + şok fakt/sual (salam, kanal adı YOX), vəd ilk 30 saniyədə; hər 60–90 saniyədə "açıq döngü" ("but that was only the beginning…"); görüntü 6–7 saniyədən çox dəyişməz qalmır, canlı kliplər videoya bərabər paylanır; konkret rəqəmlər kartlarla; başlıq (≤60 simvol, maraq boşluğu) + thumbnail (2–4 iri söz, bir aydın obyekt/üz) bir cüt kimi; sonluq qısa + növbəti videoya keçid cümləsi.
 - Real faktlar: tarix, model, qiymət — WebSearch ilə yoxla, uydurma. Uydurma qəhrəman olarsa, təsvirdə "illustrative character" yaz.
 - Ssenarini istifadəçiyə göstərmək lazım deyil — o "yarat, render et, yüklə" deyib. ~1830 söz ≈ 12:00 (30–31 abzas, fəsillər PART I–IV).
 
