@@ -43,3 +43,9 @@ Siyahı bitəndə vidIQ outliers / WebSearch ilə 5 yeni mövzu tapıb sona əla
 - Konkret detal və rəqəm (maaş, kq, kalori, tarix) ümumi cümlədən güclüdür; rəqəm kartları ilə göstər.
 - Başlıq + thumbnail bir cüt kimi: başlıqda maraq boşluğu (≤60 simvol), thumbnail-də 2–4 iri söz, bir aydın obyekt/üz.
 - Sonluq: qısa güclü nəticə + növbəti videoya keçid cümləsi; uzun vida yoxdur.
+
+## Şəkil vaxt planı (2026-12-04 — bu bölmə tapşırıq mətnindəki saatlardan ÜSTÜNDÜR)
+- GitHub `imagegen` 20 job ilə ~100 şəkili ~70–75 dəqiqəyə çıxarır (ölçülüb: 57 şəkil ~40 dəq). Ona görə **jobs=20** işlət və run-ı vaxtından əvvəl LƏĞV ETMƏ.
+- Old Road Stories: 02:00 başla → promptları ~02:15-ə yaz və dərhal dispatch et → şəkillər ~03:30-a hazır. Ehtiyata (Pollinations/Cloudflare) yalnız **03:45**-də hələ bitməyən job-lar üçün keç (köhnə "03:00" qaydası ləğvdir). Cloudflare limiti Bakı 04:00-da yenilənir. Video 11:30-a qədər hazır olmalıdır — vaxt bol, tələsmə.
+- Pollinations balansı az qalıb (~$0.36 ≈ 70 şəkil, yenilənmir) — əsas mənbə GitHub-dur; Cloudflare gündə ~90 şəkil (Bakı 04:00-da yenilənir).
+- Şəkil sayı 90–100: vaxta sığır. Ehtiyat mənbələr də bitərsə, eyni şəklin fərqli hissəsinə yaxınlaşma ilə 80-ə qədər azaltmaq olar, amma kadr 7 saniyədən uzun dəyişməz qalmasın.
