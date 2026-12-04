@@ -7,6 +7,7 @@ Diktor x2.0 (orta ≈ -13 dB). Hər effekti orta səviyyəsinə görə avtomatik
 Musiqi: volume 0.35 + afade in 1.5 san; açar = diktor + bütün effektlərin cəmi (volume=3) ->
   sidechaincompress(threshold=0.015, ratio=10, attack=10, release=500): effekt gələndə musiqi geri çəkilir.
 Sonda: amix normalize=0 -> alimiter limit=0.95.
+QAYDA: hereket və detal səsləri YALNIZ canlı klip (vid_modal) saniyələrində; şəkil/3D/zoom kadrında yalnız fon.
 usage (python): from sfxmix import gain; g=gain('hoof.mp3','hereket', ss=4, t=10) -> ffmpeg volume=g
 """
 import subprocess,re
