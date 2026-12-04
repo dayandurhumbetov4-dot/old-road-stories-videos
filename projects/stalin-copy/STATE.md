@@ -8,7 +8,7 @@
 - [x] 1 mövzu+araşdırma
 - [x] 2 ssenari
 - [x] 3 promptlar
-- [ ] 4 şəkillər (Modal)
+- [x] 4 şəkillər (Modal, 309 namizəd img_modal/)
 - [ ] 5 yoxlayıcı seçimi (picks.json)
 - [x] 6 səs (aud/timeline.json, 722.7 s; vo.wav lokal)
 - [ ] 7 canlı kliplər
