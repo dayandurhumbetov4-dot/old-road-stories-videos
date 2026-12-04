@@ -35,3 +35,11 @@ Siyahı bitəndə vidIQ outliers / WebSearch ilə 5 yeni mövzu tapıb sona əla
   - Format: [{name, image (layihəyə nisbi yol, məs. "img/a01.jpg"), prompt}]. Prompt: kadrdakı hadisəni və HƏRƏKƏTİ aydın yaz ("the horse walks forward stepping through mud, wheels turn, camera tracks sideways"). Dispatch: `gh api -X POST repos/dayandurhumbetov4-dot/old-road-stories-videos/actions/workflows/vidgen_modal.yml/dispatches -f ref=main -f 'inputs[project]=<p>' -f 'inputs[model]=wan5' -f 'inputs[motion]=motion_wan.json'` (ltx13 üçün ikinci dispatch). Nəticə `projects/<p>/vid_modal/<name>_<model>.mp4` (git pull). Şəkillər yoxlanandan dərhal sonra başlat.
   - Videoya qoyanda: 1280x720-ə miqyasla (Wan: scale+crop 704→720; LTX: lanczos böyüt), səhnə müddətinə kəs (uzun səhnədə klipdən sonra eyni şəklin Ken Burns-u ilə davam et). Hər klipi 6–8 kadrlıq vərəqlə yoxla: əyilən/əriyən ayaq, üz, artıq əza, mətn, qəfil üslub dəyişməsi varsa — klipi atma, illüstrasiyanın sadə hərəkəti qalsın.
   - Aylıq büdcə: iki kanal × gündə 1 video ≈ $25/ay — 3 Wan + 10 LTX-dən çox etmə.
+
+## İzləyici cəlbi (2026-12-04, istifadəçi: "hər şey izləyicini cəlb etməlidir")
+- İlk 15 saniyə: ən güclü canlı klip + şok fakt/sual ilə başla; giriş, salam, kanal adı YOX. Mövzunun vədini ilk 30 saniyədə ver.
+- Hər 60–90 saniyədə "açıq döngü": yeni sual və ya gərginlik ("but that was only the beginning…"), cavabı bir az sonra.
+- Görüntü 6–7 saniyədən çox dəyişməz qalmır; canlı kliplər videoya bərabər paylanır (ilk 15 san, ortada, sonluqdan əvvəl).
+- Konkret detal və rəqəm (maaş, kq, kalori, tarix) ümumi cümlədən güclüdür; rəqəm kartları ilə göstər.
+- Başlıq + thumbnail bir cüt kimi: başlıqda maraq boşluğu (≤60 simvol), thumbnail-də 2–4 iri söz, bir aydın obyekt/üz.
+- Sonluq: qısa güclü nəticə + növbəti videoya keçid cümləsi; uzun vida yoxdur.
