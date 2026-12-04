@@ -10,7 +10,7 @@
 - [x] 3 promptlar
 - [ ] 4 şəkillər (Modal)
 - [ ] 5 yoxlayıcı seçimi (picks.json)
-- [ ] 6 səs
+- [x] 6 səs (aud/timeline.json, 722.7 s; vo.wav lokal)
 - [ ] 7 canlı kliplər
 - [ ] 8 render
 - [ ] 9 yekun yoxlama

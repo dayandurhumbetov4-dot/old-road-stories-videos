@@ -1,0 +1,24 @@
+explosion distant|109734|double hit distant orchestra.aiff|5|https://cdn.freesound.org/previews/109/109734_1868848-hq.mp3
+explosion distant|109733|double hit distant cheer.aiff|9|https://cdn.freesound.org/previews/109/109733_1868848-hq.mp3
+old car engine|573178|Old car engine stutter start truck 88.2 |64|https://cdn.freesound.org/previews/573/573178_97550-hq.mp3
+old car engine|511766|old_car_start_stop.wav|19|https://cdn.freesound.org/previews/511/511766_6753194-hq.mp3
+shovel digging|453430|construction backhoe digging up street s|102|https://cdn.freesound.org/previews/453/453430_612689-hq.mp3
+shovel digging|18770|shovel.flac|28|https://cdn.freesound.org/previews/18/18770_57789-hq.mp3
+lathe machine|765962|Lathe Machine|35|https://cdn.freesound.org/previews/765/765962_15695818-hq.mp3
+lathe machine|783832|Milling Machine motor|5|https://cdn.freesound.org/previews/783/783832_12024110-hq.mp3
+blizzard wind|877972|Wind Storm Gusts, Synthesized|32|https://cdn.freesound.org/previews/877/877972_19512113-hq.mp3
+blizzard wind|679941|blizzard looped.aif|8|https://cdn.freesound.org/previews/679/679941_9393014-hq.mp3
+air raid siren|336640|Alarm, Air Raid Siren, Test, Devonport, |77|https://cdn.freesound.org/previews/336/336640_3281519-hq.mp3
+air raid siren|607382|Long Air Raid Siren.wav|30|https://cdn.freesound.org/previews/607/607382_13349052-hq.mp3
+city street 1930s|438140|G16-16-1930s City Traffic.wav|44|https://cdn.freesound.org/previews/438/438140_2524442-hq.mp3
+city street 1930s|786137|AMBCity-EXT_STREET-Street Ambiance In Ka|35|https://cdn.freesound.org/previews/786/786137_16787921-hq.mp3
+office clock ticking|790232|Clock|24|https://cdn.freesound.org/previews/790/790232_16786392-hq.mp3
+office clock ticking|457651|JM_HOME&OFFICE_Clock 01 - Small - Tick-T|28|https://cdn.freesound.org/previews/457/457651_1535323-hq.mp3
+metal workshop|453365|sheet metal pieces drag on workshop floo|58|https://cdn.freesound.org/previews/453/453365_612689-hq.mp3
+metal workshop|453366|sheet metal pieces drag on workshop floo|47|https://cdn.freesound.org/previews/453/453366_612689-hq.mp3
+explosion|869468|Experimental_Explosion_8|6|https://cdn.freesound.org/previews/869/869468_19205925-hq.mp3
+explosion|165909|Explosion 3.wav|7|https://cdn.freesound.org/previews/165/165909_1445941-hq.mp3
+explosion|587444|Explosion / Gun - 2|6|https://cdn.freesound.org/previews/587/587444_5487341-hq.mp3
+ERR ice crack
+ERR car engine drive by
+ERR bombing war
