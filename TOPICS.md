@@ -62,3 +62,10 @@ Səbəb: "How the Jeep Won WW2" videosunda ilk 5 dəqiqədə ~15 süni intellekt
 - Old Road Stories: 02:00 başla → promptları ~02:15-ə yaz və dərhal dispatch et → şəkillər ~03:30-a hazır. Ehtiyata (Pollinations/Cloudflare) yalnız **03:45**-də hələ bitməyən job-lar üçün keç (köhnə "03:00" qaydası ləğvdir). Cloudflare limiti Bakı 04:00-da yenilənir. Video 11:30-a qədər hazır olmalıdır — vaxt bol, tələsmə.
 - Pollinations balansı az qalıb (~$0.36 ≈ 70 şəkil, yenilənmir) — əsas mənbə GitHub-dur; Cloudflare gündə ~90 şəkil (Bakı 04:00-da yenilənir).
 - Şəkil sayı 90–100: vaxta sığır. Ehtiyat mənbələr də bitərsə, eyni şəklin fərqli hissəsinə yaxınlaşma ilə 80-ə qədər azaltmaq olar, amma kadr 7 saniyədən uzun dəyişməz qalmasın.
+
+## Limit bitəndə davam (2026-12-04, istifadəçi qaydası)
+Claude limiti iş ortasında bitərsə sessiya dayanır və özü davam edə bilmir. Ona görə:
+- **Hər addımdan sonra yadda saxla:** layihə qovluğunda `STATE.md` saxla — hər addım bitən kimi `[x]` qeyd et və DƏRHAL commit + push et. Addımlar: 1 mövzu+araşdırma · 2 ssenari · 3 promptlar · 4 şəkillər (Modal) · 5 yoxlayıcı seçimi (`picks.json`) · 6 səs · 7 canlı kliplər · 8 render · 9 yekun yoxlama · 10 video+thumbnail repoda · 11 yükləmə planlandı/edildi. Ara nəticələri (ssenari, promptlar, picks, səs faylının siyahısı, yoxlama hesabatları) də commit et ki, yeni sessiya onları təkrar etməsin.
+- `STATE.md`-nin başında: kanal, mövzu, layihə qovluğu, yükləmə vaxtı (12:02/12:03), Windsor hesabı.
+- **Bərpa tapşırığı** ("Gecə videosu — davam") hər gün Bakı 04:37, 08:37 və 12:37-də işləyir: yarımçıq `STATE.md` tapsa, son `[x]`-dən sonrakı addımdan davam edir; video hazırdırsa və 12:00-dan sonradırsa, kanalda yoxlayıb yükləyir. Görüləcək iş yoxdursa dərhal bitir.
+- Yeni gecə videosu başlayanda əvvəlki layihədə yarımçıq `STATE.md` varsa — əvvəl ONU bitir (yükləməsi qalıbsa yüklə), sonra yenisinə keç.
