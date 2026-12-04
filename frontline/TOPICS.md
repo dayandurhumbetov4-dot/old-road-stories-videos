@@ -3,7 +3,7 @@
 Gecə tapşırığı ilk `[ ]` mövzunu götürür; yükləndikdən sonra `[x]` + tarix + link yazıb commit edir.
 Siyahı bitəndə vidIQ outliers / WebSearch ilə "Day by Day" formatında yeni döyüşlər əlavə et.
 
-- [ ] Operation Bagration, Day by Day (1944)
+- [x] Operation Bagration, Day by Day (1944) — 2026-12-04 — istifadəçi özü yükləyib
 - [ ] The Battle of Kursk, Day by Day (1943)
 - [ ] The Fall of France, Day by Day (1940)
 - [ ] The Battle of Moscow, Day by Day (1941–1942)
