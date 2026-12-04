@@ -1,6 +1,18 @@
 import json,math,os,sys,concurrent.futures as cf
 sys.path.insert(0,'.');import par
 seq=json.load(open('seq.json'))
+# Qayda: at/heyvan və maşın kadrlarında 3D parallax YOX (başı gedib-gəlir, gövdə əyilir) -> flat
+FLATW=('horse','cavalry','mule','donkey','ox ','oxen','camel','dog','cattle','truck','car ','cars','jeep','tank','vehicle','wagon','cart','tractor','bus','motorcycle','locomotive','train','sedan','pickup','convoy','studebaker','limousine')
+FLAT=set()
+try:
+    import shots
+    for p,L in shots.P.items():
+        k=0
+        for x in L:
+            if x[0]=='img':
+                if any(w in str(x[1]).lower() for w in FLATW): FLAT.add(f"img/p{p:02d}_{k}.jpg")
+                k+=1
+except Exception as e: print('shots import failed, flat list empty',e)
 REG=[None,(0.0,0.12,0.66,0.78),(0.34,0.10,1.0,0.76),None]
 MOV=['push','right','left','pull']
 jobs=[];out=[]
@@ -14,8 +26,9 @@ for i,s in enumerate(seq):
 open('order.txt','w').write('\n'.join(out))
 def go(j):
     src,fn,d,mv,rg,sh=j
+    fl=src in FLAT
     if os.path.exists(fn): return fn
-    par.render(src,fn+'.tmp.mp4',d,mv,0.025,sh,region=rg); os.rename(fn+'.tmp.mp4',fn); return fn
+    par.render(src,fn+'.tmp.mp4',d,mv,0.025,sh,region=rg,flat=fl); os.rename(fn+'.tmp.mp4',fn); return fn
 with cf.ProcessPoolExecutor(2) as ex:
     for k,f in enumerate(ex.map(go,jobs)):
         if k%10==0: print(k,len(jobs),f,flush=True)

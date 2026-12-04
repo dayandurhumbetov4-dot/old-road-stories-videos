@@ -6,7 +6,7 @@ def depth(img):
     d=sess.run(None,{sess.get_inputs()[0].name:x.transpose(2,0,1)[None].astype(np.float32)})[0][0]
     d=cv2.resize(d,(img.shape[1],img.shape[0]));d=(d-d.min())/(d.max()-d.min()+1e-6)
     return cv2.GaussianBlur(d,(0,0),6)
-def render(src,out,dur,move='push',crop=0.0,shake=0,fps=30,W=1280,H=720,region=None):
+def render(src,out,dur,move='push',crop=0.0,shake=0,fps=30,W=1280,H=720,region=None,flat=False):
     img=cv2.imread(src)
     if crop:
         h,w=img.shape[:2];c=int(w*crop);r=int(h*crop);img=img[r:h-r,c:w-c]
@@ -18,6 +18,7 @@ def render(src,out,dur,move='push',crop=0.0,shake=0,fps=30,W=1280,H=720,region=N
     n=int(round(dur*fps))
     p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(fps),'-i','-','-c:v','libx264','-preset','veryfast','-crf','16','-pix_fmt','yuv420p',out],stdin=subprocess.PIPE)
     dd=cv2.resize(d,(W,H))
+    if flat: dd=np.full_like(dd,0.5)  # atlar/maşınlar: dərinliksiz sadə zoom/pan (şəkil əyilmir)
     rng=np.random.default_rng(1)
     for i in range(n):
         t=i/max(n-1,1); e=t*t*(3-2*t)
