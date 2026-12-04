@@ -5,7 +5,7 @@ on:
       project: {description: "projects/<name>", required: true}
       prompts: {description: "prompts json file in the project", required: false, default: "prompts_fix.json"}
       out: {description: "output folder in the project", required: false, default: "img_modal"}
-      model: {description: "klein | qwen", required: false, default: "klein"}
+      model: {description: "klein | qwen | qwenfast", required: false, default: "klein"}
       steps: {description: "qwen steps", required: false, default: "30"}
 permissions: {contents: write}
 jobs:

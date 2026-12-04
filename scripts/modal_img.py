@@ -35,16 +35,25 @@ def dl_qwen():
     snapshot_download(QR); vol.commit(); return "ok"
 
 @app.function(image=image, volumes={"/cache": vol}, gpu="H100", timeout=3600)
-def gen_qwen(items, steps=30):
-    import io, time, torch
-    from diffusers import DiffusionPipeline
+def gen_qwen(items, steps=30, fast=False):
+    import io, time, math, torch
+    from diffusers import DiffusionPipeline, FlowMatchEulerDiscreteScheduler
     t0 = time.time()
-    pipe = DiffusionPipeline.from_pretrained(QR, torch_dtype=torch.bfloat16).to("cuda")
+    if fast:
+        sc = FlowMatchEulerDiscreteScheduler.from_config({"base_image_seq_len": 256, "base_shift": math.log(3), "invert_sigmas": False,
+            "max_image_seq_len": 8192, "max_shift": math.log(3), "num_train_timesteps": 1000, "shift": 1.0, "shift_terminal": None,
+            "stochastic_sampling": False, "time_shift_type": "exponential", "use_beta_sigmas": False, "use_dynamic_shifting": True,
+            "use_exponential_sigmas": False, "use_karras_sigmas": False})
+        pipe = DiffusionPipeline.from_pretrained(QR, scheduler=sc, torch_dtype=torch.bfloat16).to("cuda")
+        pipe.load_lora_weights("lightx2v/Qwen-Image-Lightning", weight_name="Qwen-Image-Lightning-8steps-V1.0.safetensors")
+        steps = 8
+    else:
+        pipe = DiffusionPipeline.from_pretrained(QR, torch_dtype=torch.bfloat16).to("cuda")
     print(f"loaded {time.time()-t0:.0f}s", flush=True); out = {}
     for it in items:
         t = time.time()
         img = pipe(prompt=it["prompt"], negative_prompt=NEG, width=1664, height=928, num_inference_steps=steps,
-                   true_cfg_scale=4.0, generator=torch.Generator("cuda").manual_seed(it.get("seed", 7))).images[0]
+                   true_cfg_scale=1.0 if fast else 4.0, generator=torch.Generator("cuda").manual_seed(it.get("seed", 7))).images[0]
         img = img.resize((1280, 720))
         b = io.BytesIO(); img.save(b, "JPEG", quality=93); out[it["name"]] = b.getvalue()
         print(f"{it['name']} {time.time()-t:.1f}s", flush=True)
@@ -53,8 +62,8 @@ def gen_qwen(items, steps=30):
 @app.local_entrypoint()
 def main(project: str, prompts: str = "prompts_fix.json", out: str = "img_modal", model: str = "klein", steps: int = 30):
     d = pathlib.Path("projects") / project; items = json.load(open(d / prompts))
-    if model == "qwen":
-        print(dl_qwen.remote()); res = gen_qwen.remote(items, steps)
+    if model in ("qwen", "qwenfast"):
+        print(dl_qwen.remote()); res = gen_qwen.remote(items, steps, model == "qwenfast")
     else:
         res = gen.remote(items)
     o = d / out; o.mkdir(exist_ok=True)
