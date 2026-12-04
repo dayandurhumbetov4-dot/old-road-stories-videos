@@ -1,20 +1,31 @@
-# Frontline Days — mövzu növbəsi (WW2 döyüşləri, animasiyalı xəritədə gün-gün)
+# Frontline Days — mövzu növbəsi
+
+## FORMAT DƏYİŞDİ (2026-12-04) — bu bölmə tapşırıq mətnindəki "Day by Day / xəritələr" təlimatından ÜSTÜNDÜR
+Yeni ana xətt: **"Bir əsgərin gözü ilə"** (Your Life as… / You're 19…). Generallar və xəritələr yox — bir sıravi əsgərin həyatı ikinci şəxsdə ("you") danışılır:
+çağırış, təlim, yemək, maaş, məktublar, yük, yuxu, qorxu, ilk döyüş, yaralanma/əsirlik, evə qayıdış. Hər video bir (kompozit) əsgəri izləyir; faktlar mənbələrlə yoxlanır.
+- Uzunluq 18–22 dəq (max 22:30); fayl 92–96 MB.
+- Ssenari: ilk 15 san güclü hook ("You're 19. ..."), sonra gün/ay ardıcıllığı ilə həyat; hər 2–3 dəq rəqəm kartı (maaş, kalori, yük kq, məsafə).
+- Vizual: AI illüstrasiyalar, eyni əsgər personajı bütün videoda (prompt-da sabit təsvir: yaş, forma, üz); xəritə yalnız 1–3 qısa kadr.
+- Hərəkət: kadrlarda canlı hərəkət qatları (yeriyən əsgərlər, gedən maşınlar, təyyarələr, tüstü/od/yağış/qar hissəcikləri) — hərəkət sistemi hazır olana qədər indiki 3D parallax + hissəcik qatları.
+- Description sonunda: "Characters are composites based on real accounts." + AI açıqlaması.
+- Başlıq nümunəsi: "You're 18 and Drafted: Your Life as a GI in WW2". Rəqib kanal Life on the Front-un başlıqlarını təkrarlama.
 
 Gecə tapşırığı ilk `[ ]` mövzunu götürür; yükləndikdən sonra `[x]` + tarix + link yazıb commit edir.
-Siyahı bitəndə vidIQ outliers / WebSearch ilə "Day by Day" formatında yeni döyüşlər əlavə et.
+Siyahı bitəndə WebSearch ilə eyni formatda yeni mövzular əlavə et.
 
-- [x] Operation Bagration, Day by Day (1944) — 2026-12-04 — istifadəçi özü yükləyib
-- [ ] The Battle of Kursk, Day by Day (1943)
-- [ ] The Fall of France, Day by Day (1940)
-- [ ] The Battle of Moscow, Day by Day (1941–1942)
-- [ ] The Battle of Berlin, Day by Day (1945)
-- [ ] Operation Market Garden, Day by Day (1944)
-- [ ] The Battle of El Alamein, Day by Day (1942)
-- [ ] The Battle of Okinawa, Day by Day (1945)
-- [ ] The Battle of Midway, Hour by Hour (1942)
-- [ ] The Battle of Britain, Day by Day (1940)
-- [ ] The Siege of Leningrad, Month by Month (1941–1944)
-- [ ] Iwo Jima, Day by Day (1945)
+- [x] Operation Bagration, Day by Day (1944) — 2026-12-04 (köhnə format)
+- [ ] You're 18 and Drafted: Your Life as a GI in WW2 (1942–1945)
+- [ ] Your Life as an American POW in a German Stalag (1944–1945)
+- [ ] You're 19 in a Sherman Tank: Your Life in Normandy (1944)
+- [ ] Your Life as a Paratrooper on D-Day Night (101st Airborne)
+- [ ] Your Life as a Navajo Code Talker in the Pacific
+- [ ] Your Life on a Liberty Ship Convoy Across the Atlantic (1942)
+- [ ] Your Life as a Japanese-American Soldier in the 442nd (1943–1945)
+- [ ] You're 18 and Drafted: Your Life as a Soldier in the Korean War
+- [ ] Your Life as a Soviet Woman Sniper (1942–1944)
+- [ ] Your Life as a Navy Corpsman on Okinawa (1945)
+- [ ] Your Life as a US Army Nurse in WW2
+- [ ] The Soldier Who Kept Fighting for 29 Years: Your Life as Hiroo Onoda
 
 ## Qənaət rejimi (Claude limiti — hər gecə 2 video sığmalıdır)
 - Kodu sıfırdan yazma: `projects/stalin-studebaker/` şablonunu kopyala, yalnız `script.txt` və `shots.py`-ni yenilə.
