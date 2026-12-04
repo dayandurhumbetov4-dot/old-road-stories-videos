@@ -1,0 +1,1145 @@
+[
+{
+"kind": "img",
+"dur": 6.815,
+"p": 0,
+"j": 0,
+"name": "z01",
+"src": "img/z01.jpg",
+"t0": 0
+},
+{
+"kind": "img",
+"dur": 6.815,
+"p": 0,
+"j": 1,
+"name": "z02",
+"src": "img/z02.jpg",
+"t0": 6.815
+},
+{
+"kind": "img",
+"dur": 6.815,
+"p": 0,
+"j": 2,
+"name": "z03",
+"src": "img/z03.jpg",
+"t0": 13.63
+},
+{
+"kind": "title",
+"dur": 4.0,
+"p": 0,
+"j": 3,
+"src": "clips/h00_3.mp4",
+"url": "card.html?k=title&n=STALIN%27S+COPY&l=HOW+DETROIT+BUILT+THE+SOVIET+CAR",
+"t0": 20.445
+},
+{
+"kind": "img",
+"dur": 6.815,
+"p": 0,
+"j": 4,
+"name": "z04",
+"src": "img/z04.jpg",
+"t0": 24.445
+},
+{
+"kind": "title",
+"dur": 4.0,
+"p": 1,
+"j": 0,
+"src": "clips/h01_0.mp4",
+"url": "card.html?k=title&n=PART+I&l=THE+DEAL",
+"t0": 31.26
+},
+{
+"kind": "img",
+"dur": 5.146,
+"p": 1,
+"j": 1,
+"name": "a01",
+"src": "img/a01.jpg",
+"t0": 35.26
+},
+{
+"kind": "stat",
+"dur": 4.5,
+"p": 1,
+"j": 2,
+"src": "clips/h01_2.mp4",
+"url": "card.html?k=stat&n=20%2C000%2C000%2B&l=CARS+AND+TRUCKS+IN+AMERICA&s=1928",
+"t0": 40.406
+},
+{
+"kind": "img",
+"dur": 5.146,
+"p": 1,
+"j": 3,
+"name": "a02",
+"src": "img/a02.jpg",
+"t0": 44.906
+},
+{
+"kind": "stat",
+"dur": 4.5,
+"p": 1,
+"j": 4,
+"src": "clips/h01_4.mp4",
+"url": "card.html?k=stat&n=20%2C000&l=CARS+IN+THE+SOVIET+UNION&s=1928+%C2%B7+ROUGHLY",
+"t0": 50.052
+},
+{
+"kind": "img",
+"dur": 5.978,
+"p": 2,
+"j": 0,
+"name": "a03",
+"src": "img/a03.jpg",
+"t0": 54.552
+},
+{
+"kind": "img",
+"dur": 5.978,
+"p": 2,
+"j": 1,
+"name": "a04",
+"src": "img/a04.jpg",
+"t0": 60.53
+},
+{
+"kind": "img",
+"dur": 5.978,
+"p": 2,
+"j": 2,
+"name": "a05",
+"src": "img/a05.jpg",
+"t0": 66.508
+},
+{
+"kind": "img",
+"dur": 5.978,
+"p": 2,
+"j": 3,
+"name": "a06",
+"src": "img/a06.jpg",
+"t0": 72.486
+},
+{
+"kind": "map",
+"dur": 7.0,
+"p": 3,
+"j": 0,
+"src": "clips/h03_0.mp4",
+"url": "map.html?m=deal",
+"t0": 78.464
+},
+{
+"kind": "img",
+"dur": 6.76,
+"p": 3,
+"j": 1,
+"name": "a07",
+"src": "img/a07.jpg",
+"t0": 85.464
+},
+{
+"kind": "img",
+"dur": 6.76,
+"p": 3,
+"j": 2,
+"name": "a08",
+"src": "img/a08.jpg",
+"t0": 92.224
+},
+{
+"kind": "stat",
+"dur": 4.5,
+"p": 3,
+"j": 3,
+"src": "clips/h03_3.mp4",
+"url": "card.html?k=stat&n=72%2C000&l=FORD+CARS+AND+TRUCKS+IN+KITS&s=THE+1929+AGREEMENT",
+"t0": 98.984
+},
+{
+"kind": "img",
+"dur": 6.76,
+"p": 3,
+"j": 4,
+"name": "a09",
+"src": "img/a09.jpg",
+"t0": 103.484
+},
+{
+"kind": "img",
+"dur": 6.079,
+"p": 4,
+"j": 0,
+"name": "a10",
+"src": "img/a10.jpg",
+"t0": 110.244
+},
+{
+"kind": "img",
+"dur": 6.079,
+"p": 4,
+"j": 1,
+"name": "a11",
+"src": "img/a11.jpg",
+"t0": 116.323
+},
+{
+"kind": "img",
+"dur": 6.079,
+"p": 4,
+"j": 2,
+"name": "a12",
+"src": "img/a12.jpg",
+"t0": 122.402
+},
+{
+"kind": "img",
+"dur": 6.079,
+"p": 4,
+"j": 3,
+"name": "a13",
+"src": "img/a13.jpg",
+"t0": 128.481
+},
+{
+"kind": "img",
+"dur": 5.951,
+"p": 5,
+"j": 0,
+"name": "a14",
+"src": "img/a14.jpg",
+"t0": 134.56
+},
+{
+"kind": "img",
+"dur": 5.951,
+"p": 5,
+"j": 1,
+"name": "a15",
+"src": "img/a15.jpg",
+"t0": 140.511
+},
+{
+"kind": "img",
+"dur": 5.951,
+"p": 5,
+"j": 2,
+"name": "a16",
+"src": "img/a16.jpg",
+"t0": 146.462
+},
+{
+"kind": "img",
+"dur": 5.951,
+"p": 5,
+"j": 3,
+"name": "a17",
+"src": "img/a17.jpg",
+"t0": 152.413
+},
+{
+"kind": "map",
+"dur": 7.0,
+"p": 6,
+"j": 0,
+"src": "clips/h06_0.mp4",
+"url": "map.html?m=volga",
+"t0": 158.364
+},
+{
+"kind": "img",
+"dur": 5.586,
+"p": 6,
+"j": 1,
+"name": "a18",
+"src": "img/a18.jpg",
+"t0": 165.364
+},
+{
+"kind": "img",
+"dur": 5.586,
+"p": 6,
+"j": 2,
+"name": "a19",
+"src": "img/a19.jpg",
+"t0": 170.95
+},
+{
+"kind": "img",
+"dur": 5.586,
+"p": 6,
+"j": 3,
+"name": "a20",
+"src": "img/a20.jpg",
+"t0": 176.536
+},
+{
+"kind": "img",
+"dur": 5.586,
+"p": 6,
+"j": 4,
+"name": "a21",
+"src": "img/a21.jpg",
+"t0": 182.122
+},
+{
+"kind": "img",
+"dur": 6.423,
+"p": 7,
+"j": 0,
+"name": "a22",
+"src": "img/a22.jpg",
+"t0": 187.708
+},
+{
+"kind": "img",
+"dur": 6.423,
+"p": 7,
+"j": 1,
+"name": "a23",
+"src": "img/a23.jpg",
+"t0": 194.131
+},
+{
+"kind": "title",
+"dur": 4.0,
+"p": 7,
+"j": 2,
+"src": "clips/h07_2.mp4",
+"url": "card.html?k=title&n=JANUARY+1%2C+1932&l=THE+PLANT+ON+THE+VOLGA+OPENS",
+"t0": 200.554
+},
+{
+"kind": "img",
+"dur": 6.423,
+"p": 7,
+"j": 3,
+"name": "a24",
+"src": "img/a24.jpg",
+"t0": 204.554
+},
+{
+"kind": "title",
+"dur": 4.0,
+"p": 8,
+"j": 0,
+"src": "clips/h08_0.mp4",
+"url": "card.html?k=title&n=PART+II&l=THE+FORD+ON+THE+VOLGA",
+"t0": 210.977
+},
+{
+"kind": "img",
+"dur": 7.512,
+"p": 8,
+"j": 1,
+"name": "b01",
+"src": "img/b01.jpg",
+"t0": 214.977
+},
+{
+"kind": "img",
+"dur": 7.512,
+"p": 8,
+"j": 2,
+"name": "b02",
+"src": "img/b02.jpg",
+"t0": 222.489
+},
+{
+"kind": "stat",
+"dur": 4.5,
+"p": 8,
+"j": 3,
+"src": "clips/h08_3.mp4",
+"url": "card.html?k=stat&n=41%2C917&l=GAZ-A+CARS+BUILT&s=1932%E2%80%931936",
+"t0": 230.001
+},
+{
+"kind": "img",
+"dur": 7.512,
+"p": 8,
+"j": 4,
+"name": "b03",
+"src": "img/b03.jpg",
+"t0": 234.501
+},
+{
+"kind": "img",
+"dur": 6.762,
+"p": 9,
+"j": 0,
+"name": "b04",
+"src": "img/b04.jpg",
+"t0": 242.013
+},
+{
+"kind": "img",
+"dur": 6.762,
+"p": 9,
+"j": 1,
+"name": "b05",
+"src": "img/b05.jpg",
+"t0": 248.775
+},
+{
+"kind": "img",
+"dur": 6.762,
+"p": 9,
+"j": 2,
+"name": "b06",
+"src": "img/b06.jpg",
+"t0": 255.537
+},
+{
+"kind": "img",
+"dur": 6.762,
+"p": 9,
+"j": 3,
+"name": "b07",
+"src": "img/b07.jpg",
+"t0": 262.299
+},
+{
+"kind": "img",
+"dur": 4.672,
+"p": 10,
+"j": 0,
+"name": "b08",
+"src": "img/b08.jpg",
+"t0": 269.061
+},
+{
+"kind": "img",
+"dur": 4.672,
+"p": 10,
+"j": 1,
+"name": "b09",
+"src": "img/b09.jpg",
+"t0": 273.733
+},
+{
+"kind": "img",
+"dur": 4.672,
+"p": 10,
+"j": 2,
+"name": "b10",
+"src": "img/b10.jpg",
+"t0": 278.405
+},
+{
+"kind": "img",
+"dur": 4.672,
+"p": 10,
+"j": 3,
+"name": "b11",
+"src": "img/b11.jpg",
+"t0": 283.077
+},
+{
+"kind": "img",
+"dur": 6.527,
+"p": 11,
+"j": 0,
+"name": "b12",
+"src": "img/b12.jpg",
+"t0": 287.749
+},
+{
+"kind": "stat",
+"dur": 4.5,
+"p": 11,
+"j": 1,
+"src": "clips/h11_1.mp4",
+"url": "card.html?k=stat&n=1%2C000%2C000&l=GAZ-AA+TRUCKS+BY+1938&s=NEARLY+ONE+MILLION+%22POLUTORKAS%22",
+"t0": 294.276
+},
+{
+"kind": "img",
+"dur": 6.527,
+"p": 11,
+"j": 2,
+"name": "b13",
+"src": "img/b13.jpg",
+"t0": 298.776
+},
+{
+"kind": "img",
+"dur": 6.527,
+"p": 11,
+"j": 3,
+"name": "b14",
+"src": "img/b14.jpg",
+"t0": 305.303
+},
+{
+"kind": "img",
+"dur": 6.981,
+"p": 12,
+"j": 0,
+"name": "b15",
+"src": "img/b15.jpg",
+"t0": 311.83
+},
+{
+"kind": "img",
+"dur": 6.981,
+"p": 12,
+"j": 1,
+"name": "b16",
+"src": "img/b16.jpg",
+"t0": 318.811
+},
+{
+"kind": "stat",
+"dur": 4.5,
+"p": 12,
+"j": 2,
+"src": "clips/h12_2.mp4",
+"url": "card.html?k=stat&n=62%2C888&l=GAZ-M1+%22EMKA%22+SEDANS+BUILT&s=BASED+ON+THE+1934+FORD+MODEL+40",
+"t0": 325.792
+},
+{
+"kind": "img",
+"dur": 6.981,
+"p": 12,
+"j": 3,
+"name": "b17",
+"src": "img/b17.jpg",
+"t0": 330.292
+},
+{
+"kind": "img",
+"dur": 6.981,
+"p": 12,
+"j": 4,
+"name": "b18",
+"src": "img/b18.jpg",
+"t0": 337.273
+},
+{
+"kind": "img",
+"dur": 7.492,
+"p": 13,
+"j": 0,
+"name": "b19",
+"src": "img/b19.jpg",
+"t0": 344.254
+},
+{
+"kind": "img",
+"dur": 7.492,
+"p": 13,
+"j": 1,
+"name": "b20",
+"src": "img/b20.jpg",
+"t0": 351.746
+},
+{
+"kind": "img",
+"dur": 7.492,
+"p": 13,
+"j": 2,
+"name": "b21",
+"src": "img/b21.jpg",
+"t0": 359.238
+},
+{
+"kind": "img",
+"dur": 7.492,
+"p": 13,
+"j": 3,
+"name": "b22",
+"src": "img/b22.jpg",
+"t0": 366.73
+},
+{
+"kind": "img",
+"dur": 3.855,
+"p": 14,
+"j": 0,
+"name": "b23",
+"src": "img/b23.jpg",
+"t0": 374.222
+},
+{
+"kind": "img",
+"dur": 3.855,
+"p": 14,
+"j": 1,
+"name": "b24",
+"src": "img/b24.jpg",
+"t0": 378.077
+},
+{
+"kind": "img",
+"dur": 3.855,
+"p": 14,
+"j": 2,
+"name": "b25",
+"src": "img/b25.jpg",
+"t0": 381.932
+},
+{
+"kind": "img",
+"dur": 3.855,
+"p": 14,
+"j": 3,
+"name": "b26",
+"src": "img/b26.jpg",
+"t0": 385.787
+},
+{
+"kind": "title",
+"dur": 4.0,
+"p": 15,
+"j": 0,
+"src": "clips/h15_0.mp4",
+"url": "card.html?k=title&n=PART+III&l=WAR+AND+THE+PACKARD",
+"t0": 389.642
+},
+{
+"kind": "map",
+"dur": 7.0,
+"p": 15,
+"j": 1,
+"src": "clips/h15_1.mp4",
+"url": "map.html?m=barbarossa",
+"t0": 393.642
+},
+{
+"kind": "img",
+"dur": 4.183,
+"p": 15,
+"j": 2,
+"name": "c01",
+"src": "img/c01.jpg",
+"t0": 400.642
+},
+{
+"kind": "img",
+"dur": 4.183,
+"p": 15,
+"j": 3,
+"name": "c02",
+"src": "img/c02.jpg",
+"t0": 404.825
+},
+{
+"kind": "img",
+"dur": 5.746,
+"p": 16,
+"j": 0,
+"name": "c03",
+"src": "img/c03.jpg",
+"t0": 409.008
+},
+{
+"kind": "title",
+"dur": 4.0,
+"p": 16,
+"j": 1,
+"src": "clips/h16_1.mp4",
+"url": "card.html?k=title&n=THE+ROAD+OF+LIFE&l=LAKE+LADOGA+%C2%B7+WINTER+1941%E2%80%9342",
+"t0": 414.754
+},
+{
+"kind": "img",
+"dur": 5.746,
+"p": 16,
+"j": 2,
+"name": "c04",
+"src": "img/c04.jpg",
+"t0": 418.754
+},
+{
+"kind": "img",
+"dur": 5.746,
+"p": 16,
+"j": 3,
+"name": "c05",
+"src": "img/c05.jpg",
+"t0": 424.5
+},
+{
+"kind": "img",
+"dur": 5.746,
+"p": 16,
+"j": 4,
+"name": "c06",
+"src": "img/c06.jpg",
+"t0": 430.246
+},
+{
+"kind": "img",
+"dur": 6.186,
+"p": 17,
+"j": 0,
+"name": "c07",
+"src": "img/c07.jpg",
+"t0": 435.992
+},
+{
+"kind": "img",
+"dur": 6.186,
+"p": 17,
+"j": 1,
+"name": "c08",
+"src": "img/c08.jpg",
+"t0": 442.178
+},
+{
+"kind": "img",
+"dur": 6.186,
+"p": 17,
+"j": 2,
+"name": "c09",
+"src": "img/c09.jpg",
+"t0": 448.364
+},
+{
+"kind": "img",
+"dur": 6.186,
+"p": 17,
+"j": 3,
+"name": "c10",
+"src": "img/c10.jpg",
+"t0": 454.55
+},
+{
+"kind": "img",
+"dur": 5.274,
+"p": 18,
+"j": 0,
+"name": "c11",
+"src": "img/c11.jpg",
+"t0": 460.736
+},
+{
+"kind": "img",
+"dur": 5.274,
+"p": 18,
+"j": 1,
+"name": "c12",
+"src": "img/c12.jpg",
+"t0": 466.01
+},
+{
+"kind": "img",
+"dur": 5.274,
+"p": 18,
+"j": 2,
+"name": "c13",
+"src": "img/c13.jpg",
+"t0": 471.284
+},
+{
+"kind": "img",
+"dur": 5.274,
+"p": 18,
+"j": 3,
+"name": "c14",
+"src": "img/c14.jpg",
+"t0": 476.558
+},
+{
+"kind": "img",
+"dur": 6.526,
+"p": 19,
+"j": 0,
+"name": "c15",
+"src": "img/c15.jpg",
+"t0": 481.832
+},
+{
+"kind": "img",
+"dur": 6.526,
+"p": 19,
+"j": 1,
+"name": "c16",
+"src": "img/c16.jpg",
+"t0": 488.358
+},
+{
+"kind": "img",
+"dur": 6.526,
+"p": 19,
+"j": 2,
+"name": "c17",
+"src": "img/c17.jpg",
+"t0": 494.884
+},
+{
+"kind": "img",
+"dur": 5.717,
+"p": 20,
+"j": 0,
+"name": "c18",
+"src": "img/c18.jpg",
+"t0": 501.41
+},
+{
+"kind": "stat",
+"dur": 4.5,
+"p": 20,
+"j": 1,
+"src": "clips/h20_1.mp4",
+"url": "card.html?k=stat&n=140+HP&l=SIX-LITER+STRAIGHT-EIGHT&s=ZIS-110+%C2%B7+1945",
+"t0": 507.127
+},
+{
+"kind": "img",
+"dur": 5.717,
+"p": 20,
+"j": 2,
+"name": "c19",
+"src": "img/c19.jpg",
+"t0": 511.627
+},
+{
+"kind": "stat",
+"dur": 4.5,
+"p": 20,
+"j": 3,
+"src": "clips/h20_3.mp4",
+"url": "card.html?k=stat&n=73&l=SOVIET+FACTORIES+SUPPLIED+PARTS&s=",
+"t0": 517.344
+},
+{
+"kind": "img",
+"dur": 5.717,
+"p": 20,
+"j": 4,
+"name": "c20",
+"src": "img/c20.jpg",
+"t0": 521.844
+},
+{
+"kind": "img",
+"dur": 5.815,
+"p": 21,
+"j": 0,
+"name": "c21",
+"src": "img/c21.jpg",
+"t0": 527.561
+},
+{
+"kind": "stat",
+"dur": 4.5,
+"p": 21,
+"j": 1,
+"src": "clips/h21_1.mp4",
+"url": "card.html?k=stat&n=7%2B+TONS&l=THE+ARMORED+ZIS-115&s=",
+"t0": 533.376
+},
+{
+"kind": "img",
+"dur": 5.815,
+"p": 21,
+"j": 2,
+"name": "c22",
+"src": "img/c22.jpg",
+"t0": 537.876
+},
+{
+"kind": "stat",
+"dur": 4.5,
+"p": 21,
+"j": 3,
+"src": "clips/h21_3.mp4",
+"url": "card.html?k=stat&n=2%2C089&l=ZIS-110+LIMOUSINES+BUILT&s=1946%E2%80%931958",
+"t0": 543.691
+},
+{
+"kind": "img",
+"dur": 5.815,
+"p": 21,
+"j": 4,
+"name": "c23",
+"src": "img/c23.jpg",
+"t0": 548.191
+},
+{
+"kind": "title",
+"dur": 4.0,
+"p": 22,
+"j": 0,
+"src": "clips/h22_0.mp4",
+"url": "card.html?k=title&n=PART+IV&l=THE+COPY+NEVER+STOPPED",
+"t0": 554.006
+},
+{
+"kind": "img",
+"dur": 4.24,
+"p": 22,
+"j": 1,
+"name": "d01",
+"src": "img/d01.jpg",
+"t0": 558.006
+},
+{
+"kind": "stat",
+"dur": 4.5,
+"p": 22,
+"j": 2,
+"src": "clips/h22_2.mp4",
+"url": "card.html?k=stat&n=16%2C000&l=RUBLES+FOR+A+NEW+POBEDA&s=AVERAGE+WAGE%3A+ABOUT+600+A+MONTH",
+"t0": 562.246
+},
+{
+"kind": "img",
+"dur": 4.24,
+"p": 22,
+"j": 3,
+"name": "d02",
+"src": "img/d02.jpg",
+"t0": 566.746
+},
+{
+"kind": "img",
+"dur": 4.24,
+"p": 22,
+"j": 4,
+"name": "d03",
+"src": "img/d03.jpg",
+"t0": 570.986
+},
+{
+"kind": "img",
+"dur": 5.836,
+"p": 23,
+"j": 0,
+"name": "d04",
+"src": "img/d04.jpg",
+"t0": 575.226
+},
+{
+"kind": "img",
+"dur": 5.836,
+"p": 23,
+"j": 1,
+"name": "d05",
+"src": "img/d05.jpg",
+"t0": 581.062
+},
+{
+"kind": "img",
+"dur": 5.836,
+"p": 23,
+"j": 2,
+"name": "d06",
+"src": "img/d06.jpg",
+"t0": 586.898
+},
+{
+"kind": "img",
+"dur": 5.912,
+"p": 24,
+"j": 0,
+"name": "d07",
+"src": "img/d07.jpg",
+"t0": 592.734
+},
+{
+"kind": "img",
+"dur": 5.912,
+"p": 24,
+"j": 1,
+"name": "d08",
+"src": "img/d08.jpg",
+"t0": 598.646
+},
+{
+"kind": "img",
+"dur": 5.912,
+"p": 24,
+"j": 2,
+"name": "d09",
+"src": "img/d09.jpg",
+"t0": 604.558
+},
+{
+"kind": "img",
+"dur": 5.912,
+"p": 24,
+"j": 3,
+"name": "d10",
+"src": "img/d10.jpg",
+"t0": 610.47
+},
+{
+"kind": "img",
+"dur": 6.453,
+"p": 25,
+"j": 0,
+"name": "d11",
+"src": "img/d11.jpg",
+"t0": 616.382
+},
+{
+"kind": "img",
+"dur": 6.453,
+"p": 25,
+"j": 1,
+"name": "d12",
+"src": "img/d12.jpg",
+"t0": 622.835
+},
+{
+"kind": "stat",
+"dur": 4.5,
+"p": 25,
+"j": 2,
+"src": "clips/h25_2.mp4",
+"url": "card.html?k=stat&n=3%2C179&l=GAZ-13+CHAIKAS+BUILT&s=1959%E2%80%931981+%C2%B7+FOR+THE+ELITE+ONLY",
+"t0": 629.288
+},
+{
+"kind": "img",
+"dur": 6.453,
+"p": 25,
+"j": 3,
+"name": "d13",
+"src": "img/d13.jpg",
+"t0": 633.788
+},
+{
+"kind": "img",
+"dur": 6.453,
+"p": 25,
+"j": 4,
+"name": "d14",
+"src": "img/d14.jpg",
+"t0": 640.241
+},
+{
+"kind": "img",
+"dur": 5.211,
+"p": 26,
+"j": 0,
+"name": "d15",
+"src": "img/d15.jpg",
+"t0": 646.694
+},
+{
+"kind": "stat",
+"dur": 4.5,
+"p": 26,
+"j": 1,
+"src": "clips/h26_1.mp4",
+"url": "card.html?k=stat&n=1958&l=THE+LAST+REAL+PACKARD&s=",
+"t0": 651.905
+},
+{
+"kind": "img",
+"dur": 5.211,
+"p": 26,
+"j": 2,
+"name": "d17",
+"src": "img/d17.jpg",
+"t0": 656.405
+},
+{
+"kind": "img",
+"dur": 5.211,
+"p": 26,
+"j": 3,
+"name": "d16",
+"src": "img/d16.jpg",
+"t0": 661.616
+},
+{
+"kind": "img",
+"dur": 7.229,
+"p": 27,
+"j": 0,
+"name": "d18",
+"src": "img/d18.jpg",
+"t0": 666.827
+},
+{
+"kind": "img",
+"dur": 7.229,
+"p": 27,
+"j": 1,
+"name": "d19",
+"src": "img/d19.jpg",
+"t0": 674.056
+},
+{
+"kind": "img",
+"dur": 7.229,
+"p": 27,
+"j": 2,
+"name": "d20",
+"src": "img/d20.jpg",
+"t0": 681.285
+},
+{
+"kind": "img",
+"dur": 4.639,
+"p": 28,
+"j": 0,
+"name": "d21",
+"src": "img/d21.jpg",
+"t0": 688.514
+},
+{
+"kind": "img",
+"dur": 4.639,
+"p": 28,
+"j": 1,
+"name": "d22",
+"src": "img/d22.jpg",
+"t0": 693.153
+},
+{
+"kind": "img",
+"dur": 4.639,
+"p": 28,
+"j": 2,
+"name": "d23",
+"src": "img/d23.jpg",
+"t0": 697.792
+},
+{
+"kind": "img",
+"dur": 4.639,
+"p": 28,
+"j": 3,
+"name": "d24",
+"src": "img/d24.jpg",
+"t0": 702.431
+},
+{
+"kind": "img",
+"dur": 5.714,
+"p": 29,
+"j": 0,
+"name": "d25",
+"src": "img/d25.jpg",
+"t0": 707.07
+},
+{
+"kind": "img",
+"dur": 5.714,
+"p": 29,
+"j": 1,
+"name": "d26",
+"src": "img/d26.jpg",
+"t0": 712.784
+},
+{
+"kind": "end",
+"dur": 8.0,
+"p": 29,
+"j": 2,
+"src": "clips/h29_2.mp4",
+"url": "card.html?k=title&n=OLD+ROAD+STORIES&l=SUBSCRIBE+%C2%B7+SEE+YOU+ON+THE+OLD+ROAD",
+"t0": 718.498
+}
+]
