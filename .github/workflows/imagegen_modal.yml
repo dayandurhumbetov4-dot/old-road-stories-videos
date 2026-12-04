@@ -5,17 +5,19 @@ on:
       project: {description: "projects/<name>", required: true}
       prompts: {description: "prompts json file in the project", required: false, default: "prompts_fix.json"}
       out: {description: "output folder in the project", required: false, default: "img_modal"}
+      model: {description: "klein | qwen", required: false, default: "klein"}
+      steps: {description: "qwen steps", required: false, default: "30"}
 permissions: {contents: write}
 jobs:
   gen:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.11"}
       - run: pip install -q modal
-      - run: modal run scripts/modal_img.py --project "${{ inputs.project }}" --prompts "${{ inputs.prompts }}" --out "${{ inputs.out }}"
+      - run: modal run scripts/modal_img.py --project "${{ inputs.project }}" --prompts "${{ inputs.prompts }}" --out "${{ inputs.out }}" --model "${{ inputs.model }}" --steps "${{ inputs.steps }}"
         env:
           MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
           MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}

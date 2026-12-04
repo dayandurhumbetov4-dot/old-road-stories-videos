@@ -26,9 +26,37 @@ def gen(items, W=1280, H=720):
         print(f"{it['name']} {time.time()-t:.1f}s", flush=True)
     return out
 
+QR = "Qwen/Qwen-Image"
+NEG = "deformed, extra limbs, extra fingers, missing limbs, fused bodies, two steering wheels, text, letters, words, watermark, border, frame, blurry, low quality"
+
+@app.function(image=image, volumes={"/cache": vol}, cpu=4, memory=16384, timeout=3600)
+def dl_qwen():
+    from huggingface_hub import snapshot_download
+    snapshot_download(QR); vol.commit(); return "ok"
+
+@app.function(image=image, volumes={"/cache": vol}, gpu="H100", timeout=3600)
+def gen_qwen(items, steps=30):
+    import io, time, torch
+    from diffusers import DiffusionPipeline
+    t0 = time.time()
+    pipe = DiffusionPipeline.from_pretrained(QR, torch_dtype=torch.bfloat16).to("cuda")
+    print(f"loaded {time.time()-t0:.0f}s", flush=True); out = {}
+    for it in items:
+        t = time.time()
+        img = pipe(prompt=it["prompt"], negative_prompt=NEG, width=1664, height=928, num_inference_steps=steps,
+                   true_cfg_scale=4.0, generator=torch.Generator("cuda").manual_seed(it.get("seed", 7))).images[0]
+        img = img.resize((1280, 720))
+        b = io.BytesIO(); img.save(b, "JPEG", quality=93); out[it["name"]] = b.getvalue()
+        print(f"{it['name']} {time.time()-t:.1f}s", flush=True)
+    return out
+
 @app.local_entrypoint()
-def main(project: str, prompts: str = "prompts_fix.json", out: str = "img_modal"):
+def main(project: str, prompts: str = "prompts_fix.json", out: str = "img_modal", model: str = "klein", steps: int = 30):
     d = pathlib.Path("projects") / project; items = json.load(open(d / prompts))
-    res = gen.remote(items); o = d / out; o.mkdir(exist_ok=True)
+    if model == "qwen":
+        print(dl_qwen.remote()); res = gen_qwen.remote(items, steps)
+    else:
+        res = gen.remote(items)
+    o = d / out; o.mkdir(exist_ok=True)
     for n, b in res.items(): (o / f"{n}.jpg").write_bytes(b)
     print("saved", len(res))
