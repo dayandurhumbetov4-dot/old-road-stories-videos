@@ -3,7 +3,7 @@
 ## FORMAT DƏYİŞDİ (2026-12-04) — bu bölmə tapşırıq mətnindəki "Day by Day / xəritələr" təlimatından ÜSTÜNDÜR
 Yeni ana xətt: **"Bir əsgərin gözü ilə"** (Your Life as… / You're 19…). Generallar və xəritələr yox — bir sıravi əsgərin həyatı ikinci şəxsdə ("you") danışılır:
 çağırış, təlim, yemək, maaş, məktublar, yük, yuxu, qorxu, ilk döyüş, yaralanma/əsirlik, evə qayıdış. Hər video bir (kompozit) əsgəri izləyir; faktlar mənbələrlə yoxlanır.
-- Uzunluq 18–22 dəq (max 22:30); fayl 92–96 MB.
+- Uzunluq 14–16 dəq (gecə 23:00–01:55 pəncərəsinə və 100 MB Windsor limitinə sığsın); ~110–120 illüstrasiya; fayl 92–96 MB.
 - Ssenari: ilk 15 san güclü hook ("You're 19. ..."), sonra gün/ay ardıcıllığı ilə həyat; hər 2–3 dəq rəqəm kartı (maaş, kalori, yük kq, məsafə).
 - Vizual: AI illüstrasiyalar, eyni əsgər personajı bütün videoda (prompt-da sabit təsvir: yaş, forma, üz); xəritə yalnız 1–3 qısa kadr.
 - Hərəkət: kadrlarda canlı hərəkət qatları (yeriyən əsgərlər, gedən maşınlar, təyyarələr, tüstü/od/yağış/qar hissəcikləri) — hərəkət sistemi hazır olana qədər indiki 3D parallax + hissəcik qatları.
