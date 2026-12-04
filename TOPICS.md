@@ -20,3 +20,9 @@ Siyahı bitəndə vidIQ outliers / WebSearch ilə 5 yeni mövzu tapıb sona əla
 - Uzun çıxışları kəs (`| tail`), böyük faylları bütöv oxuma, eyni faylı təkrar oxuma.
 - Render/şəkil gözləyəndə tez-tez yoxlama: `sleep` ilə uzun fasilələr ver.
 - Ssenari və araşdırma: 3–5 axtarış kifayətdir.
+
+## Keyfiyyət qaydaları (2026-12-04, istifadəçi rəyi — hər iki kanal)
+- **Atlar, heyvanlar və ön planda bədən/ayaqları görünən insanlar: 3D parallax YOX.** Bu kadrlarda yalnız sadə yavaş zoom/pan (Ken Burns) — dərinlik xəritəsi nazik ayaqları əyir. Uzaq siluet kimi kiçik fiqurlar istisnadır.
+- **Anatomiya yoxlaması:** at/heyvan kadrlarında ayaq sayı və formasını tam ölçüdə yoxla (4 ayaq, ayrı-ayrı, düzgün oynaqlar; qoşqu at ilə arabanı düzgün birləşdirir). FLUX Klein atlarda tez səhv edir: prompt-a "side view, four clearly separated legs, correct horse anatomy" yaz; yenə səhvdirsə yeni seed və ya atı uzaq plana keçir. Səhv at kadrı videoya düşmür.
+- **Epizoda uyğun dəqiq səs dizaynı:** hər kadr üçün ayrıca səs siyahısı (shots-da `sfx`): məs. palçıqda at → nal + palçıq şapıltısı + su çırpılışı + təkər cırıltısı + yağış; yük maşını gölməçədən → mühərrik + su sıçrayışı; qar → külək + qar xırçıltısı. Freesound API (CC0/CC-BY, açar yaddaşda) ilə tap, kadrın başlanğıcına/hərəkət anına dəqiq oturt, fade in/out, 1–4 qat. Səs ümumi səslənmə ilə yox, kadrda görünən hadisə ilə uyğun olmalıdır. CC-BY səslərin müəllifini description-a yaz.
+- **Hərəkətli kadrlar:** `vidgen` workflow (LTX-Video 2B, GitHub Actions, pulsuz) sınaqdadır; təsdiqlənəndən sonra hər videoda 10–15 qısa (3–4 san) canlı kadr illüstrasiyaların arasına qoyulacaq.
