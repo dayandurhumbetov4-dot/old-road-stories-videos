@@ -1,0 +1,36 @@
+### a05  (candidates: cand2/a05_0.jpg, cand2/a05_1.jpg, cand2/a05_2.jpg)
+INTENDED SCENE: a single Russian factory manager in a 1920s cap sitting alone at a wooden desk inside a small dim room at night, reading a thick book with a blank cover under a green desk lamp, bookshelves behind, indoors, only one person, no cars, no trucks, no vehicles, no trains
+
+### a17  (candidates: cand2/a17_0.jpg, cand2/a17_1.jpg, cand2/a17_2.jpg)
+INTENDED SCENE: one black 1930 Ford Model A two-door sedan (small tall boxy 1930 car, tall narrow vertical radiator with a thin chrome shell, two separate round headlights, upright flat windshield, separate curved black fenders, running boards, spoked wheels, plain body with no badges and no lettering), parked, empty with nobody inside, seen from the front, alone on a snowy 1930 Moscow street, old buildings with onion domes far away, no other vehicles
+
+### a21  (candidates: cand2/a21_0.jpg, cand2/a21_1.jpg, cand2/a21_2.jpg)
+INTENDED SCENE: a gigantic factory building under construction on a flat steppe in 1930, huge steel skeleton frames and saw-tooth roof trusses, tall wooden cranes, tiny workers climbing, dust, no cars, no trucks, no vehicles, no trains
+
+### b06  (candidates: cand2/b06_0.jpg, cand2/b06_1.jpg, cand2/b06_2.jpg)
+INTENDED SCENE: two young American brothers in their twenties in civilian 1930s work shirts and flat caps standing side by side indoors in a big factory machine hall with lathes and drive belts, confident smiles, no cars, no trucks, no vehicles, no trains
+
+### b14  (candidates: cand2/b14_0.jpg, cand2/b14_1.jpg, cand2/b14_2.jpg)
+INTENDED SCENE: two small 1930s dark green trucks seen far away on a dirt road crossing wide golden wheat fields at harvest, tiny in the distance with a dust trail, evening, peasant women with sheaves in the foreground
+
+### b24  (candidates: cand2/b24_0.jpg, cand2/b24_1.jpg, cand2/b24_2.jpg)
+INTENDED SCENE: a long black 1942 Packard Super Eight limousine (very long hood, tall narrow pointed chrome grille with vertical bars, headlights built into wide flowing front fenders, heavy chrome bumpers, black paint, plain body with no badges and no lettering), seen far away and small in the distance, on a snowy Moscow street at night, old buildings, street lamps, falling snow, no other vehicles
+
+### c03  (candidates: cand2/c03_0.jpg, cand2/c03_1.jpg, cand2/c03_2.jpg)
+INTENDED SCENE: an enormous flat frozen lake at night under stars, snow blowing across the ice, far away on the horizon a thin line of tiny dim headlights of small trucks crossing, no buildings, no town
+
+### c14  (candidates: cand2/c14_0.jpg, cand2/c14_1.jpg, cand2/c14_2.jpg)
+INTENDED SCENE: an empty drafting room at night with several drafting tables covered in large paper sheets of curved car body lines, lamps, rulers, French curves, indoors, no people, no text, no cars, no trucks, no vehicles, no trains
+
+### c22  (candidates: cand2/c22_0.jpg, cand2/c22_1.jpg, cand2/c22_2.jpg)
+INTENDED SCENE: three long black 1940s limousines (like a 1942 Packard) parked side by side with wide gaps between them in a dark palace courtyard at night, front view, each car separate and complete, all empty, lamp light
+
+### d10  (candidates: cand2/d10_0.jpg, cand2/d10_1.jpg, cand2/d10_2.jpg)
+INTENDED SCENE: a 1956 GAZ-21 Volga sedan (rounded 1950s four-door sedan, wide chrome grille with vertical teeth, round headlights, chrome bumpers, pale blue paint, no badges and no lettering), seen far away and small in the distance, driving on a country road between birch trees, summer, dust, no other vehicles
+
+### d14  (candidates: cand2/d14_0.jpg, cand2/d14_1.jpg, cand2/d14_2.jpg)
+INTENDED SCENE: three long black late-1950s limousines with small tailfins driving in a line along a wide empty boulevard, seen far away and small in the distance, two motorcycles ahead, 1960s
+
+### d23  (candidates: cand2/d23_0.jpg, cand2/d23_1.jpg, cand2/d23_2.jpg)
+INTENDED SCENE: a lonely dirt road across a wide plain at dusk that forks into two directions, on the left green farmland with a red barn, on the right a snowy birch forest, no cars, no trucks, no vehicles, no trains, no people
+

@@ -1,0 +1,36 @@
+### a14  (candidates: cand2/a14_0.jpg, cand2/a14_1.jpg, cand2/a14_2.jpg)
+INTENDED SCENE: wooden crates lashed with ropes on the open deck of a cargo ship far out on a stormy grey ocean in 1930, big waves, no land in sight, two sailors in oilskins holding a rope, no cars, no trucks, no vehicles, no trains
+
+### a19  (candidates: cand2/a19_0.jpg, cand2/a19_1.jpg, cand2/a19_2.jpg)
+INTENDED SCENE: hundreds of peasant workers in padded coats digging a huge pit by hand with shovels and wooden wheelbarrows on a snowy field, winter 1930, wooden scaffolding, steam breath, no machines, no cars, no trucks, no vehicles, no trains
+
+### b02  (candidates: cand2/b02_0.jpg, cand2/b02_1.jpg, cand2/b02_2.jpg)
+INTENDED SCENE: close view of a single 1930s four-cylinder car engine block resting on a wooden workbench in a workshop, spark plug wires, carburetor, wrenches on the bench, warm lamp light, no wheels, no fire, no cars, no trucks, no vehicles, no trains
+
+### b08  (candidates: cand2/b08_0.jpg, cand2/b08_1.jpg, cand2/b08_2.jpg)
+INTENDED SCENE: factory workers in padded coats and fur hats walking on foot along a snowy path through a heavy blizzard at dawn toward distant factory smokestacks, deep snow, no cars, no trucks, no vehicles, no trains
+
+### b18  (candidates: cand2/b18_0.jpg, cand2/b18_1.jpg, cand2/b18_2.jpg)
+INTENDED SCENE: a black 1936 GAZ-M1 Emka four-door sedan (1930s rounded sedan, sloping V-shaped grille with thin vertical bars, long hood with side louvers, two round headlights on short stalks beside the grille, separate flowing front fenders and running boards, spare wheel on the back, plain body with no badges), seen far away and small in the distance, driving on a muddy country road between birch trees, autumn, no other vehicles
+
+### c01  (candidates: cand2/c01_0.jpg, cand2/c01_1.jpg, cand2/c01_2.jpg)
+INTENDED SCENE: a long column of small 1930s dark green trucks seen from far away on a dusty road through fields in summer 1941, tiny in the distance, Soviet soldiers marching beside the road, smoke on the horizon
+
+### c07  (candidates: cand2/c07_0.jpg, cand2/c07_1.jpg, cand2/c07_2.jpg)
+INTENDED SCENE: a big factory complex burning at night seen from very far away across a dark empty field, orange fires and explosions, searchlight beams crossing the sky, smoke clouds, no signs, no cars, no trucks, no vehicles, no trains
+
+### c17  (candidates: cand2/c17_0.jpg, cand2/c17_1.jpg, cand2/c17_2.jpg)
+INTENDED SCENE: Soviet toolmakers in work clothes operating a big milling machine cutting a steel block in a 1945 machine shop, sparks, warm lamps, indoors, no text, no cars, no trucks, no vehicles, no trains
+
+### d07  (candidates: cand2/d07_0.jpg, cand2/d07_1.jpg, cand2/d07_2.jpg)
+INTENDED SCENE: a sunny 1950s American main street, one long pink and white 1957 American sedan with tall chrome tailfins parked at the curb, empty, seen from the rear corner showing its tailfins and round taillights, pedestrians on the sidewalk, no signs, no lettering
+
+### d11  (candidates: cand2/d11_0.jpg, cand2/d11_1.jpg, cand2/d11_2.jpg)
+INTENDED SCENE: a long black 1959 Soviet GAZ-13 Chaika limousine (late-1950s American-style luxury car: long low body, wraparound panoramic windshield, wide chrome grille with fine vertical bars, twin headlights under chrome hoods, small pointed rear tailfins, chrome side spear trim, black paint, no badges and no lettering), parked, empty with nobody inside, seen from the front on a wide snowy square with old government buildings, 1959
+
+### d16  (candidates: cand2/d16_0.jpg, cand2/d16_1.jpg, cand2/d16_2.jpg)
+INTENDED SCENE: a long black 1959 Soviet GAZ-13 Chaika limousine (late-1950s American-style luxury car: long low body, wraparound panoramic windshield, wide chrome grille with fine vertical bars, twin headlights under chrome hoods, small pointed rear tailfins, chrome side spear trim, black paint, no badges and no lettering), parked, empty with nobody inside, seen from the front at dusk on a snowy Moscow street, street lamps, falling snow
+
+### d25  (candidates: cand2/d25_0.jpg, cand2/d25_1.jpg, cand2/d25_2.jpg)
+INTENDED SCENE: a long black 1946 Soviet ZIS-110 limousine (copy of a 1942 Packard: very long hood, tall narrow pointed chrome grille with vertical bars, headlights built into wide flowing front fenders, heavy chrome bumpers, black paint, plain body with no badges and no lettering), seen far away and small in the distance, on a long empty straight road heading toward a huge sunset, no other vehicles
+
