@@ -1,0 +1,25 @@
+name: imagegen-modal
+on:
+  workflow_dispatch:
+    inputs:
+      project: {description: "projects/<name>", required: true}
+      prompts: {description: "prompts json file in the project", required: false, default: "prompts_fix.json"}
+      out: {description: "output folder in the project", required: false, default: "img_modal"}
+permissions: {contents: write}
+jobs:
+  gen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q modal
+      - run: modal run scripts/modal_img.py --project "${{ inputs.project }}" --prompts "${{ inputs.prompts }}" --out "${{ inputs.out }}"
+        env:
+          MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
+          MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
+      - run: |
+          git config user.name "github-actions" && git config user.email "actions@github.com"
+          git add "projects/${{ inputs.project }}/${{ inputs.out }}" && git commit -m "imagegen-modal: ${{ inputs.project }}" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
