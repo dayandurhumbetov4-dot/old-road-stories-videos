@@ -19,3 +19,4 @@
 - heartbeat 23:38: round2 şəkillər + Wan kliplər gözlənilir; LTX hazır
 - bərpa sessiyası işləyir, 2026-12-05 01:38 Bakı (5-ci addımdan davam)
 - 3D yoxlama (qa3d, müstəqil agent): d01 → flat, d23 (iki hissəli şəkil) ← d25_3
+- heartbeat 02:09: render (2-pass encode) gedir
