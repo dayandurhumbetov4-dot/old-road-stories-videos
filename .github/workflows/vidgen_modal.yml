@@ -4,7 +4,9 @@ on:
     inputs:
       project: {description: "projects/<name> with motion.json", required: true}
       gpu: {description: "Modal GPU for ltx2 (L4, T4, A10G)", required: false, default: "L4"}
-      model: {description: "ltx2 | ltx13 | wan5", required: false, default: "ltx2"}
+      model: {description: "ltx2 | ltx13 | wan5", required: false, default: "wan5"}
+      motion: {description: "motion json file in the project", required: false, default: "motion.json"}
+      steps: {description: "Wan steps", required: false, default: "20"}
 permissions: {contents: write}
 jobs:
   gen:
@@ -17,12 +19,13 @@ jobs:
       - run: pip install -q modal
       - run: |
           if [ "${{ inputs.model }}" = "ltx2" ]; then modal run scripts/modal_ltx.py --project "${{ inputs.project }}"
-          else modal run scripts/modal_i2v.py --project "${{ inputs.project }}" --model "${{ inputs.model }}"; fi
+          else modal run scripts/modal_i2v.py --project "${{ inputs.project }}" --model "${{ inputs.model }}" --motion "${{ inputs.motion }}"; fi
         env:
           MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
           MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
           LTX_GPU: ${{ inputs.gpu }}
           I2V_MODEL: ${{ inputs.model }}
+          WAN_STEPS: ${{ inputs.steps }}
       - run: |
           git config user.name "github-actions" && git config user.email "actions@github.com"
           git add "projects/${{ inputs.project }}/vid_modal" && git commit -m "vidgen-modal: ${{ inputs.project }}" || exit 0

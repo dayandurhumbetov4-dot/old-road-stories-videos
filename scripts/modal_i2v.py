@@ -12,7 +12,7 @@ image = (modal.Image.debian_slim(python_version="3.11").apt_install("git", "ffmp
          .pip_install("torch==2.7.1", "transformers", "accelerate", "safetensors", "sentencepiece", "pillow", "ftfy",
                       "imageio", "imageio-ffmpeg", "protobuf", "tiktoken", "huggingface_hub",
                       "git+https://github.com/huggingface/diffusers.git")
-         .env({"HF_HOME": "/cache/hf", "HF_XET_HIGH_PERFORMANCE": "1"}))
+         .env({"HF_HOME": "/cache/hf", "HF_XET_HIGH_PERFORMANCE": "1", "WAN_STEPS": os.environ.get("WAN_STEPS", "20")}))
 GPU = M[os.environ.get("I2V_MODEL", "wan5")][1]
 
 @app.function(image=image, volumes={"/cache": vol}, cpu=4, memory=8192, timeout=3600)
@@ -49,14 +49,14 @@ def generate(model, items):
         else:
             W, H = 1280, 704; img = img.resize((W, H))
             fr = pipe(image=img, prompt=it["prompt"], negative_prompt=NEG, height=H, width=W, num_frames=121,
-                      guidance_scale=5.0, num_inference_steps=30, generator=g).frames[0]; fps = 24
+                      guidance_scale=5.0, num_inference_steps=int(os.environ.get("WAN_STEPS", "20")), generator=g).frames[0]; fps = 24
         f = tempfile.mktemp(suffix=".mp4"); export_to_video(fr, f, fps=fps); out[it["name"]] = open(f, "rb").read()
         print(f"{it['name']} {time.time()-t:.0f}s", flush=True)
     print(f"total {time.time()-t0:.0f}s"); return out
 
 @app.local_entrypoint()
-def main(project: str, model: str = "wan5"):
-    d = pathlib.Path("projects") / project; items = json.load(open(d / "motion.json"))
+def main(project: str, model: str = "wan5", motion: str = "motion.json"):
+    d = pathlib.Path("projects") / project; items = json.load(open(d / motion))
     for it in items: it["img"] = (d / it["image"]).read_bytes()
     print(download.remote(M[model][0]))
     res = generate.remote(model, items)
