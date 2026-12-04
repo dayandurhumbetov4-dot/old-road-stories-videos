@@ -1,8 +1,8 @@
 import json,math,os,sys,concurrent.futures as cf
 sys.path.insert(0,'.');import par
 seq=json.load(open('seq.json'))
-# Qayda: at/heyvan və maşın kadrlarında 3D parallax YOX (başı gedib-gəlir, gövdə əyilir) -> flat
-FLATW=('horse','cavalry','mule','donkey','ox ','oxen','camel','dog','cattle','truck','car ','cars','jeep','tank','vehicle','wagon','cart','tractor','bus','motorcycle','locomotive','train','sedan','pickup','convoy','studebaker','limousine')
+# Qayda: at/heyvan kadrlarında 3D parallax YOX (atın başı/üzü gedib-gəlir) -> flat. Maşınlarda 3D QALIR.
+FLATW=('horse','cavalry','mule','donkey','ox ','oxen','camel','dog','cattle','cow','goat','sheep','animal')
 FLAT=set()
 try:
     import shots
