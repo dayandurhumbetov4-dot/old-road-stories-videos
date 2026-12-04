@@ -13,16 +13,16 @@ const USSR=['Russia','Azerbaijan','Armenia','Georgia','Turkmenistan','Kazakhstan
 const CFG={
  deal:{w:'110m',proj:()=>d3.geoNaturalEarth1().rotate([20,0]).center([0,47]).scale(470).translate([W*0.5,H*0.5]),
   title:'DETROIT TO THE VOLGA',sub:'THE FORD AGREEMENT · MAY 31, 1929',hl:Object.assign({'United States of America':'#c9c3a0'},Object.fromEntries(USSR.map(x=>[x,'#d9b9a6']))),
-  labels:[['UNITED STATES',[-92,37],22,'#4a4a2a'],['SOVIET UNION',[50,62],24,'#7a2a1a'],['Dearborn',[-83.2,42.3],18,'#2c1c10',0],['Nizhny Novgorod',[44.0,56.3],18,'#2c1c10',0.9],['ATLANTIC OCEAN',[-40,42],16,'#3e5a6a']],
+  labels:[['UNITED STATES',[-86,35.5],20,'#4a4a2a'],['SOVIET UNION',[50,62],24,'#7a2a1a'],['Dearborn',[-83.2,42.3],18,'#2c1c10',0],['Nizhny Novgorod',[44.0,56.3],18,'#2c1c10',0.9],['ATLANTIC OCEAN',[-40,42],16,'#3e5a6a']],
   dots:[[-83.2,42.3],[37.6,55.75],[44.0,56.3]],
   routes:[{c:'#a3261b',w:6,t0:0.6,t1:4.8,pts:[[-83.2,42.3],[-60,50],[-30,56],[0,58],[20,57],[37.6,55.75],[44.0,56.3]]}]},
  volga:{w:'50m',proj:()=>d3.geoConicConformal().rotate([-42,0]).center([0,53]).parallels([48,58]).scale(2600).translate([W*0.5,H*0.52]),
   title:'THE PLANT ON THE VOLGA',sub:'NIZHNY NOVGOROD · 1930–1932',hl:{Russia:'#e2d3ae',Ukraine:'#d9cdb8',Belarus:'#d9cdb8',Kazakhstan:'#d9cdb8'},
-  labels:[['Moscow',[37.6,55.75],19,'#2c1c10',0],['Nizhny Novgorod',[44.0,56.3],19,'#2c1c10',0.8],['Stalingrad',[44.5,48.7],19,'#2c1c10',0],['VOLGA RIVER',[51.2,52.2],17,'#3e5a6a']],
+  labels:[['Moscow',[36.2,55.0],19,'#2c1c10',0],['Nizhny Novgorod',[44.0,56.3],19,'#2c1c10',0.8],['Stalingrad',[44.5,48.7],19,'#2c1c10',0],['VOLGA RIVER',[51.2,52.2],17,'#3e5a6a']],
   dots:[[37.6,55.75],[44.0,56.3],[44.5,48.7]],truck:true,
   routes:[{c:'#4f7896',w:4,t0:0.2,t1:2.0,pts:[[36,57],[39.9,57.6],[41.5,57.4],[44,56.3],[47,56.1],[49.1,55.8],[48.4,54.3],[50.1,53.2],[47.5,51.8],[46,51.5],[45.6,50],[44.5,48.7],[46,47.6],[48,46.3]]},{c:'#a3261b',w:6,t0:1.8,t1:4.6,pts:[[37.6,55.75],[40.4,56.1],[42.2,56.25],[44.0,56.3]]}]},
  barbarossa:{w:'50m',proj:()=>d3.geoConicConformal().rotate([-28,0]).center([0,53]).parallels([45,60]).scale(2000).translate([W*0.5,H*0.6]),
-  title:'OPERATION BARBAROSSA',sub:'JUNE 22, 1941',hl:{Germany:'#8f8f86',Poland:'#b5b2a6',Russia:'#d9b9a6',Ukraine:'#d9b9a6',Belarus:'#d9b9a6',Lithuania:'#d9b9a6',Latvia:'#d9b9a6',Estonia:'#d9b9a6',Moldova:'#d9b9a6'},
+  title:'OPERATION BARBAROSSA',sub:'JUNE 22, 1941',merge:true,hl:{Germany:'#8f8f86',Poland:'#8f8f86',Czechia:'#8f8f86',Austria:'#8f8f86',Russia:'#d9b9a6',Ukraine:'#d9b9a6',Belarus:'#d9b9a6',Lithuania:'#d9b9a6',Latvia:'#d9b9a6',Estonia:'#d9b9a6',Moldova:'#d9b9a6'},
   labels:[['GERMANY',[11,51],26,'#3b3b36'],['SOVIET UNION',[40,57.5],32,'#7a2a1a'],['MOSCOW',[37.6,56.3],16,'#2c1c10'],['LENINGRAD',[30.3,60.6],16,'#2c1c10'],['KIEV',[30.5,49.7],16,'#2c1c10']],
   dots:[[37.6,55.75],[30.3,59.9],[30.5,50.45]],
   routes:[{c:'#2b2b2b',w:9,t0:0.6,t1:4.2,pts:[[20.5,54.6],[24.1,56.9],[29.5,59.2]]},{c:'#2b2b2b',w:9,t0:0.8,t1:4.6,pts:[[22.5,52.3],[27.6,53.9],[32,54.8],[35.6,55.4]]},{c:'#2b2b2b',w:9,t0:1.0,t1:4.6,pts:[[23.5,50.6],[27,50.2],[30,50.4],[34.5,49.6]]}]},
@@ -34,7 +34,7 @@ const pr=cfg.proj(),path=d3.geoPath(pr);
 function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);(p||svg).appendChild(e);return e}
 el('rect',{x:0,y:0,width:W,height:H,fill:'#b9c4bf'});
 el('path',{d:path(d3.geoGraticule10()),fill:'none',stroke:'#8fa0a0','stroke-width':.5,'stroke-opacity':.4});
-for(const f of C){const n=f.properties.name;el('path',{d:path(f),fill:cfg.hl[n]||'#e9dcc0',stroke:'#8b7355','stroke-width':cfg.hl[n]?1.0:0.6,'stroke-opacity':.8})}
+for(const f of C){const n=f.properties.name;el('path',{d:path(f),fill:cfg.hl[n]||'#e9dcc0',stroke:(cfg.merge&&cfg.hl[n])?cfg.hl[n]:'#8b7355','stroke-width':cfg.hl[n]?1.0:0.6,'stroke-opacity':.8})}
 const R=cfg.routes.map(r=>{const d=path({type:'LineString',coordinates:r.pts});
  const sh=el('path',{d,fill:'none',stroke:'#000','stroke-opacity':.18,'stroke-width':r.w+4,'stroke-linecap':'round','stroke-linejoin':'round',transform:'translate(2,3)'});
  const p=el('path',{d,fill:'none',stroke:r.c,'stroke-width':r.w,'stroke-linecap':'round','stroke-linejoin':'round'});

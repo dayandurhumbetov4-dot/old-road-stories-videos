@@ -20,3 +20,4 @@
 - bərpa sessiyası işləyir, 2026-12-05 01:38 Bakı (5-ci addımdan davam)
 - 3D yoxlama (qa3d, müstəqil agent): d01 → flat, d23 (iki hissəli şəkil) ← d25_3
 - heartbeat 02:09: render (2-pass encode) gedir
+- 8 render v1 hazır idi; yekun yoxlama (3 agent, 494 kadr) 12 problem tapdı → düzəlişlər: a07 flat, a22←a22_2, b03←b03_1, d08←d08_1, b22←z02_1, b26 kəsik, d20←z04_2, xəritələr (label, 1941 sərhəd), 985,000 kartı + abzas 11 cümləsi (fakt səhvi) yenidən səsləndirildi; render v2 gedir

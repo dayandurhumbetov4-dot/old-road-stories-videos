@@ -169,7 +169,7 @@ P={
 8:[T('PART II','THE FORD ON THE VOLGA'),I('b01'),I('b02'),S('41,917','GAZ-A CARS BUILT','1932–1936'),I('b03')],
 9:[I('b04'),I('b05'),I('b06'),I('b07')],
 10:[I('b08'),I('b09'),I('b10'),I('b11')],
-11:[I('b12'),S('1,000,000','GAZ-AA TRUCKS BY 1938','NEARLY ONE MILLION "POLUTORKAS"'),I('b13'),I('b14')],
+11:[I('b12'),S('985,000','GAZ-AA TRUCKS BUILT','1932–1950 · THE "POLUTORKA"'),I('b13'),I('b14')],
 12:[I('b15'),I('b16'),S('62,888','GAZ-M1 "EMKA" SEDANS BUILT','BASED ON THE 1934 FORD MODEL 40'),I('b17'),I('b18')],
 13:[I('b19'),I('b20'),I('b21'),I('b22')],
 14:[I('b23'),I('b24'),I('b25'),I('b26')],
