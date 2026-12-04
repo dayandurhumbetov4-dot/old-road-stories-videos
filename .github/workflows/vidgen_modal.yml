@@ -3,22 +3,26 @@ on:
   workflow_dispatch:
     inputs:
       project: {description: "projects/<name> with motion.json", required: true}
-      gpu: {description: "Modal GPU (L4, T4, A10G)", required: false, default: "L4"}
+      gpu: {description: "Modal GPU for ltx2 (L4, T4, A10G)", required: false, default: "L4"}
+      model: {description: "ltx2 | ltx13 | wan5", required: false, default: "ltx2"}
 permissions: {contents: write}
 jobs:
   gen:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.11"}
       - run: pip install -q modal
-      - run: modal run scripts/modal_ltx.py --project "${{ inputs.project }}"
+      - run: |
+          if [ "${{ inputs.model }}" = "ltx2" ]; then modal run scripts/modal_ltx.py --project "${{ inputs.project }}"
+          else modal run scripts/modal_i2v.py --project "${{ inputs.project }}" --model "${{ inputs.model }}"; fi
         env:
           MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
           MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
           LTX_GPU: ${{ inputs.gpu }}
+          I2V_MODEL: ${{ inputs.model }}
       - run: |
           git config user.name "github-actions" && git config user.email "actions@github.com"
           git add "projects/${{ inputs.project }}/vid_modal" && git commit -m "vidgen-modal: ${{ inputs.project }}" || exit 0
