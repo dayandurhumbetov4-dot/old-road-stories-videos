@@ -12,9 +12,9 @@
 - [x] 5 yoxlayıcı seçimi (picks.json) — raund 1: 309 namizəd, 182 BAD; 68 kadr seçildi, 35 kadr raund 2-də (105 namizəd, 70 BAD); raund 3: 11 kadr × 4 (prompts_r3.json → img_r3); b22←z02_2, c20←z01_1, d10←d08_1; raund 3 yoxlandı (bərpa): 9 kadr seçildi, d12←d07_3, d14←d11_1 (hamısı BAD)
 - [x] 6 səs (aud/timeline.json, 722.7 s; vo.wav lokal)
 - [x] 7 canlı kliplər (yekun: a02,a12,b15,c19,c04 — clips_ok.json; z01,b12,b23,d04 ikinci dəfə də BAD → şəkil qalır) — yoxlama: OK a02,a12,b15,c19; BAD a23,b01 (atılır); z01,c04 (wan) + b12,b23,d04 (ltx) 'geri gedir' → yeni promptla təkrar (motion_*_fix.json), köhnələr vid_old/
-- [ ] 8 render
-- [ ] 9 yekun yoxlama
-- [ ] 10 video+thumbnail repoda
+- [x] 8 render (726 s, 94.4 MB)
+- [x] 9 yekun yoxlama (müstəqil agentlər: 494 kadr + düzəlişlərin 3 təkrar yoxlaması → 0 problem)
+- [x] 10 video+thumbnail repoda (videos/OldRoadStories_Stalins_Copy.mp4, thumbnails/OldRoadStories_Stalins_Copy.jpg, description_final.txt)
 - [ ] 11 yükləmə
 - heartbeat 23:38: round2 şəkillər + Wan kliplər gözlənilir; LTX hazır
 - bərpa sessiyası işləyir, 2026-12-05 01:38 Bakı (5-ci addımdan davam)
@@ -22,3 +22,4 @@
 - heartbeat 02:09: render (2-pass encode) gedir
 - 8 render v1 hazır idi; yekun yoxlama (3 agent, 494 kadr) 12 problem tapdı → düzəlişlər: a07 flat, a22←a22_2, b03←b03_1, d08←d08_1, b22←z02_1, b26 kəsik, d20←z04_2, xəritələr (label, 1941 sərhəd), 985,000 kartı + abzas 11 cümləsi (fakt səhvi) yenidən səsləndirildi; render v2 gedir
 - düzəlişlər yoxlandı (0 problem, 3 təkrar yoxlama); render v3 gedir 02:30
+- yükləmə növbəsi: 12:03 Bakı (send_later)
