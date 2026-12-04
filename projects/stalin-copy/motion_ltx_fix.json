@@ -1,0 +1,17 @@
+[
+{
+"name": "b12",
+"image": "img/b12.jpg",
+"prompt": "The small truck loaded with grain sacks drives forward along the dirt road toward the viewer, wheels turning, dust rising behind it, wheat swaying in the wind. The camera stays completely still. The vehicle comes closer and grows larger in the frame as it approaches the viewer; it never moves away. The driver stays visible behind the steering wheel the whole time. The vehicle keeps exactly the same shape."
+},
+{
+"name": "b23",
+"image": "img/b23.jpg",
+"prompt": "The long black limousine drives forward along the wet avenue at night toward the viewer, wheels turning, rain falling, lights reflecting on the wet road. The camera stays completely still. The vehicle comes closer and grows larger in the frame as it approaches the viewer; it never moves away. The driver stays visible behind the steering wheel the whole time. The vehicle keeps exactly the same shape."
+},
+{
+"name": "d04",
+"image": "img/d04.jpg",
+"prompt": "The small dark blue car drives forward along the city street toward the viewer, wheels turning. The camera stays completely still. The vehicle comes closer and grows larger in the frame as it approaches the viewer; it never moves away. The driver stays visible behind the steering wheel the whole time. The vehicle keeps exactly the same shape."
+}
+]
