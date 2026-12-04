@@ -1,7 +1,7 @@
 import json,math,os,sys,concurrent.futures as cf
 sys.path.insert(0,'.');import par
 seq=json.load(open('seq.json'))
-FLAT={'a07','b26','d01','a02','a14','c03','c05','d23','d25','d26','d17','a06','a01','d18','b26','c07'}
+FLAT={'a22','d20','b22','d08','a07','b26','d01','a02','a14','c03','c05','d23','d25','d26','d17','a06','a01','d18','b26','c07'}
 HITS={'c07':[0.8,2.6,4.4]}
 REG=[None,(0.0,0.12,0.66,0.78),(0.34,0.10,1.0,0.76),None]
 MOV=['push','right','left','pull']
