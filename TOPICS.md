@@ -14,12 +14,15 @@ Siyahı bitəndə vidIQ outliers / WebSearch ilə 5 yeni mövzu tapıb sona əla
 - [ ] The Soviet Pobeda vs the American Dream Car (1946–1955)
 - [ ] How Korea Gave America the Station Wagon Boom (faktları yoxla)
 
-## Qənaət rejimi (Claude limiti — hər gecə 2 video sığmalıdır)
-- Kodu sıfırdan yazma: `projects/stalin-studebaker/` şablonunu kopyala, yalnız `script.txt` və `shots.py`-ni yenilə.
-- Şəkil yoxlaması: hər şəkli ayrıca açma — 4×4 kontakt vərəqləri (`ffmpeg ... tile=4x4`, hər kadr ~320px) ilə bax; yalnız şübhəli kadrı tam ölçüdə aç. Hazır videonu da 3–4 kontakt vərəqi ilə yoxla. Sıfır pis kadr qaydası dəyişmir.
-- Uzun çıxışları kəs (`| tail`), böyük faylları bütöv oxuma, eyni faylı təkrar oxuma.
-- Render/şəkil gözləyəndə tez-tez yoxlama: `sleep` ilə uzun fasilələr ver.
-- Ssenari və araşdırma: 3–5 axtarış kifayətdir.
+## Növbə və keyfiyyət yoxlaması (2026-12-04, istifadəçinin qərarı — köhnə "Qənaət rejimi" LƏĞV EDİLİB)
+Səbəb: "How the Jeep Won WW2" videosunda ilk 5 dəqiqədə ~15 süni intellekt anomaliyası qaldı (başsız adam, maşına qarışmış əsgər, iki sükan, kapotda mənasız yazı, sürücüsüz gedən cip). Kiçik kontakt vərəqləri (~320px) ilə yoxlama bunları tutmadı. Sonradan müstəqil yoxlama 91 şəkildən 56-nı qüsurlu tapdı.
+- **Gecədə BİR video, kanallar növbə ilə:** tək günlər Frontline Days, cüt günlər Old Road Stories (gecə tapşırıqları belə qurulub). Bir gecədə iki kanala video YOX — limit keyfiyyətli yoxlamaya xərclənir.
+- **Şəkil mənbəyi (əsas): Modal GPU** — `imagegen-modal` workflow (`scripts/modal_img.py`, FLUX.2 Klein 4B, L4, şəkil ~2 san, ~$0.0005): hər kadr üçün **3 namizəd** (fərqli seed, `<ad>_0.._2`), sonra yoxlayıcı ən təmizini seçir. Dispatch: `gh api -X POST repos/dayandurhumbetov4-dot/old-road-stories-videos/actions/workflows/imagegen_modal.yml/dispatches -f ref=main -f 'inputs[project]=<p>' -f 'inputs[prompts]=prompts.json' -f 'inputs[out]=img_modal'`. Modal xəta versə — GitHub `imagegen` (CPU), sonra Pollinations/Cloudflare.
+- **Prompt qaydaları (anomaliyaları azaldır):** hər promptda: "plain hood with only a white star, no lettering"; "one steering wheel on the left; the driver sits on the left seat directly behind the steering wheel with both hands on it"; "every person has exactly one head, two arms and two legs, clearly separate from the vehicle and from each other"; "edge to edge, no border, no frame"; hərəkətdə olan maşında MÜTLƏQ sürücü olsun; maşında 2–3 nəfərdən çox oturtma; mürəkkəb hibrid səhnələrdən (planer + cip, tank + cip bir yerdə) qaç — obyektləri ayrı, aralı yerləşdir.
+- **YOXLAMA TAM ÖLÇÜDƏ VƏ MÜSTƏQİL (məcburi):** videonu hazırlayan özü-özünü yoxlamır. Agent alətilə 3 ayrı **yoxlayıcı agent** işə sal (şəkilləri bölüşdür); hər biri hər şəkli/namizədi Read ilə **tam ölçüdə** açır (kontakt vərəqi YOX) və JSON qaytarır: {name, verdict OK/BAD, issue}. Yoxlayıcıya öz fikrini vermə, yalnız meyarları ver: hər insanda bir baş, iki əl, iki ayaq, üz pozulmayıb; bədən maşına/divara/başqa adama qarışmayıb; sürücü sükan arxasında; düzgün təkər sayı, qırıq/əriyən təkər yox; hibrid maşın yox; ikiqat günəş yox; görünən mənasız yazı yox; çərçivə yox; hərəkətdəki maşında sürücü var. "Adi izləyici bir neçə saniyədə görərsə — BAD."
+- **Şübhəli kadr videoya düşmür:** BAD şəkil üçün digər namizəd seçilir; hamısı BAD-dırsa prompt sadələşdirilib yenidən 3 namizəd; yenə alınmasa həmin kadr təmiz başqa şəkillə (və ya təmiz şəklin başqa hissəsinə yaxınlaşma ilə) əvəz olunur. Canlı kliplər (Wan/LTX) də eyni yoxlayıcıdan keçir (hər klipdən 6–8 kadr tam ölçüdə).
+- **Hazır videonun yekun yoxlaması da müstəqil agentlə:** hər səhnənin ilk/orta/son kadrı + hər 2 saniyədən bir kadr, ən azı 640px enində (kiçik 192–320px vərəq YOX). Tapılan hər problem düzəldilir, yenidən render, yenidən yoxlama. Yalnız "0 problem" hesabatından sonra yükləmə.
+- Uzun çıxışları kəs (`| tail`), render/şəkil gözləyəndə `sleep` ilə uzun fasilələr ver — limitə qənaəti burada et, yoxlamada YOX.
 
 ## Keyfiyyət qaydaları (2026-12-04, istifadəçi rəyi — hər iki kanal)
 - **Atlar/heyvanlar olan kadrlarda 3D parallax YOX** (istifadəçinin rəyi 2026-12-04): 3D zamanı atın başı/üzü irəli-geri "gedib-gəlir". Bu kadrlarda yalnız sadə zoom/pan (`par.render(..., flat=True)`; `render_imgs.py` promptda at/heyvan sözü görəndə özü seçir). **Maşınlarda və insanlarda 3D QALIR** — yaxşı görünür.
@@ -44,7 +47,7 @@ Siyahı bitəndə vidIQ outliers / WebSearch ilə 5 yeni mövzu tapıb sona əla
 - Başlıq + thumbnail bir cüt kimi: başlıqda maraq boşluğu (≤60 simvol), thumbnail-də 2–4 iri söz, bir aydın obyekt/üz.
 - Sonluq: qısa güclü nəticə + növbəti videoya keçid cümləsi; uzun vida yoxdur.
 
-## Şəkil vaxt planı (2026-12-04 — bu bölmə tapşırıq mətnindəki saatlardan ÜSTÜNDÜR)
+## Şəkil vaxt planı (KÖHNƏ — yuxarıdakı "Növbə və keyfiyyət yoxlaması" bölməsi bundan üstündür; Modal əsas mənbədir, GitHub imagegen ehtiyatdır)
 - GitHub `imagegen` 20 job ilə ~100 şəkili ~70–75 dəqiqəyə çıxarır (ölçülüb: 57 şəkil ~40 dəq). Ona görə **jobs=20** işlət və run-ı vaxtından əvvəl LƏĞV ETMƏ.
 - Old Road Stories: 02:00 başla → promptları ~02:15-ə yaz və dərhal dispatch et → şəkillər ~03:30-a hazır. Ehtiyata (Pollinations/Cloudflare) yalnız **03:45**-də hələ bitməyən job-lar üçün keç (köhnə "03:00" qaydası ləğvdir). Cloudflare limiti Bakı 04:00-da yenilənir. Video 11:30-a qədər hazır olmalıdır — vaxt bol, tələsmə.
 - Pollinations balansı az qalıb (~$0.36 ≈ 70 şəkil, yenilənmir) — əsas mənbə GitHub-dur; Cloudflare gündə ~90 şəkil (Bakı 04:00-da yenilənir).
