@@ -25,7 +25,7 @@ jobs:
         with: {python-version: "3.11"}
       - run: |
           pip install -q torch --index-url https://download.pytorch.org/whl/cpu
-          pip install -q "git+https://github.com/huggingface/diffusers.git" transformers accelerate safetensors sentencepiece pillow imageio imageio-ffmpeg
+          pip install -q "git+https://github.com/huggingface/diffusers.git" transformers accelerate safetensors sentencepiece pillow imageio imageio-ffmpeg protobuf tiktoken
       - run: python scripts/vidgen.py "${{ inputs.project }}" ${{ matrix.i }} ${{ inputs.jobs }}
       - uses: actions/upload-artifact@v4
         with: {name: "vid-${{ matrix.i }}", path: out_vid/, if-no-files-found: ignore}
