@@ -21,7 +21,7 @@ def download():
     hf_hub_download(DIST_REPO, DIST_FILE)
     vol.commit(); return "ok"
 
-@app.function(image=image, volumes={"/cache": vol}, gpu="L4", timeout=1800)
+@app.function(image=image, volumes={"/cache": vol}, gpu=os.environ.get("LTX_GPU", "L4"), timeout=1800)
 def generate(items):
     import io, time, torch, tempfile
     from diffusers import LTXConditionPipeline, LTXVideoTransformer3DModel, AutoencoderKLLTXVideo
