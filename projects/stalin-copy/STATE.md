@@ -17,3 +17,4 @@
 - [ ] 10 video+thumbnail repoda
 - [ ] 11 yükləmə
 - heartbeat 23:38: round2 şəkillər + Wan kliplər gözlənilir; LTX hazır
+- bərpa sessiyası işləyir, 2026-12-05 01:38 Bakı (5-ci addımdan davam)
