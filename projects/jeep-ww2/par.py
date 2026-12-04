@@ -14,7 +14,7 @@ def render(src,out,dur,move='push',crop=0.0,shake=0,fps=30,W=1280,H=720,region=N
         h,w=img.shape[:2];x0,y0,x1,y1=region;img=img[int(y0*h):int(y1*h),int(x0*w):int(x1*w)]
     img=cv2.resize(img,(int(W*1.2),int(H*1.2)),interpolation=cv2.INTER_CUBIC)
     d=depth(img).astype(np.float32)
-    if flat: d=d*0
+    if flat: d=d*0+1.0
     h,w=d.shape
     yy,xx=np.mgrid[0:H,0:W].astype(np.float32)
     n=int(round(dur*fps))
