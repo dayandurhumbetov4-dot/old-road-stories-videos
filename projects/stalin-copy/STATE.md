@@ -16,3 +16,4 @@
 - [ ] 9 yekun yoxlama
 - [ ] 10 video+thumbnail repoda
 - [ ] 11 yükləmə
+- heartbeat 23:38: round2 şəkillər + Wan kliplər gözlənilir; LTX hazır
