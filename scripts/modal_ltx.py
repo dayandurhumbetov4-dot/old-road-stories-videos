@@ -9,10 +9,10 @@ NEG = "worst quality, inconsistent motion, blurry, jittery, distorted, deformed 
 app = modal.App("old-road-ltx")
 vol = modal.Volume.from_name("ltx-cache", create_if_missing=True)
 image = (modal.Image.debian_slim(python_version="3.11").apt_install("git", "ffmpeg")
-         .pip_install("torch==2.5.1", "transformers", "accelerate", "safetensors", "sentencepiece", "pillow",
-                      "imageio", "imageio-ffmpeg", "protobuf", "tiktoken", "huggingface_hub", "hf_transfer",
+         .pip_install("torch==2.7.1", "transformers", "accelerate", "safetensors", "sentencepiece", "pillow",
+                      "imageio", "imageio-ffmpeg", "protobuf", "tiktoken", "huggingface_hub",
                       "git+https://github.com/huggingface/diffusers.git")
-         .env({"HF_HOME": "/cache/hf", "HF_HUB_ENABLE_HF_TRANSFER": "1"}))
+         .env({"HF_HOME": "/cache/hf", "HF_XET_HIGH_PERFORMANCE": "1"}))
 
 @app.function(image=image, volumes={"/cache": vol}, cpu=2, memory=4096, timeout=1800)
 def download():
