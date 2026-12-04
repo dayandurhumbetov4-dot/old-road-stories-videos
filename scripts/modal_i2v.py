@@ -34,6 +34,8 @@ def generate(model, items):
         from diffusers import WanImageToVideoPipeline, AutoencoderKLWan
         vae = AutoencoderKLWan.from_pretrained(repo, subfolder="vae", torch_dtype=torch.float32)
         pipe = WanImageToVideoPipeline.from_pretrained(repo, vae=vae, torch_dtype=torch.bfloat16).to("cuda")
+        try: pipe.vae.enable_tiling()
+        except Exception as e: print("no vae tiling", e)
     print(f"loaded {time.time()-t0:.0f}s", flush=True)
     for it in items:
         t = time.time(); img = Image.open(io.BytesIO(it["img"])).convert("RGB")
