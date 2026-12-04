@@ -1,0 +1,105 @@
+### b08  (candidates: cand/b08_0.jpg, cand/b08_1.jpg, cand/b08_2.jpg)
+INTENDED SCENE: factory workers in padded coats and fur hats walking to a factory through a heavy blizzard at dawn, smokestacks barely visible, deep snow
+
+### b09  (candidates: cand/b09_0.jpg, cand/b09_1.jpg, cand/b09_2.jpg)
+INTENDED SCENE: a long queue of people in winter coats waiting for bread outside a small shop in a 1930s Russian town, snow, grey sky
+
+### b10  (candidates: cand/b10_0.jpg, cand/b10_1.jpg, cand/b10_2.jpg)
+INTENDED SCENE: a 1930s moving car assembly line, workers in overalls struggling to keep up, sparks from welding, chains and hooks overhead, haze
+
+### b11  (candidates: cand/b11_0.jpg, cand/b11_1.jpg, cand/b11_2.jpg)
+INTENDED SCENE: a frustrated Soviet foreman in a cap looking at a broken machine part in his hands in a factory, other workers repairing a machine behind
+
+### b12  (candidates: cand/b12_0.jpg, cand/b12_1.jpg, cand/b12_2.jpg)
+INTENDED SCENE: a small 1930s GAZ-AA one-and-a-half-ton truck (copy of the Ford Model AA: tall narrow vertical radiator, two round headlights, separate curved front fenders, small closed two-door cab, flat open wooden cargo bed with low wooden sides, dark green paint, plain hood with no lettering) seen from the front driving toward the viewer on a dirt road loaded with grain sacks, one driver visible behind the windshield sitting directly behind the single steering wheel, wheat fields, summer
+
+### b13  (candidates: cand/b13_0.jpg, cand/b13_1.jpg, cand/b13_2.jpg)
+INTENDED SCENE: a small 1930s GAZ-AA one-and-a-half-ton truck (copy of the Ford Model AA: tall narrow vertical radiator, two round headlights, separate curved front fenders, small closed two-door cab, flat open wooden cargo bed with low wooden sides, dark green paint, plain hood with no lettering), parked, empty with nobody inside, seen from the front at a construction site with brick piles, workers carrying bricks nearby, a new building rising, 1930s
+
+### b14  (candidates: cand/b14_0.jpg, cand/b14_1.jpg, cand/b14_2.jpg)
+INTENDED SCENE: two a small 1930s GAZ-AA one-and-a-half-ton truck (copy of the Ford Model AA: tall narrow vertical radiator, two round headlights, separate curved front fenders, small closed two-door cab, flat open wooden cargo bed with low wooden sides, dark green paint, plain hood with no lettering)s seen from behind driving away along a collective farm field road at harvest time, grain in the beds, dust, golden evening
+
+### b15  (candidates: cand/b15_0.jpg, cand/b15_1.jpg, cand/b15_2.jpg)
+INTENDED SCENE: a black 1936 GAZ-M1 Emka four-door sedan (1930s rounded sedan, sloping V-shaped grille with thin vertical bars, long hood with side louvers, two round headlights on short stalks beside the grille, separate flowing front fenders and running boards, spare wheel on the back, plain body with no badges) seen from the front driving toward the viewer on a 1936 Moscow street, one driver visible behind the windshield sitting directly behind the single steering wheel, old buildings, pedestrians on the sidewalk
+
+### b16  (candidates: cand/b16_0.jpg, cand/b16_1.jpg, cand/b16_2.jpg)
+INTENDED SCENE: Soviet engineers in white coats in a drafting room studying large technical drawings of a 1930s car body pinned on the wall, the drawings only lines with no text
+
+### b17  (candidates: cand/b17_0.jpg, cand/b17_1.jpg, cand/b17_2.jpg)
+INTENDED SCENE: a black 1936 GAZ-M1 Emka four-door sedan (1930s rounded sedan, sloping V-shaped grille with thin vertical bars, long hood with side louvers, two round headlights on short stalks beside the grille, separate flowing front fenders and running boards, spare wheel on the back, plain body with no badges), parked, empty with nobody inside, headlights on, at night outside a grim grey government building, wet cobblestones, a single street lamp
+
+### b18  (candidates: cand/b18_0.jpg, cand/b18_1.jpg, cand/b18_2.jpg)
+INTENDED SCENE: a black 1936 GAZ-M1 Emka four-door sedan (1930s rounded sedan, sloping V-shaped grille with thin vertical bars, long hood with side louvers, two round headlights on short stalks beside the grille, separate flowing front fenders and running boards, spare wheel on the back, plain body with no badges) seen from behind driving away along a muddy country road between birch trees, autumn
+
+### b19  (candidates: cand/b19_0.jpg, cand/b19_1.jpg, cand/b19_2.jpg)
+INTENDED SCENE: a big 1930s Moscow car factory gate with large brick buildings and smokestacks, workers streaming in, morning, no signs
+
+### b20  (candidates: cand/b20_0.jpg, cand/b20_1.jpg, cand/b20_2.jpg)
+INTENDED SCENE: a long black 1936 Soviet ZIS-101 limousine (large rounded 1930s American-style limousine, tall narrow chrome grille with vertical bars, big round headlights beside the grille, flowing separate fenders, black paint, no badges and no lettering), parked, empty with nobody inside, seen from the front on a 1936 Moscow street with old buildings
+
+### b21  (candidates: cand/b21_0.jpg, cand/b21_1.jpg, cand/b21_2.jpg)
+INTENDED SCENE: a long black 1942 Packard Super Eight limousine (very long hood, tall narrow pointed chrome grille with vertical bars, headlights built into wide flowing front fenders, heavy chrome bumpers, black paint, plain body with no badges and no lettering), parked, empty with nobody inside, seen from the front in a dark walled courtyard of an old palace with stone walls, a guard in a greatcoat standing far away by the wall, night
+
+### b22  (candidates: cand/b22_0.jpg, cand/b22_1.jpg, cand/b22_2.jpg)
+INTENDED SCENE: close low view of the tall pointed chrome grille and headlights of a long black 1942 Packard Super Eight limousine (very long hood, tall narrow pointed chrome grille with vertical bars, headlights built into wide flowing front fenders, heavy chrome bumpers, black paint, plain body with no badges and no lettering), parked, empty with nobody inside, rain drops, night reflections
+
+### b23  (candidates: cand/b23_0.jpg, cand/b23_1.jpg, cand/b23_2.jpg)
+INTENDED SCENE: a long black 1942 Packard Super Eight limousine (very long hood, tall narrow pointed chrome grille with vertical bars, headlights built into wide flowing front fenders, heavy chrome bumpers, black paint, plain body with no badges and no lettering) seen from the front driving toward the viewer on a wide 1930s American avenue at night, one driver visible behind the windshield sitting directly behind the single steering wheel, city lights, rain reflections
+
+### b24  (candidates: cand/b24_0.jpg, cand/b24_1.jpg, cand/b24_2.jpg)
+INTENDED SCENE: a long black 1942 Packard Super Eight limousine (very long hood, tall narrow pointed chrome grille with vertical bars, headlights built into wide flowing front fenders, heavy chrome bumpers, black paint, plain body with no badges and no lettering) seen from behind driving away on a snowy Moscow street at night, old buildings, street lamps
+
+### b25  (candidates: cand/b25_0.jpg, cand/b25_1.jpg, cand/b25_2.jpg)
+INTENDED SCENE: a long black 1942 Packard Super Eight limousine (very long hood, tall narrow pointed chrome grille with vertical bars, headlights built into wide flowing front fenders, heavy chrome bumpers, black paint, plain body with no badges and no lettering), parked, empty with nobody inside, seen from the front at the steps of a grand old building, snow, two guards in greatcoats standing far away
+
+### b26  (candidates: cand/b26_0.jpg, cand/b26_1.jpg, cand/b26_2.jpg)
+INTENDED SCENE: dark storm clouds gathering over wide green fields and a wooden village near a forest at dawn in June 1941, ominous
+
+### c01  (candidates: cand/c01_0.jpg, cand/c01_1.jpg, cand/c01_2.jpg)
+INTENDED SCENE: a column of a small 1930s GAZ-AA one-and-a-half-ton truck (copy of the Ford Model AA: tall narrow vertical radiator, two round headlights, separate curved front fenders, small closed two-door cab, flat open wooden cargo bed with low wooden sides, dark green paint, plain hood with no lettering)s seen from behind driving away along a dusty road in summer 1941, Soviet soldiers in helmets marching beside them, smoke on the horizon
+
+### c02  (candidates: cand/c02_0.jpg, cand/c02_1.jpg, cand/c02_2.jpg)
+INTENDED SCENE: burned-out abandoned a small 1930s GAZ-AA one-and-a-half-ton truck (copy of the Ford Model AA: tall narrow vertical radiator, two round headlights, separate curved front fenders, small closed two-door cab, flat open wooden cargo bed with low wooden sides, dark green paint, plain hood with no lettering)s on a roadside in 1941, black smoke, scorched fields, broken wagons
+
+### c03  (candidates: cand/c03_0.jpg, cand/c03_1.jpg, cand/c03_2.jpg)
+INTENDED SCENE: a frozen lake at night, a long column of small trucks far away crossing the ice with dim headlights, snow blowing, stars, 1941
+
+### c04  (candidates: cand/c04_0.jpg, cand/c04_1.jpg, cand/c04_2.jpg)
+INTENDED SCENE: a small 1930s GAZ-AA one-and-a-half-ton truck (copy of the Ford Model AA: tall narrow vertical radiator, two round headlights, separate curved front fenders, small closed two-door cab, flat open wooden cargo bed with low wooden sides, dark green paint, plain hood with no lettering) with its cab doors removed, seen from the front driving across a frozen lake at night loaded with flour sacks, one driver visible behind the windshield sitting directly behind the single steering wheel, snow, other trucks far behind
+
+### c05  (candidates: cand/c05_0.jpg, cand/c05_1.jpg, cand/c05_2.jpg)
+INTENDED SCENE: a crack in thick lake ice with dark water, a small truck far in the distance, night, blowing snow
+
+### c06  (candidates: cand/c06_0.jpg, cand/c06_1.jpg, cand/c06_2.jpg)
+INTENDED SCENE: people in heavy winter coats pulling small wooden sleds through a snowy besieged city street in 1941, ruined buildings, grey light
+
+### c07  (candidates: cand/c07_0.jpg, cand/c07_1.jpg, cand/c07_2.jpg)
+INTENDED SCENE: night bombing of a huge factory, bright explosions and fires, searchlight beams in the sky, smoke, 1943, seen from far away
+
+### c08  (candidates: cand/c08_0.jpg, cand/c08_1.jpg, cand/c08_2.jpg)
+INTENDED SCENE: interior of a burned factory hall after a bombing, broken roof, smoke, twisted steel beams, morning light
+
+### c09  (candidates: cand/c09_0.jpg, cand/c09_1.jpg, cand/c09_2.jpg)
+INTENDED SCENE: workers in padded coats clearing rubble and rebuilding brick factory walls, scaffolding, 1943, determined
+
+### c10  (candidates: cand/c10_0.jpg, cand/c10_1.jpg, cand/c10_2.jpg)
+INTENDED SCENE: a 1942 Chevrolet army truck (rounded hood, vertical-bar grille, round headlights on top of the front fenders, closed cab, canvas-covered cargo bed, olive drab, plain hood with no lettering) seen from the front at the end of an assembly line in a 1943 factory, empty cab, workers standing aside, overhead lights
+
+### c11  (candidates: cand/c11_0.jpg, cand/c11_1.jpg, cand/c11_2.jpg)
+INTENDED SCENE: a 1944 Moscow factory workshop: a long black 1942 Packard Super Eight limousine (very long hood, tall narrow pointed chrome grille with vertical bars, headlights built into wide flowing front fenders, heavy chrome bumpers, black paint, plain body with no badges and no lettering) partly disassembled with its hood and fenders removed and laid out on the floor, engineers in white coats measuring a fender with large calipers a few meters from the car
+
+### c12  (candidates: cand/c12_0.jpg, cand/c12_1.jpg, cand/c12_2.jpg)
+INTENDED SCENE: close view of an engineer's hands measuring a car bolt with steel calipers on a workbench, a notebook beside with no readable text, lamp light
+
+### c13  (candidates: cand/c13_0.jpg, cand/c13_1.jpg, cand/c13_2.jpg)
+INTENDED SCENE: a big straight-eight car engine on an engine stand being taken apart, parts laid out in rows on a cloth, 1940s workshop
+
+### c14  (candidates: cand/c14_0.jpg, cand/c14_1.jpg, cand/c14_2.jpg)
+INTENDED SCENE: drafting tables with large paper tracings of car body curves, lamps, rulers, French curves, 1944, the drawings only lines with no text
+
+### c15  (candidates: cand/c15_0.jpg, cand/c15_1.jpg, cand/c15_2.jpg)
+INTENDED SCENE: a long 1940s brick car factory in Detroit with many windows and smokestacks, autumn, 1940s cars parked on the street, no signs
+
+### c16  (candidates: cand/c16_0.jpg, cand/c16_1.jpg, cand/c16_2.jpg)
+INTENDED SCENE: huge steel stamping dies and a giant metal press in a 1940s press shop, workers in caps standing beside, sparks, haze
+

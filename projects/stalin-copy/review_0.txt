@@ -1,0 +1,105 @@
+### z01  (candidates: cand/z01_0.jpg, cand/z01_1.jpg, cand/z01_2.jpg)
+INTENDED SCENE: a long black 1946 Soviet ZIS-110 limousine (copy of a 1942 Packard: very long hood, tall narrow pointed chrome grille with vertical bars, headlights built into wide flowing front fenders, heavy chrome bumpers, black paint, plain body with no badges and no lettering) driving slowly out of tall iron factory gates toward the viewer on a snowy Moscow morning in 1946, seen from the front, one driver visible behind the windshield sitting directly behind the single steering wheel, brick factory buildings and smokestacks behind, snow falling
+
+### z02  (candidates: cand/z02_0.jpg, cand/z02_1.jpg, cand/z02_2.jpg)
+INTENDED SCENE: low angle close view of the front of a long black 1946 Soviet ZIS-110 limousine (copy of a 1942 Packard: very long hood, tall narrow pointed chrome grille with vertical bars, headlights built into wide flowing front fenders, heavy chrome bumpers, black paint, plain body with no badges and no lettering), parked, empty with nobody inside, chrome grille shining, cobblestone street, winter light
+
+### z03  (candidates: cand/z03_0.jpg, cand/z03_1.jpg, cand/z03_2.jpg)
+INTENDED SCENE: a 1940s Detroit skyline seen from across the river at dusk, factory smokestacks with smoke, steel bridges, warm lights
+
+### z04  (candidates: cand/z04_0.jpg, cand/z04_1.jpg, cand/z04_2.jpg)
+INTENDED SCENE: an elderly American industrialist in a 1920s dark suit and hat seen from behind, standing on a balcony looking down at a vast car factory with smokestacks, golden afternoon light
+
+### a01  (candidates: cand/a01_0.jpg, cand/a01_1.jpg, cand/a01_2.jpg)
+INTENDED SCENE: a busy 1928 American city street seen from above, crowded with black Ford Model A and Model T cars, streetcar, pedestrians in hats, sunny
+
+### a02  (candidates: cand/a02_0.jpg, cand/a02_1.jpg, cand/a02_2.jpg)
+INTENDED SCENE: a muddy dirt road through a poor 1920s Russian village, wooden log houses, a peasant walking beside a horse pulling a wooden cart, side view, grey sky, birch trees
+
+### a03  (candidates: cand/a03_0.jpg, cand/a03_1.jpg, cand/a03_2.jpg)
+INTENDED SCENE: a huge Soviet steel mill under construction in 1929, workers on wooden scaffolding, cranes, furnaces glowing, smoke, winter
+
+### a04  (candidates: cand/a04_0.jpg, cand/a04_1.jpg, cand/a04_2.jpg)
+INTENDED SCENE: Soviet officials in 1920s suits standing around a wooden table studying large factory blueprints with only lines and no text, lamp light, cigarette smoke
+
+### a05  (candidates: cand/a05_0.jpg, cand/a05_1.jpg, cand/a05_2.jpg)
+INTENDED SCENE: a Russian factory manager in a 1920s cap reading a thick book at a wooden desk under a green lamp at night, the book cover blank with no text
+
+### a06  (candidates: cand/a06_0.jpg, cand/a06_1.jpg, cand/a06_2.jpg)
+INTENDED SCENE: aerial view of the enormous Ford River Rouge factory complex in Michigan in the late 1920s, many smokestacks, ore ships at the docks, railway lines
+
+### a07  (candidates: cand/a07_0.jpg, cand/a07_1.jpg, cand/a07_2.jpg)
+INTENDED SCENE: two businessmen in 1929 suits shaking hands across a desk in a wood-paneled Michigan office, a signed contract on the desk with no readable text, window light
+
+### a08  (candidates: cand/a08_0.jpg, cand/a08_1.jpg, cand/a08_2.jpg)
+INTENDED SCENE: tall stacks of wooden crates being loaded by a crane onto a cargo ship at a Detroit river dock in 1929, dock workers in caps, steam
+
+### a09  (candidates: cand/a09_0.jpg, cand/a09_1.jpg, cand/a09_2.jpg)
+INTENDED SCENE: the United States Capitol dome in Washington on a cold grey 1929 morning, bare trees, people in coats and hats walking, old cars far away
+
+### a10  (candidates: cand/a10_0.jpg, cand/a10_1.jpg, cand/a10_2.jpg)
+INTENDED SCENE: an elderly American industrialist in a 1920s suit and hat seen from behind standing at a tall factory office window, looking at rows of black 1920s cars below, sunset
+
+### a11  (candidates: cand/a11_0.jpg, cand/a11_1.jpg, cand/a11_2.jpg)
+INTENDED SCENE: Russian village children in caps and coats standing in a group on a dirt road looking at a black 1930 Ford Model A two-door sedan (small tall boxy 1930 car, tall narrow vertical radiator with a thin chrome shell, two separate round headlights, upright flat windshield, separate curved black fenders, running boards, spoked wheels, plain body with no badges and no lettering), parked, empty with nobody inside seen from the front, a few meters away from them, log houses behind
+
+### a12  (candidates: cand/a12_0.jpg, cand/a12_1.jpg, cand/a12_2.jpg)
+INTENDED SCENE: a black 1930 Ford Model A two-door sedan (small tall boxy 1930 car, tall narrow vertical radiator with a thin chrome shell, two separate round headlights, upright flat windshield, separate curved black fenders, running boards, spoked wheels, plain body with no badges and no lettering) seen from the front driving toward the viewer on a long country dirt road through Russian fields, one driver visible behind the windshield sitting directly behind the single steering wheel, dust behind it, summer evening
+
+### a13  (candidates: cand/a13_0.jpg, cand/a13_1.jpg, cand/a13_2.jpg)
+INTENDED SCENE: workers in 1929 caps and overalls walking out of a huge brick factory gate in Dearborn at dusk, crowd, smokestacks, warm lights
+
+### a14  (candidates: cand/a14_0.jpg, cand/a14_1.jpg, cand/a14_2.jpg)
+INTENDED SCENE: wooden crates lashed on the deck of a cargo ship crossing a stormy grey Atlantic Ocean in 1930, big waves, sailors in oilskins
+
+### a15  (candidates: cand/a15_0.jpg, cand/a15_1.jpg, cand/a15_2.jpg)
+INTENDED SCENE: a 1930 Moscow car assembly hall, a line of black Ford Model A car bodies on a slow conveyor, workers in overalls standing beside the cars bolting on wheels, no one inside the cars, overhead lights
+
+### a16  (candidates: cand/a16_0.jpg, cand/a16_1.jpg, cand/a16_2.jpg)
+INTENDED SCENE: an American foreman in a flat cap and vest showing a young Russian worker how to hold a wrench at a wooden workbench in a 1930 factory, engine parts on the bench
+
+### a17  (candidates: cand/a17_0.jpg, cand/a17_1.jpg, cand/a17_2.jpg)
+INTENDED SCENE: a row of four black Ford Model A sedans, parked, empty with nobody inside, seen from the front, on a snowy 1930 Moscow street, old buildings with onion domes far away
+
+### a18  (candidates: cand/a18_0.jpg, cand/a18_1.jpg, cand/a18_2.jpg)
+INTENDED SCENE: a vast empty snowy field on the high bank of the Volga river in 1930, American engineers in long coats and fedoras with a surveyor's tripod instrument, river and forest behind
+
+### a19  (candidates: cand/a19_0.jpg, cand/a19_1.jpg, cand/a19_2.jpg)
+INTENDED SCENE: hundreds of Russian peasant workers digging huge factory foundations by hand with shovels and wheelbarrows in winter 1930, steam breath, wooden scaffolding, grey sky
+
+### a20  (candidates: cand/a20_0.jpg, cand/a20_1.jpg, cand/a20_2.jpg)
+INTENDED SCENE: an American architect in a white shirt and vest drawing a huge factory plan at a drafting table at night, desk lamp, rolled drawings, the plan made only of lines with no text
+
+### a21  (candidates: cand/a21_0.jpg, cand/a21_1.jpg, cand/a21_2.jpg)
+INTENDED SCENE: a gigantic tractor factory under construction on the steppe in 1930, steel frames and saw-tooth roofs, cranes, many workers, dust
+
+### a22  (candidates: cand/a22_0.jpg, cand/a22_1.jpg, cand/a22_2.jpg)
+INTENDED SCENE: a huge new 1932 car factory with long saw-tooth glass roofs on a snowy field beside a river, smokestacks, crowds of workers arriving, January morning
+
+### a23  (candidates: cand/a23_0.jpg, cand/a23_1.jpg, cand/a23_2.jpg)
+INTENDED SCENE: inside a 1932 factory, a small 1930s GAZ-AA one-and-a-half-ton truck (copy of the Ford Model AA: tall narrow vertical radiator, two round headlights, separate curved front fenders, small closed two-door cab, flat open wooden cargo bed with low wooden sides, dark green paint, plain hood with no lettering) rolling off the end of the assembly line toward the viewer, seen from the front, empty cab, workers standing aside, overhead lights
+
+### a24  (candidates: cand/a24_0.jpg, cand/a24_1.jpg, cand/a24_2.jpg)
+INTENDED SCENE: a dark green 1932 Soviet GAZ-A (exact copy of the Ford Model A) two-door sedan (small tall boxy 1930 car, tall narrow vertical radiator with a thin chrome shell, two separate round headlights, upright flat windshield, separate curved fenders, running boards, spoked wheels, plain body with no badges and no lettering), parked, empty with nobody inside, seen from the front at an open factory gate in December snow, workers in fur hats standing a few meters away watching, evening lamps
+
+### b01  (candidates: cand/b01_0.jpg, cand/b01_1.jpg, cand/b01_2.jpg)
+INTENDED SCENE: a dark green 1932 Soviet GAZ-A (exact copy of the Ford Model A) two-door sedan (small tall boxy 1930 car, tall narrow vertical radiator with a thin chrome shell, two separate round headlights, upright flat windshield, separate curved fenders, running boards, spoked wheels, plain body with no badges and no lettering) seen from the front driving toward the viewer on a snowy 1933 Russian town street, one driver visible behind the windshield sitting directly behind the single steering wheel, wooden houses, church domes far away
+
+### b02  (candidates: cand/b02_0.jpg, cand/b02_1.jpg, cand/b02_2.jpg)
+INTENDED SCENE: close view of a 1930s four-cylinder car engine on a wooden workbench, spark plug wires, carburetor, oily tools, warm lamp light
+
+### b03  (candidates: cand/b03_0.jpg, cand/b03_1.jpg, cand/b03_2.jpg)
+INTENDED SCENE: the old city of Gorky on the high bank of the Volga river in the 1930s, churches, wooden houses, a big factory with smokestacks on the far bank, river steamer
+
+### b04  (candidates: cand/b04_0.jpg, cand/b04_1.jpg, cand/b04_2.jpg)
+INTENDED SCENE: a group of American engineers in 1930s overcoats and fedoras with suitcases stepping off a steam train at a snowy Russian railway station, porters, steam
+
+### b05  (candidates: cand/b05_0.jpg, cand/b05_1.jpg, cand/b05_2.jpg)
+INTENDED SCENE: an American toolmaker in a cap teaching two Soviet workers at a big metal lathe in a 1933 factory, shavings, sparks, lamps
+
+### b06  (candidates: cand/b06_0.jpg, cand/b06_1.jpg, cand/b06_2.jpg)
+INTENDED SCENE: two young American workers, brothers in their twenties, in 1930s work shirts and flat caps standing side by side in a big factory hall, confident, machines behind
+
+### b07  (candidates: cand/b07_0.jpg, cand/b07_1.jpg, cand/b07_2.jpg)
+INTENDED SCENE: a big crowd of 1930s Detroit auto workers in caps and coats gathered outside a factory, a man speaking from a wooden platform, no banners, no signs
+

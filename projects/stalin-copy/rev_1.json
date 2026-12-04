@@ -1,0 +1,527 @@
+[
+ {
+  "name": "b08_0",
+  "verdict": "BAD",
+  "issue": "truck at left has extra wheels on one side; sign lettering at right"
+ },
+ {
+  "name": "b08_1",
+  "verdict": "BAD",
+  "issue": "hybrid/distorted vehicles with wagon wheels; not a blizzard"
+ },
+ {
+  "name": "b08_2",
+  "verdict": "BAD",
+  "issue": "right truck has extra wheels/odd axles; vehicles dominate, light snow"
+ },
+ {
+  "name": "b09_0",
+  "verdict": "BAD",
+  "issue": "crowd milling not a queue; vehicles at left oddly shaped/fused"
+ },
+ {
+  "name": "b09_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "b09_2",
+  "verdict": "BAD",
+  "issue": "truck has doubled front wheels; gibberish signature bottom-right"
+ },
+ {
+  "name": "b10_0",
+  "verdict": "BAD",
+  "issue": "bent worker's head merges into car fender; left car fused two-tone hybrid"
+ },
+ {
+  "name": "b10_1",
+  "verdict": "BAD",
+  "issue": "left car bodies fused together; odd cooking pots on table"
+ },
+ {
+  "name": "b10_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "b11_0",
+  "verdict": "BAD",
+  "issue": "two identical cloned foremen instead of one; military cap badges"
+ },
+ {
+  "name": "b11_1",
+  "verdict": "BAD",
+  "issue": "two identical cloned foremen; cap badges"
+ },
+ {
+  "name": "b11_2",
+  "verdict": "BAD",
+  "issue": "cloned twin foremen; gibberish text on left machine"
+ },
+ {
+  "name": "b12_0",
+  "verdict": "OK",
+  "issue": "minor: driver sits in center of cab"
+ },
+ {
+  "name": "b12_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "b12_2",
+  "verdict": "BAD",
+  "issue": "doubled stacked mirrors on left side of cab"
+ },
+ {
+  "name": "b13_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "b13_1",
+  "verdict": "BAD",
+  "issue": "small figure merged/overlapping behind left worker"
+ },
+ {
+  "name": "b13_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "b14_0",
+  "verdict": "BAD",
+  "issue": "truck seen from front not behind; detached cargo bed with no cab"
+ },
+ {
+  "name": "b14_1",
+  "verdict": "BAD",
+  "issue": "front view not from behind; cab-less cargo bed with people"
+ },
+ {
+  "name": "b14_2",
+  "verdict": "BAD",
+  "issue": "front view not from behind; trailer, no grain"
+ },
+ {
+  "name": "b15_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "b15_1",
+  "verdict": "BAD",
+  "issue": "prominent red badge on grille, driver centered"
+ },
+ {
+  "name": "b15_2",
+  "verdict": "BAD",
+  "issue": "gibberish shop sign text"
+ },
+ {
+  "name": "b16_0",
+  "verdict": "BAD",
+  "issue": "car with person inside parked in drafting room; scribbled text"
+ },
+ {
+  "name": "b16_1",
+  "verdict": "BAD",
+  "issue": "car indoors in office; scribble text on drawings; caps look naval"
+ },
+ {
+  "name": "b16_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "b17_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "b17_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "b17_2",
+  "verdict": "BAD",
+  "issue": "front bumper broken into separate pieces"
+ },
+ {
+  "name": "b18_0",
+  "verdict": "BAD",
+  "issue": "car seen from front, not from behind driving away"
+ },
+ {
+  "name": "b18_1",
+  "verdict": "BAD",
+  "issue": "car seen from front, not from behind"
+ },
+ {
+  "name": "b18_2",
+  "verdict": "BAD",
+  "issue": "car seen from front, not from behind"
+ },
+ {
+  "name": "b19_0",
+  "verdict": "BAD",
+  "issue": "sign with letters at right edge"
+ },
+ {
+  "name": "b19_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "b19_2",
+  "verdict": "BAD",
+  "issue": "gibberish lettering on right building"
+ },
+ {
+  "name": "b20_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "b20_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "b20_2",
+  "verdict": "BAD",
+  "issue": "bumper warped/drooping in middle"
+ },
+ {
+  "name": "b21_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "b21_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "b21_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "b22_0",
+  "verdict": "BAD",
+  "issue": "daytime not night; full car not close grille; red badges on grille/bumper"
+ },
+ {
+  "name": "b22_1",
+  "verdict": "BAD",
+  "issue": "daytime not night; full-car view, not close low grille shot"
+ },
+ {
+  "name": "b22_2",
+  "verdict": "BAD",
+  "issue": "daytime; badge on grille; shop sign lettering"
+ },
+ {
+  "name": "b23_0",
+  "verdict": "BAD",
+  "issue": "legible-looking shop sign lettering left; dusk not night"
+ },
+ {
+  "name": "b23_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "b23_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "b24_0",
+  "verdict": "BAD",
+  "issue": "seen from front, not from behind driving away"
+ },
+ {
+  "name": "b24_1",
+  "verdict": "BAD",
+  "issue": "seen from front, not behind; lettering on hood side"
+ },
+ {
+  "name": "b24_2",
+  "verdict": "BAD",
+  "issue": "seen from front, not behind; sign lettering"
+ },
+ {
+  "name": "b25_0",
+  "verdict": "BAD",
+  "issue": "scribbled lettering on front bumper; three guards"
+ },
+ {
+  "name": "b25_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "b25_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "b26_0",
+  "verdict": "BAD",
+  "issue": "left truck has extra/misplaced wheel; scribble on grille; unwanted vehicles/people"
+ },
+ {
+  "name": "b26_1",
+  "verdict": "BAD",
+  "issue": "three vehicles fused together in a chain"
+ },
+ {
+  "name": "b26_2",
+  "verdict": "OK",
+  "issue": "minor: unrequested car and people in field"
+ },
+ {
+  "name": "c01_0",
+  "verdict": "BAD",
+  "issue": "front view not from behind; no driver; overlong bed merging into next truck"
+ },
+ {
+  "name": "c01_1",
+  "verdict": "BAD",
+  "issue": "front view not from behind; no driver behind wheel"
+ },
+ {
+  "name": "c01_2",
+  "verdict": "BAD",
+  "issue": "front view not from behind; no driver; huge bed fused with trucks behind"
+ },
+ {
+  "name": "c02_0",
+  "verdict": "BAD",
+  "issue": "truck intact, not burned-out; just parked with light rust"
+ },
+ {
+  "name": "c02_1",
+  "verdict": "BAD",
+  "issue": "truck intact and clean, not burned-out"
+ },
+ {
+  "name": "c02_2",
+  "verdict": "BAD",
+  "issue": "truck intact and clean, not burned-out"
+ },
+ {
+  "name": "c03_0",
+  "verdict": "BAD",
+  "issue": "close cars with crowd in a town street, not distant trucks on lake; man merged at car front"
+ },
+ {
+  "name": "c03_1",
+  "verdict": "BAD",
+  "issue": "town square with crowds and cars, not distant truck column on lake; left vehicles overlap"
+ },
+ {
+  "name": "c03_2",
+  "verdict": "BAD",
+  "issue": "front vehicle car/truck hybrid with 3 wheels on one side; town setting, not distant"
+ },
+ {
+  "name": "c04_0",
+  "verdict": "OK",
+  "issue": "minor: doors not removed, bright for night"
+ },
+ {
+  "name": "c04_1",
+  "verdict": "BAD",
+  "issue": "visible license-plate gibberish text on bumper"
+ },
+ {
+  "name": "c04_2",
+  "verdict": "OK",
+  "issue": "minor: doors not removed"
+ },
+ {
+  "name": "c05_0",
+  "verdict": "BAD",
+  "issue": "town square not lake; trucks close; left truck front distorted"
+ },
+ {
+  "name": "c05_1",
+  "verdict": "OK",
+  "issue": "minor: frozen river in town, onlookers"
+ },
+ {
+  "name": "c05_2",
+  "verdict": "BAD",
+  "issue": "left vehicle car/truck hybrid; figures cropped at edge"
+ },
+ {
+  "name": "c06_0",
+  "verdict": "BAD",
+  "issue": "man at left merged into truck fender; lettering on building top-right"
+ },
+ {
+  "name": "c06_1",
+  "verdict": "BAD",
+  "issue": "gibberish license plate on left truck"
+ },
+ {
+  "name": "c06_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c07_0",
+  "verdict": "BAD",
+  "issue": "close street scene with people/cars, not far view; searchlight emanating from smokestack; daylight-ish"
+ },
+ {
+  "name": "c07_1",
+  "verdict": "BAD",
+  "issue": "license plate gibberish; searchlights from explosions; close street, not far view"
+ },
+ {
+  "name": "c07_2",
+  "verdict": "BAD",
+  "issue": "shop sign text and plate text at left; close street, not far view"
+ },
+ {
+  "name": "c08_0",
+  "verdict": "OK",
+  "issue": "minor: intact cars and bystanders in hall"
+ },
+ {
+  "name": "c08_1",
+  "verdict": "BAD",
+  "issue": "right car fused with vehicle behind; small signs with text on pillars"
+ },
+ {
+  "name": "c08_2",
+  "verdict": "BAD",
+  "issue": "lettering on right beam; left truck people inside; crowd"
+ },
+ {
+  "name": "c09_0",
+  "verdict": "BAD",
+  "issue": "worker merged into car door; odd car/truck hybrid"
+ },
+ {
+  "name": "c09_1",
+  "verdict": "BAD",
+  "issue": "odd hybrid vehicle with stack; men overlapping car body"
+ },
+ {
+  "name": "c09_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c10_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c10_1",
+  "verdict": "OK",
+  "issue": "minor: small grille emblem"
+ },
+ {
+  "name": "c10_2",
+  "verdict": "BAD",
+  "issue": "marking text on bumper; bed not canvas-covered"
+ },
+ {
+  "name": "c11_0",
+  "verdict": "OK",
+  "issue": "minor: car not visibly disassembled (fender on floor though)"
+ },
+ {
+  "name": "c11_1",
+  "verdict": "BAD",
+  "issue": "scribbled lettering on bumper; strange fender/jig object; car intact"
+ },
+ {
+  "name": "c11_2",
+  "verdict": "BAD",
+  "issue": "engineer aims tool at man's face, odd; car intact, not disassembled"
+ },
+ {
+  "name": "c12_0",
+  "verdict": "BAD",
+  "issue": "hands from two different people/sleeves; no bolt; desk in open street"
+ },
+ {
+  "name": "c12_1",
+  "verdict": "BAD",
+  "issue": "gibberish shop sign 'AVEOADN'"
+ },
+ {
+  "name": "c12_2",
+  "verdict": "BAD",
+  "issue": "scribbled writing on notebook; malformed caliper"
+ },
+ {
+  "name": "c13_0",
+  "verdict": "BAD",
+  "issue": "license-plate text on left car; engine stand on a table (odd)"
+ },
+ {
+  "name": "c13_1",
+  "verdict": "BAD",
+  "issue": "whole car on stand with wagon wheels; sign text 'POYY'"
+ },
+ {
+  "name": "c13_2",
+  "verdict": "OK",
+  "issue": "minor: engine stand on table"
+ },
+ {
+  "name": "c14_0",
+  "verdict": "BAD",
+  "issue": "car front half sitting on cabinet indoors; shop sign text outside"
+ },
+ {
+  "name": "c14_1",
+  "verdict": "BAD",
+  "issue": "cars parked inside drafting room; man's head behind car merged; sign text"
+ },
+ {
+  "name": "c14_2",
+  "verdict": "BAD",
+  "issue": "modern white car at right edge; text on ruler; drafting table in street"
+ },
+ {
+  "name": "c15_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c15_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c15_2",
+  "verdict": "BAD",
+  "issue": "pseudo-lettering bands on facade; right cars overlap/fused"
+ },
+ {
+  "name": "c16_0",
+  "verdict": "BAD",
+  "issue": "tractor/truck hybrid with mismatched wheels; sign text at right"
+ },
+ {
+  "name": "c16_1",
+  "verdict": "OK",
+  "issue": "minor: unrequested car beside press"
+ },
+ {
+  "name": "c16_2",
+  "verdict": "BAD",
+  "issue": "distorted car with wheel on hood and four headlights"
+ }
+]

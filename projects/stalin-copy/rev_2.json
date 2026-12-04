@@ -1,0 +1,497 @@
+[
+ {
+  "name": "c17_0",
+  "verdict": "BAD",
+  "issue": "worker behind machine head appears headless; modern fluorescent tube"
+ },
+ {
+  "name": "c17_1",
+  "verdict": "BAD",
+  "issue": "gibberish text plates on milling machine and wall sign"
+ },
+ {
+  "name": "c17_2",
+  "verdict": "BAD",
+  "issue": "text labels on machine; odd figure hanging by rope at left window"
+ },
+ {
+  "name": "c18_0",
+  "verdict": "BAD",
+  "issue": "only three 1930s cars on a town street, not five limousines in factory yard"
+ },
+ {
+  "name": "c18_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c18_2",
+  "verdict": "BAD",
+  "issue": "only three cars on a street, not five in factory yard"
+ },
+ {
+  "name": "c19_0",
+  "verdict": "BAD",
+  "issue": "1960s-style small cars in background, shop sign lettering"
+ },
+ {
+  "name": "c19_1",
+  "verdict": "BAD",
+  "issue": "gibberish lettering on green shop sign at left"
+ },
+ {
+  "name": "c19_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c20_0",
+  "verdict": "BAD",
+  "issue": "front view, not seen from behind driving away; no driver"
+ },
+ {
+  "name": "c20_1",
+  "verdict": "BAD",
+  "issue": "front view, not from behind; no driver; man walking in road beside"
+ },
+ {
+  "name": "c20_2",
+  "verdict": "BAD",
+  "issue": "front view, not from behind driving away"
+ },
+ {
+  "name": "c21_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c21_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c21_2",
+  "verdict": "BAD",
+  "issue": "asymmetric extra fog lamps over grille, messy front"
+ },
+ {
+  "name": "c22_0",
+  "verdict": "BAD",
+  "issue": "right two cars overlap/fused fenders"
+ },
+ {
+  "name": "c22_1",
+  "verdict": "BAD",
+  "issue": "pairs of cars fused, sharing one continuous bumper"
+ },
+ {
+  "name": "c22_2",
+  "verdict": "BAD",
+  "issue": "pairs of cars fused, sharing one bumper"
+ },
+ {
+  "name": "c23_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c23_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c23_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d01_0",
+  "verdict": "BAD",
+  "issue": "person sitting inside car that should be empty; text on sign top right"
+ },
+ {
+  "name": "d01_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d01_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d02_0",
+  "verdict": "BAD",
+  "issue": "license plate with gibberish letters"
+ },
+ {
+  "name": "d02_1",
+  "verdict": "BAD",
+  "issue": "confusing window geometry, people half inside/outside frame"
+ },
+ {
+  "name": "d02_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d03_0",
+  "verdict": "BAD",
+  "issue": "chatting crowd not a queue; corridor opens onto street"
+ },
+ {
+  "name": "d03_1",
+  "verdict": "BAD",
+  "issue": "bicycles fused near bench; corridor turns into street"
+ },
+ {
+  "name": "d03_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d04_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d04_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d04_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d05_0",
+  "verdict": "BAD",
+  "issue": "fused hybrid locomotive/wagon, no flatcars"
+ },
+ {
+  "name": "d05_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d05_2",
+  "verdict": "BAD",
+  "issue": "locomotive with doubled smokestack, number on cab"
+ },
+ {
+  "name": "d06_0",
+  "verdict": "BAD",
+  "issue": "drawing board standing in street, hand/head peeking over board"
+ },
+ {
+  "name": "d06_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d06_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d07_0",
+  "verdict": "BAD",
+  "issue": "license plates with gibberish text"
+ },
+ {
+  "name": "d07_1",
+  "verdict": "BAD",
+  "issue": "moving car in center with empty driver seat, no tailfins"
+ },
+ {
+  "name": "d07_2",
+  "verdict": "BAD",
+  "issue": "right car driver unclear, no tailfins"
+ },
+ {
+  "name": "d08_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d08_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d08_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d09_0",
+  "verdict": "BAD",
+  "issue": "modern LCD-style radio display, 1970s-looking dash"
+ },
+ {
+  "name": "d09_1",
+  "verdict": "BAD",
+  "issue": "modern cassette-style radios, doubled radio units"
+ },
+ {
+  "name": "d09_2",
+  "verdict": "BAD",
+  "issue": "two steering wheels"
+ },
+ {
+  "name": "d10_0",
+  "verdict": "BAD",
+  "issue": "car seen from front, not from behind driving away; marks on side"
+ },
+ {
+  "name": "d10_1",
+  "verdict": "BAD",
+  "issue": "front view, man leaning into car, not driving away"
+ },
+ {
+  "name": "d10_2",
+  "verdict": "BAD",
+  "issue": "front view, not from behind; driver not visible"
+ },
+ {
+  "name": "d11_0",
+  "verdict": "BAD",
+  "issue": "1930s-style car instead of 1959 Chaika, no winter"
+ },
+ {
+  "name": "d11_1",
+  "verdict": "BAD",
+  "issue": "1930s-style car instead of 1959 Chaika, no winter"
+ },
+ {
+  "name": "d11_2",
+  "verdict": "BAD",
+  "issue": "1930s-style car instead of 1959 Chaika, no winter"
+ },
+ {
+  "name": "d12_0",
+  "verdict": "BAD",
+  "issue": "lettered badge on grille and rear fender lettering"
+ },
+ {
+  "name": "d12_1",
+  "verdict": "BAD",
+  "issue": "script lettering on fender, doubled grille"
+ },
+ {
+  "name": "d12_2",
+  "verdict": "BAD",
+  "issue": "script lettering on fender/rear; modern 1970s car in background"
+ },
+ {
+  "name": "d13_0",
+  "verdict": "BAD",
+  "issue": "engine nonsensical blob, not a V8"
+ },
+ {
+  "name": "d13_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d13_2",
+  "verdict": "BAD",
+  "issue": "engine fused with motorcycle wheels"
+ },
+ {
+  "name": "d14_0",
+  "verdict": "BAD",
+  "issue": "single 1940s car seen from front, not three Chaikas from behind; shop text"
+ },
+ {
+  "name": "d14_1",
+  "verdict": "BAD",
+  "issue": "single car from front, not three from behind; plate gibberish text"
+ },
+ {
+  "name": "d14_2",
+  "verdict": "BAD",
+  "issue": "single 1940s car from front, not three Chaikas from behind"
+ },
+ {
+  "name": "d15_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d15_1",
+  "verdict": "BAD",
+  "issue": "two trucks/cars fused together at left"
+ },
+ {
+  "name": "d15_2",
+  "verdict": "BAD",
+  "issue": "left cars overlapping/fused, man appears merged with car hood"
+ },
+ {
+  "name": "d16_0",
+  "verdict": "BAD",
+  "issue": "figure visible inside parked car; Rolls-style front, not Chaika"
+ },
+ {
+  "name": "d16_1",
+  "verdict": "BAD",
+  "issue": "1940s car not Chaika; shop sign lettering"
+ },
+ {
+  "name": "d16_2",
+  "verdict": "BAD",
+  "issue": "1940s car not Chaika; extra fog lamps odd"
+ },
+ {
+  "name": "d17_0",
+  "verdict": "BAD",
+  "issue": "script lettering on fender"
+ },
+ {
+  "name": "d17_1",
+  "verdict": "BAD",
+  "issue": "lettering on side trim, four headlights doubled"
+ },
+ {
+  "name": "d17_2",
+  "verdict": "BAD",
+  "issue": "fake lettered hood emblem prominent at center"
+ },
+ {
+  "name": "d18_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d18_1",
+  "verdict": "BAD",
+  "issue": "steam locomotive fused with cars on hillside"
+ },
+ {
+  "name": "d18_2",
+  "verdict": "BAD",
+  "issue": "truck fused with small car on right"
+ },
+ {
+  "name": "d19_0",
+  "verdict": "BAD",
+  "issue": "office not empty, three men present"
+ },
+ {
+  "name": "d19_1",
+  "verdict": "BAD",
+  "issue": "office not empty, man at desk"
+ },
+ {
+  "name": "d19_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d20_0",
+  "verdict": "BAD",
+  "issue": "seen from front, not from behind driving away"
+ },
+ {
+  "name": "d20_1",
+  "verdict": "BAD",
+  "issue": "walking man merged into car front fender"
+ },
+ {
+  "name": "d20_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d21_0",
+  "verdict": "BAD",
+  "issue": "gibberish license plate text, people around"
+ },
+ {
+  "name": "d21_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d21_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d22_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d22_1",
+  "verdict": "BAD",
+  "issue": "grille fused between neighbouring cars, letter badge"
+ },
+ {
+  "name": "d22_2",
+  "verdict": "BAD",
+  "issue": "men merged into car fenders/hood, lettered logo"
+ },
+ {
+  "name": "d23_0",
+  "verdict": "BAD",
+  "issue": "road not split, cars and man in road, driverless cars"
+ },
+ {
+  "name": "d23_1",
+  "verdict": "BAD",
+  "issue": "car fused with truck behind, road not split/empty"
+ },
+ {
+  "name": "d23_2",
+  "verdict": "BAD",
+  "issue": "road not split or empty, car without clear driver"
+ },
+ {
+  "name": "d24_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d24_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d24_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d25_0",
+  "verdict": "BAD",
+  "issue": "front view parked, not seen from behind driving away"
+ },
+ {
+  "name": "d25_1",
+  "verdict": "BAD",
+  "issue": "front view, not from behind driving away; no driver"
+ },
+ {
+  "name": "d25_2",
+  "verdict": "BAD",
+  "issue": "front view, not from behind driving away"
+ },
+ {
+  "name": "d26_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d26_1",
+  "verdict": "BAD",
+  "issue": "right vehicle is fused carriage/truck hybrid with wheel on front"
+ },
+ {
+  "name": "d26_2",
+  "verdict": "BAD",
+  "issue": "steering wheel sticking out on hood outside the cab"
+ }
+]

@@ -9,7 +9,7 @@
 - [x] 2 ssenari
 - [x] 3 promptlar
 - [x] 4 şəkillər (Modal, 309 namizəd img_modal/)
-- [ ] 5 yoxlayıcı seçimi (picks.json)
+- [ ] 5 yoxlayıcı seçimi (picks.json) — raund 1: 309 namizəd, 182 BAD; 68 kadr seçildi, 35 kadr raund 2-də (prompts_r2.json → img_r2)
 - [x] 6 səs (aud/timeline.json, 722.7 s; vo.wav lokal)
 - [ ] 7 canlı kliplər
 - [ ] 8 render

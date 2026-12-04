@@ -1,0 +1,527 @@
+[
+ {
+  "name": "z01_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "z01_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "z01_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "z02_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "z02_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "z02_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "z03_0",
+  "verdict": "BAD",
+  "issue": "left car odd hybrid sedan/pickup with man fused near spare wheels"
+ },
+ {
+  "name": "z03_1",
+  "verdict": "BAD",
+  "issue": "left vehicle bus-car hybrid, odd extra lamps on hood"
+ },
+ {
+  "name": "z03_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "z04_0",
+  "verdict": "BAD",
+  "issue": "visible lettering on sign at left edge"
+ },
+ {
+  "name": "z04_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "z04_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a01_0",
+  "verdict": "BAD",
+  "issue": "gibberish shop sign text on right"
+ },
+ {
+  "name": "a01_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a01_2",
+  "verdict": "BAD",
+  "issue": "gibberish shop sign text"
+ },
+ {
+  "name": "a02_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a02_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a02_2",
+  "verdict": "BAD",
+  "issue": "cart wheel under horse belly, horse merged with cart"
+ },
+ {
+  "name": "a03_0",
+  "verdict": "BAD",
+  "issue": "trucks on right fused/doubled cabs, man merged with truck front"
+ },
+ {
+  "name": "a03_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a03_2",
+  "verdict": "BAD",
+  "issue": "hybrid truck/railcar vehicles on rails, man fused to truck side"
+ },
+ {
+  "name": "a04_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a04_1",
+  "verdict": "BAD",
+  "issue": "desk lamp floating in open street; small scribble text on plan"
+ },
+ {
+  "name": "a04_2",
+  "verdict": "BAD",
+  "issue": "lamp hanging from nothing in open air street"
+ },
+ {
+  "name": "a05_0",
+  "verdict": "BAD",
+  "issue": "two men instead of one, desk in street/interior mix, cars inside room"
+ },
+ {
+  "name": "a05_1",
+  "verdict": "BAD",
+  "issue": "lamp shade fused onto left man's head; two men"
+ },
+ {
+  "name": "a05_2",
+  "verdict": "BAD",
+  "issue": "desk out on daytime street, not night interior"
+ },
+ {
+  "name": "a06_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a06_1",
+  "verdict": "BAD",
+  "issue": "trucks running on rail tracks pulling railcars (truck-train hybrids)"
+ },
+ {
+  "name": "a06_2",
+  "verdict": "BAD",
+  "issue": "truck-train hybrids on rails"
+ },
+ {
+  "name": "a07_0",
+  "verdict": "BAD",
+  "issue": "contract has visible gibberish heading text; modern speaker boxes on shelf"
+ },
+ {
+  "name": "a07_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a07_2",
+  "verdict": "BAD",
+  "issue": "car parked inside office; gibberish heading on contract"
+ },
+ {
+  "name": "a08_0",
+  "verdict": "BAD",
+  "issue": "gibberish sign text at left building; crate stack floats on ship"
+ },
+ {
+  "name": "a08_1",
+  "verdict": "BAD",
+  "issue": "long hybrid bus/car fused vehicle at left"
+ },
+ {
+  "name": "a08_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a09_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a09_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a09_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a10_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a10_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a10_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a11_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a11_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a11_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a12_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a12_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a12_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a13_0",
+  "verdict": "BAD",
+  "issue": "gibberish sign text on left building"
+ },
+ {
+  "name": "a13_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a13_2",
+  "verdict": "BAD",
+  "issue": "workers look like soldiers in military uniforms/peaked caps"
+ },
+ {
+  "name": "a14_0",
+  "verdict": "BAD",
+  "issue": "houses/buildings on the ship deck at right; harbor not open Atlantic"
+ },
+ {
+  "name": "a14_1",
+  "verdict": "BAD",
+  "issue": "trucks parked on ship deck, houses beside ship; not open ocean"
+ },
+ {
+  "name": "a14_2",
+  "verdict": "BAD",
+  "issue": "ship deck merges with town houses; car-boat hybrid at right"
+ },
+ {
+  "name": "a15_0",
+  "verdict": "BAD",
+  "issue": "people sitting inside cars on the line; truncated car at right"
+ },
+ {
+  "name": "a15_1",
+  "verdict": "BAD",
+  "issue": "front car has doubled grille; people visible inside cars"
+ },
+ {
+  "name": "a15_2",
+  "verdict": "BAD",
+  "issue": "gibberish signs on walls; truncated green car at left"
+ },
+ {
+  "name": "a16_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a16_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a16_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a17_0",
+  "verdict": "BAD",
+  "issue": "cars fused in pairs sharing bumpers/fenders"
+ },
+ {
+  "name": "a17_1",
+  "verdict": "BAD",
+  "issue": "cars fused in pairs sharing one bumper"
+ },
+ {
+  "name": "a17_2",
+  "verdict": "BAD",
+  "issue": "cars fused in pairs, shared fenders; plate text"
+ },
+ {
+  "name": "a18_0",
+  "verdict": "BAD",
+  "issue": "two cars fused together at left"
+ },
+ {
+  "name": "a18_1",
+  "verdict": "BAD",
+  "issue": "car has extra rear axle/three wheels on one side"
+ },
+ {
+  "name": "a18_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a19_0",
+  "verdict": "BAD",
+  "issue": "truck/steam-engine hybrid vehicles at left"
+ },
+ {
+  "name": "a19_1",
+  "verdict": "BAD",
+  "issue": "truck fused with steam locomotive at left"
+ },
+ {
+  "name": "a19_2",
+  "verdict": "BAD",
+  "issue": "car fused with steam locomotive at left"
+ },
+ {
+  "name": "a20_0",
+  "verdict": "BAD",
+  "issue": "cars appear inside the room; two men instead of one architect"
+ },
+ {
+  "name": "a20_1",
+  "verdict": "BAD",
+  "issue": "car appears inside the office; gibberish sign at left"
+ },
+ {
+  "name": "a20_2",
+  "verdict": "BAD",
+  "issue": "two moons; car half poking into room; plan has text marks"
+ },
+ {
+  "name": "a21_0",
+  "verdict": "BAD",
+  "issue": "tractor-truck hybrid with odd wheels; man fused with small vehicle at left"
+ },
+ {
+  "name": "a21_1",
+  "verdict": "BAD",
+  "issue": "truck/steam tractor hybrids with wheels on body side"
+ },
+ {
+  "name": "a21_2",
+  "verdict": "BAD",
+  "issue": "locomotive-truck hybrid vehicles, fused vehicles at right"
+ },
+ {
+  "name": "a22_0",
+  "verdict": "BAD",
+  "issue": "brown van fused with green car in foreground"
+ },
+ {
+  "name": "a22_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a22_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a23_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a23_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a23_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a24_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a24_1",
+  "verdict": "BAD",
+  "issue": "gibberish lettering on building signs above gate"
+ },
+ {
+  "name": "a24_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "b01_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "b01_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "b01_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "b02_0",
+  "verdict": "BAD",
+  "issue": "gibberish shop sign text; nonsensical engine"
+ },
+ {
+  "name": "b02_1",
+  "verdict": "BAD",
+  "issue": "engine has spoked wagon wheels attached; nonsense machine"
+ },
+ {
+  "name": "b02_2",
+  "verdict": "BAD",
+  "issue": "flames burning on engine top; five-cylinder nonsense; bench in street"
+ },
+ {
+  "name": "b03_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "b03_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "b03_2",
+  "verdict": "BAD",
+  "issue": "two cars fused at left; man sitting on truck roof"
+ },
+ {
+  "name": "b04_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "b04_1",
+  "verdict": "BAD",
+  "issue": "gibberish lettering on station canopy sign and loco plate"
+ },
+ {
+  "name": "b04_2",
+  "verdict": "BAD",
+  "issue": "gibberish sign lettering at right; number on loco; floating suitcase"
+ },
+ {
+  "name": "b05_0",
+  "verdict": "BAD",
+  "issue": "all three in military officer uniforms; text on shoulder patch; not a lathe"
+ },
+ {
+  "name": "b05_1",
+  "verdict": "BAD",
+  "issue": "all three dressed as military officers, not workers"
+ },
+ {
+  "name": "b05_2",
+  "verdict": "BAD",
+  "issue": "military uniforms; machine is not a lathe; text marks on sleeve"
+ },
+ {
+  "name": "b06_0",
+  "verdict": "BAD",
+  "issue": "background vehicles are steam-boiler/truck hybrids"
+ },
+ {
+  "name": "b06_1",
+  "verdict": "BAD",
+  "issue": "steam-boiler/car hybrid vehicles in background"
+ },
+ {
+  "name": "b06_2",
+  "verdict": "BAD",
+  "issue": "cars with chimney stacks fused on; odd extra axle on right truck"
+ },
+ {
+  "name": "b07_0",
+  "verdict": "BAD",
+  "issue": "crowd in military-style uniforms; no clear speaker on platform; faint sign text"
+ },
+ {
+  "name": "b07_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "b07_2",
+  "verdict": "BAD",
+  "issue": "no speaker or platform visible; uniform-like crowd"
+ }
+]

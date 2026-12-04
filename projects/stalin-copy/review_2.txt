@@ -1,0 +1,99 @@
+### c17  (candidates: cand/c17_0.jpg, cand/c17_1.jpg, cand/c17_2.jpg)
+INTENDED SCENE: Soviet toolmakers in a 1945 machine shop cutting a big steel die block with a milling machine, sparks, lamps
+
+### c18  (candidates: cand/c18_0.jpg, cand/c18_1.jpg, cand/c18_2.jpg)
+INTENDED SCENE: five identical black 1945 ZIS-110 limousines (copies of a 1942 Packard: very long hoods, tall narrow chrome grilles, headlights in flowing fenders), parked, empty with nobody inside, lined up side by side in a factory yard, seen from the front, August 1945
+
+### c19  (candidates: cand/c19_0.jpg, cand/c19_1.jpg, cand/c19_2.jpg)
+INTENDED SCENE: a long black 1946 Soviet ZIS-110 limousine (copy of a 1942 Packard: very long hood, tall narrow pointed chrome grille with vertical bars, headlights built into wide flowing front fenders, heavy chrome bumpers, black paint, plain body with no badges and no lettering) seen from the front driving toward the viewer on a wide Moscow boulevard in 1946, one driver visible behind the windshield sitting directly behind the single steering wheel, trees, old buildings
+
+### c20  (candidates: cand/c20_0.jpg, cand/c20_1.jpg, cand/c20_2.jpg)
+INTENDED SCENE: a long black 1946 Soviet ZIS-110 limousine (copy of a 1942 Packard: very long hood, tall narrow pointed chrome grille with vertical bars, headlights built into wide flowing front fenders, heavy chrome bumpers, black paint, plain body with no badges and no lettering) seen from behind driving away along a wide Moscow boulevard, autumn trees, 1947
+
+### c21  (candidates: cand/c21_0.jpg, cand/c21_1.jpg, cand/c21_2.jpg)
+INTENDED SCENE: a heavy armored black 1947 limousine (like a 1942 Packard with thick glass windows), parked, empty with nobody inside, seen from the front in a dark garage, two guards in greatcoats standing far away by the wall
+
+### c22  (candidates: cand/c22_0.jpg, cand/c22_1.jpg, cand/c22_2.jpg)
+INTENDED SCENE: four identical long black 1940s limousines, parked, empty with nobody inside, seen from the front in a row in a dark palace courtyard at night, lamp light
+
+### c23  (candidates: cand/c23_0.jpg, cand/c23_1.jpg, cand/c23_2.jpg)
+INTENDED SCENE: close low view of the tall chrome grille of a long black 1946 Soviet ZIS-110 limousine (copy of a 1942 Packard: very long hood, tall narrow pointed chrome grille with vertical bars, headlights built into wide flowing front fenders, heavy chrome bumpers, black paint, plain body with no badges and no lettering), parked, empty with nobody inside, snow on the hood, winter
+
+### d01  (candidates: cand/d01_0.jpg, cand/d01_1.jpg, cand/d01_2.jpg)
+INTENDED SCENE: a 1946 GAZ-M20 Pobeda sedan (rounded smooth fastback four-door car with a sloping back and no separate trunk, short chrome horizontal-bar grille, round headlights set into the front fenders, dark green paint, no badges and no lettering) seen from the front at the end of a factory assembly line in 1946, empty, workers standing aside, overhead lights
+
+### d02  (candidates: cand/d02_0.jpg, cand/d02_1.jpg, cand/d02_2.jpg)
+INTENDED SCENE: a Soviet family of three in 1940s clothes looking down from an apartment window at a 1946 GAZ-M20 Pobeda sedan (rounded smooth fastback four-door car with a sloping back and no separate trunk, short chrome horizontal-bar grille, round headlights set into the front fenders, dark green paint, no badges and no lettering), parked, empty with nobody inside in the snowy courtyard below
+
+### d03  (candidates: cand/d03_0.jpg, cand/d03_1.jpg, cand/d03_2.jpg)
+INTENDED SCENE: a long line of people in 1950s coats waiting in a corridor outside an office door, wooden benches, grey light
+
+### d04  (candidates: cand/d04_0.jpg, cand/d04_1.jpg, cand/d04_2.jpg)
+INTENDED SCENE: a small 1947 Moskvich 400 sedan (copy of the 1938 Opel Kadett: small rounded 1940s four-door car, narrow vertical-bar grille, round headlights on the fenders, dark blue paint, no badges and no lettering) seen from the front driving toward the viewer on a 1947 Moscow street, one driver visible behind the windshield sitting directly behind the single steering wheel, old buildings
+
+### d05  (candidates: cand/d05_0.jpg, cand/d05_1.jpg, cand/d05_2.jpg)
+INTENDED SCENE: a long freight train carrying crated factory machines on flatcars across a snowy plain in 1946, steam locomotive
+
+### d06  (candidates: cand/d06_0.jpg, cand/d06_1.jpg, cand/d06_2.jpg)
+INTENDED SCENE: a Soviet car designer in a 1950s shirt and tie sketching the outline of a long car on a big drawing board, lamp, the sketch only lines with no text
+
+### d07  (candidates: cand/d07_0.jpg, cand/d07_1.jpg, cand/d07_2.jpg)
+INTENDED SCENE: a sunny 1950s Detroit boulevard with big chrome American cars with tailfins seen from the front, pedestrians, bright colors
+
+### d08  (candidates: cand/d08_0.jpg, cand/d08_1.jpg, cand/d08_2.jpg)
+INTENDED SCENE: a 1956 GAZ-21 Volga sedan (rounded 1950s four-door sedan, wide chrome grille with vertical teeth, round headlights, chrome bumpers, pale blue paint, no badges and no lettering), parked, empty with nobody inside, seen from the front on a 1956 Moscow street, old buildings, summer
+
+### d09  (candidates: cand/d09_0.jpg, cand/d09_1.jpg, cand/d09_2.jpg)
+INTENDED SCENE: close view of a 1950s car dashboard with a chrome radio and round gauges, steering wheel, no readable text, warm light
+
+### d10  (candidates: cand/d10_0.jpg, cand/d10_1.jpg, cand/d10_2.jpg)
+INTENDED SCENE: a 1956 GAZ-21 Volga sedan (rounded 1950s four-door sedan, wide chrome grille with vertical teeth, round headlights, chrome bumpers, pale blue paint, no badges and no lettering) seen from behind driving away on a country road with birch trees, summer, dust
+
+### d11  (candidates: cand/d11_0.jpg, cand/d11_1.jpg, cand/d11_2.jpg)
+INTENDED SCENE: a long black 1959 GAZ-13 Chaika limousine (long low 1950s American-style luxury sedan, wide chrome grille with fine vertical bars, hooded twin headlights, small rear tailfins, chrome side trim, black paint, no badges and no lettering), parked, empty with nobody inside, seen from the front on a wide empty square with old government buildings, 1959, winter
+
+### d12  (candidates: cand/d12_0.jpg, cand/d12_1.jpg, cand/d12_2.jpg)
+INTENDED SCENE: a 1955 Packard Patrician sedan (long 1950s American luxury sedan, wide chrome grille, hooded headlights, chrome side trim, cream and brown two-tone paint, no badges and no lettering), parked, empty with nobody inside, seen from the front on an American suburban street in 1955, trees, houses
+
+### d13  (candidates: cand/d13_0.jpg, cand/d13_1.jpg, cand/d13_2.jpg)
+INTENDED SCENE: a big 1950s chrome V8 engine on an engine stand in a clean workshop, valve covers, air cleaner, lamp light
+
+### d14  (candidates: cand/d14_0.jpg, cand/d14_1.jpg, cand/d14_2.jpg)
+INTENDED SCENE: three a long black 1959 GAZ-13 Chaika limousine (long low 1950s American-style luxury sedan, wide chrome grille with fine vertical bars, hooded twin headlights, small rear tailfins, chrome side trim, black paint, no badges and no lettering)s seen from behind driving in a line along a wide boulevard, police motorcycles far ahead, 1960s
+
+### d15  (candidates: cand/d15_0.jpg, cand/d15_1.jpg, cand/d15_2.jpg)
+INTENDED SCENE: an abandoned 1940s car factory in Detroit in 1959, broken windows, empty weedy parking lot, grey sky
+
+### d16  (candidates: cand/d16_0.jpg, cand/d16_1.jpg, cand/d16_2.jpg)
+INTENDED SCENE: a long black 1959 GAZ-13 Chaika limousine (long low 1950s American-style luxury sedan, wide chrome grille with fine vertical bars, hooded twin headlights, small rear tailfins, chrome side trim, black paint, no badges and no lettering), parked, empty with nobody inside, seen from the front at dusk on a snowy Moscow street, street lamps, falling snow
+
+### d17  (candidates: cand/d17_0.jpg, cand/d17_1.jpg, cand/d17_2.jpg)
+INTENDED SCENE: an old rusting 1950s American luxury sedan, parked, empty with nobody inside, seen from the front in a field of tall grass, sunset
+
+### d18  (candidates: cand/d18_0.jpg, cand/d18_1.jpg, cand/d18_2.jpg)
+INTENDED SCENE: an elderly American industrialist in a dark suit and hat seen from behind looking at a factory at sunset from a hill, smokestacks
+
+### d19  (candidates: cand/d19_0.jpg, cand/d19_1.jpg, cand/d19_2.jpg)
+INTENDED SCENE: an empty dark wood office at night with a big desk, a green lamp, an old black telephone, heavy curtains, 1944
+
+### d20  (candidates: cand/d20_0.jpg, cand/d20_1.jpg, cand/d20_2.jpg)
+INTENDED SCENE: a black 1930 Ford Model A two-door sedan (small tall boxy 1930 car, tall narrow vertical radiator with a thin chrome shell, two separate round headlights, upright flat windshield, separate curved black fenders, running boards, spoked wheels, plain body with no badges and no lettering) seen from behind driving away on a lonely road at sunset, long shadows
+
+### d21  (candidates: cand/d21_0.jpg, cand/d21_1.jpg, cand/d21_2.jpg)
+INTENDED SCENE: a museum hall with three old 1930s and 1940s black cars, parked, empty with nobody inside, seen from the front in a row, soft light
+
+### d22  (candidates: cand/d22_0.jpg, cand/d22_1.jpg, cand/d22_2.jpg)
+INTENDED SCENE: close view of a 1940s chrome car grille with vertical bars and a round headlight, reflections, dramatic light
+
+### d23  (candidates: cand/d23_0.jpg, cand/d23_1.jpg, cand/d23_2.jpg)
+INTENDED SCENE: a long empty road splitting in two directions across a wide plain at dusk, one side green American farmland with a red barn, the other side snowy birch forest
+
+### d24  (candidates: cand/d24_0.jpg, cand/d24_1.jpg, cand/d24_2.jpg)
+INTENDED SCENE: a long black 1946 Soviet ZIS-110 limousine (copy of a 1942 Packard: very long hood, tall narrow pointed chrome grille with vertical bars, headlights built into wide flowing front fenders, heavy chrome bumpers, black paint, plain body with no badges and no lettering), parked, empty with nobody inside, seen from the front on a quiet foggy street at dawn, old buildings
+
+### d25  (candidates: cand/d25_0.jpg, cand/d25_1.jpg, cand/d25_2.jpg)
+INTENDED SCENE: a long black 1946 Soviet ZIS-110 limousine (copy of a 1942 Packard: very long hood, tall narrow pointed chrome grille with vertical bars, headlights built into wide flowing front fenders, heavy chrome bumpers, black paint, plain body with no badges and no lettering) seen from behind driving away on a long empty road toward a sunset, cinematic
+
+### d26  (candidates: cand/d26_0.jpg, cand/d26_1.jpg, cand/d26_2.jpg)
+INTENDED SCENE: the wide Volga river at sunset, a big old factory with smokestacks silhouetted on the far bank, a river barge, golden light
+
