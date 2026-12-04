@@ -41,9 +41,9 @@ for it, (pe, pm, _, _) in zip(items, embs):
     t = time.time()
     img = load_image(f"projects/{proj}/{it['image']}").resize((W, H))
     with torch.no_grad():
-        fr = pipe(conditions=[LTXVideoCondition(image=img, frame_index=0)], prompt_embeds=pe, prompt_attention_mask=pm,
-                  width=W, height=H, num_frames=it.get("frames", 97), num_inference_steps=steps,
-                  guidance_scale=1.0, decode_timestep=0.05, decode_noise_scale=0.025,
+        fr = pipe(conditions=[LTXVideoCondition(image=img, frame_index=0, strength=it.get("strength", 1.0))], prompt_embeds=pe, prompt_attention_mask=pm,
+                  width=W, height=H, num_frames=it.get("frames", 97), num_inference_steps=steps, **({"timesteps": [1000, 993, 987, 981, 975, 909, 725, 0.03]} if distilled else {}),
+                  guidance_scale=1.0, decode_timestep=0.05, decode_noise_scale=0.025, image_cond_noise_scale=it.get("cond_noise", 0.15),
                   generator=torch.Generator("cpu").manual_seed(it.get("seed", 7)), output_type="pil").frames[0]
     export_to_video(fr, f"out_vid/{it['name']}.mp4", fps=24)
     print(f"{it['name']} {time.time()-t:.0f}s", flush=True)

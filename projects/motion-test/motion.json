@@ -1,2 +1,26 @@
-[{"name":"horse_mud","image":"in/p03_0.jpg","prompt":"A hand-drawn comic illustration comes to life. A brown draft horse slowly pulls a heavy wooden cart through deep liquid mud, its legs lifting and sinking, mud splashing; two soldiers in greatcoats push the cart from behind, straining. Heavy rain falls diagonally. Static camera, slow steady motion, consistent illustration style."},
- {"name":"truck_puddle","image":"in/p07_1.jpg","prompt":"A hand-drawn comic illustration comes to life. A big six-wheeled 1940s army truck drives forward through a muddy puddle, wheels turning, brown water and mud spraying up from the tires. Slow camera follow, consistent illustration style."}]
+[
+ {
+  "name": "horse_mud_s100",
+  "image": "in/p03_0.jpg",
+  "prompt": "A hand-drawn comic illustration comes to life. A brown draft horse slowly pulls a heavy wooden cart through deep liquid mud, its legs lifting and sinking, mud splashing; two soldiers in greatcoats push the cart from behind, straining. Heavy rain falls diagonally. Clearly visible continuous motion, the camera slowly tracks sideways, consistent illustration style.",
+  "strength": 1.0
+ },
+ {
+  "name": "horse_mud_s85",
+  "image": "in/p03_0.jpg",
+  "prompt": "A hand-drawn comic illustration comes to life. A brown draft horse slowly pulls a heavy wooden cart through deep liquid mud, its legs lifting and sinking, mud splashing; two soldiers in greatcoats push the cart from behind, straining. Heavy rain falls diagonally. Clearly visible continuous motion, the camera slowly tracks sideways, consistent illustration style.",
+  "strength": 0.85
+ },
+ {
+  "name": "truck_puddle_s100",
+  "image": "in/p07_1.jpg",
+  "prompt": "A hand-drawn comic illustration comes to life. A big six-wheeled 1940s army truck drives forward through a muddy puddle, wheels turning, brown water and mud spraying up from the tires. Strong forward motion toward the camera, wheels spinning fast, big mud splashes, camera tracks backward, consistent illustration style.",
+  "strength": 1.0
+ },
+ {
+  "name": "truck_puddle_s85",
+  "image": "in/p07_1.jpg",
+  "prompt": "A hand-drawn comic illustration comes to life. A big six-wheeled 1940s army truck drives forward through a muddy puddle, wheels turning, brown water and mud spraying up from the tires. Strong forward motion toward the camera, wheels spinning fast, big mud splashes, camera tracks backward, consistent illustration style.",
+  "strength": 0.85
+ }
+]
