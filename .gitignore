@@ -11,3 +11,4 @@ projects/*/*.log
 projects/*/img_pol*/
 projects/*/pending_idx
 projects/*/pol_names
+projects/*/qa3d/
