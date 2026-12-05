@@ -12,7 +12,7 @@
 
 - [x] 1 mövzu+araşdırma
 - [x] 2 ssenari
-- [ ] 3 promptlar
+- [x] 3 promptlar (115 kadr × 3 = 345 namizəd)
 - [ ] 4 şəkillər (Modal)
 - [ ] 5 yoxlayıcı seçimi (picks.json)
 - [ ] 6 səs
