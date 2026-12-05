@@ -4,6 +4,7 @@
 - Layihə: projects/fd-drafted-gi
 - Yükləmə: 2026-12-06 12:02 Bakı, private + publish_at 2026-12-07T05:00:00+04:00
 - Başladı: 2026-12-05 22:47 Bakı
+- bərpa sessiyası işləyir, 2026-12-06 02:38 Bakı
 - Daxili quruluş: "məktublar ətrafında hekayə" (8 məktub evə — LETTER 1…8; ikinci şəxs, kompozit əsgər Eddie, Toledo/Ohio). Əvvəlki Frontline (fd-bagration) = xronoloji "Day by Day" → fərqli.
 - Başlıq qəlibi: "You're 18 and Drafted: …" (əvvəlki: "Operation Bagration, Day by Day"; ORS əvvəlki: "Stalin's Copy: How…")
 - Səs üslubu: A (vacib anlarda musiqi cue-ları). Əvvəlki stalin-copy = davamlı (ducking ilə itmiş) musiqi → fərqli.
