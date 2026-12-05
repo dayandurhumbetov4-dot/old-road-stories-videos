@@ -1,0 +1,22 @@
+# STATE — Frontline Days
+- Kanal: Frontline Days (Windsor youtube hesab 150168)
+- Mövzu: You're 18 and Drafted: Your Life as a GI in WW2 (1942–1945)
+- Layihə: projects/fd-drafted-gi
+- Yükləmə: 2026-12-06 12:02 Bakı, private + publish_at 2026-12-07T05:00:00+04:00
+- Başladı: 2026-12-05 22:47 Bakı
+- Daxili quruluş: "məktublar ətrafında hekayə" (8 məktub evə — LETTER 1…8; ikinci şəxs, kompozit əsgər Eddie, Toledo/Ohio). Əvvəlki Frontline (fd-bagration) = xronoloji "Day by Day" → fərqli.
+- Başlıq qəlibi: "You're 18 and Drafted: …" (əvvəlki: "Operation Bagration, Day by Day"; ORS əvvəlki: "Stalin's Copy: How…")
+- Səs üslubu: A (vacib anlarda musiqi cue-ları). Əvvəlki stalin-copy = davamlı (ducking ilə itmiş) musiqi → fərqli.
+- Uzunluq hədəfi: ~13:30 (~2000 söz)
+
+- [ ] 1 mövzu+araşdırma
+- [ ] 2 ssenari
+- [ ] 3 promptlar
+- [ ] 4 şəkillər (Modal)
+- [ ] 5 yoxlayıcı seçimi (picks.json)
+- [ ] 6 səs
+- [ ] 7 canlı kliplər
+- [ ] 8 render
+- [ ] 9 yekun yoxlama
+- [ ] 10 video+thumbnail repoda
+- [ ] 11 yükləmə

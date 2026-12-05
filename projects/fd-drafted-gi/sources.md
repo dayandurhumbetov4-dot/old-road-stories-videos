@@ -1,0 +1,15 @@
+- Selective Service induction statistics (10,110,104 inducted 1940–46): https://www.sss.gov/history-and-records/induction-statistics/
+- Draft age lowered to 18 (Nov 1942): https://www.history.com/this-day-in-history/november-11/draft-age-is-lowered-to-18
+- Draft rejections (over 40%): https://www.nps.gov/articles/000/unfit-for-service-physical-fitness-and-civic-obligation-in-world-war-ii.htm
+- Pay ($50/month private, from June 1, 1942): https://www.navycs.com/charts/1942-military-pay-chart.html
+- Camp Wheeler training (M1 103 h, bayonet 16 h): https://www.warhistoryonline.com/war-articles/men-get-16-hours-bayonet-camp-wheeler-georgia-wwii.html
+- Replacement Training Centers: https://en.wikipedia.org/wiki/Replacement_Training_Center
+- Queen Mary record 16,683: https://www.chriscunard.com/queen-mary/queen-mary-world-war-ii/
+- V-mail (150,000 letters = 1 sack vs 37): https://postalmuseum.si.edu/exhibition/victory-mail-introducing-v-mail/how-did-v-mail-stack-up
+- K-ration (~2,830 kcal): https://en.wikipedia.org/wiki/K-ration
+- Replacement system ("repple-depples", McManus 34%): https://defensemedianetwork.com/stories/the-u-s-world-war-ii-troop-replacement-policy
+- Trench foot 17,500 by Dec 12 1944: https://time.com/archive/6782728/medicine-again-trench-foot
+- Battle of the Bulge (≈75,000 US casualties, 19,276 killed): https://www.archives.gov/publications/prologue/2014/winter/battle-of-the-bulge-70-years
+- Point system (85 points): https://www.nationalww2museum.org/war/articles/points-system-us-armys-demobilization
+- US military numbers (33 months, 16 months overseas, 61.2% draftees, 407,316 dead): https://www.nationalww2museum.org/students-teachers/student-resources/research-starters/research-starters-us-military-numbers
+- GI Bill (June 22, 1944; ~8 million): https://www.archives.gov/milestone-documents/servicemens-readjustment-act
