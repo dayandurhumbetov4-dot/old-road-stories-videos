@@ -1,0 +1,572 @@
+[
+ {
+  "name": "c08_0",
+  "verdict": "BAD",
+  "issue": "two officers instead of one person"
+ },
+ {
+  "name": "c08_1",
+  "verdict": "BAD",
+  "issue": "two officers instead of one; readable writing on wall note"
+ },
+ {
+  "name": "c08_2",
+  "verdict": "BAD",
+  "issue": "two officers instead of one person"
+ },
+ {
+  "name": "c09_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c09_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c09_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c10_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c10_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c10_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c11_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c11_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c11_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c12_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c12_1",
+  "verdict": "BAD",
+  "issue": "modern-looking machine with digital display, warning sticker, modern wall socket"
+ },
+ {
+  "name": "c12_2",
+  "verdict": "BAD",
+  "issue": "modern computer terminal with screen and keyboard on shelf"
+ },
+ {
+  "name": "c13_0",
+  "verdict": "BAD",
+  "issue": "distorted plane geometry (engines/wings misplaced), letter markings on fuselage"
+ },
+ {
+  "name": "c13_1",
+  "verdict": "BAD",
+  "issue": "town rooftops floating in clouds next to plane, lettering on tail"
+ },
+ {
+  "name": "c13_2",
+  "verdict": "BAD",
+  "issue": "broken plane geometry (far engine/prop sticking from fuselage), town under clouds"
+ },
+ {
+  "name": "c14_0",
+  "verdict": "BAD",
+  "issue": "readable sign lettering on building"
+ },
+ {
+  "name": "c14_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c14_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c15_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c15_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c15_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c16_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c16_1",
+  "verdict": "BAD",
+  "issue": "gull merged with child figure, child in uniform"
+ },
+ {
+  "name": "c16_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c17_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c17_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c17_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c18_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c18_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c18_2",
+  "verdict": "BAD",
+  "issue": "person visible in truck cab (should be empty)"
+ },
+ {
+  "name": "c19_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c19_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c19_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c20_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c20_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c20_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c21_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c21_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c21_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c22_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c22_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c22_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c23_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c23_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c23_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c24_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c24_1",
+  "verdict": "BAD",
+  "issue": "people present (incl. odd figure), rifles not bayonet-down; scene wrong"
+ },
+ {
+  "name": "c24_2",
+  "verdict": "BAD",
+  "issue": "rifles merged into helmets, chaotic, not bayonet-down memorial"
+ },
+ {
+  "name": "c25_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c25_1",
+  "verdict": "BAD",
+  "issue": "row of posing uniformed men dominates landscape shot; wrong main subject"
+ },
+ {
+  "name": "c25_2",
+  "verdict": "BAD",
+  "issue": "group of posing people (incl. woman, civilian) dominates landscape shot; wrong main subject"
+ },
+ {
+  "name": "c26_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c26_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c26_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c27_0",
+  "verdict": "BAD",
+  "issue": "eyes open, looks screaming in pain rather than asleep"
+ },
+ {
+  "name": "c27_1",
+  "verdict": "BAD",
+  "issue": "eyes open, looks shouting rather than asleep"
+ },
+ {
+  "name": "c27_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c28_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c28_1",
+  "verdict": "BAD",
+  "issue": "trucks visible in background (no vehicles wanted)"
+ },
+ {
+  "name": "c28_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c29_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c29_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c29_2",
+  "verdict": "BAD",
+  "issue": "two soldiers in middle merged into one body"
+ },
+ {
+  "name": "c30_0",
+  "verdict": "BAD",
+  "issue": "rifle has AK-style curved magazine, malformed weapon"
+ },
+ {
+  "name": "c30_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c30_2",
+  "verdict": "BAD",
+  "issue": "rifle has doubled barrel"
+ },
+ {
+  "name": "c31_0",
+  "verdict": "BAD",
+  "issue": "close-up crowd with malformed gun firing into a soldier, not a distant hidden MG nest"
+ },
+ {
+  "name": "c31_1",
+  "verdict": "BAD",
+  "issue": "single man with modern-looking rifle (M16-style sight), not a hidden MG nest from afar"
+ },
+ {
+  "name": "c31_2",
+  "verdict": "BAD",
+  "issue": "crowd of soldiers, malformed weapons, not distant hidden MG position"
+ },
+ {
+  "name": "c32_0",
+  "verdict": "BAD",
+  "issue": "three hands on the rifle"
+ },
+ {
+  "name": "c32_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c32_2",
+  "verdict": "BAD",
+  "issue": "AK-style curved magazine, modern weapon"
+ },
+ {
+  "name": "c33_0",
+  "verdict": "BAD",
+  "issue": "readable text \"K-AUN\" on boxes, people added"
+ },
+ {
+  "name": "c33_1",
+  "verdict": "BAD",
+  "issue": "readable text \"K-EOAN\" on boxes, modern wrappers, people added"
+ },
+ {
+  "name": "c33_2",
+  "verdict": "BAD",
+  "issue": "modern candy-bar wrappers with lettering, people added"
+ },
+ {
+  "name": "c34_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c34_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c34_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c35_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c35_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c35_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c36_0",
+  "verdict": "BAD",
+  "issue": "vehicle/cart visible in background (no vehicles wanted)"
+ },
+ {
+  "name": "c36_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c36_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c37_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c37_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c37_2",
+  "verdict": "BAD",
+  "issue": "two trouser legs but only one boot, second leg missing"
+ },
+ {
+  "name": "c38_0",
+  "verdict": "BAD",
+  "issue": "tangled/extra bare feet, car visible outside, no medic examining"
+ },
+ {
+  "name": "c38_1",
+  "verdict": "BAD",
+  "issue": "feet of two men merged together, no medic examining"
+ },
+ {
+  "name": "c38_2",
+  "verdict": "BAD",
+  "issue": "left man has both boots and bare feet (extra feet), feet merged"
+ },
+ {
+  "name": "c39_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c39_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c39_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c40_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c40_1",
+  "verdict": "BAD",
+  "issue": "gibberish word lettering on Christmas card"
+ },
+ {
+  "name": "c40_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c41_0",
+  "verdict": "BAD",
+  "issue": "two uniformed men on sofa contradict the empty-room/empty-chair intent"
+ },
+ {
+  "name": "c41_1",
+  "verdict": "BAD",
+  "issue": "uniformed man sitting in room contradicts empty-chair intent"
+ },
+ {
+  "name": "c41_2",
+  "verdict": "BAD",
+  "issue": "two uniformed men in both armchairs, no empty armchair"
+ },
+ {
+  "name": "d01_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d01_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d01_2",
+  "verdict": "BAD",
+  "issue": "right-side soldiers' bodies tangled/merged, sprawled like corpses"
+ },
+ {
+  "name": "d02_0",
+  "verdict": "BAD",
+  "issue": "close-up crowd of standing soldiers, flames on poles like torches; not distant horizon flashes"
+ },
+ {
+  "name": "d02_1",
+  "verdict": "BAD",
+  "issue": "crowd of standing soldiers next to firing guns, not distant horizon view"
+ },
+ {
+  "name": "d02_2",
+  "verdict": "BAD",
+  "issue": "fireballs on top of poles, crowd of soldiers, tractor/vehicle near house"
+ },
+ {
+  "name": "d03_0",
+  "verdict": "BAD",
+  "issue": "cars/jeeps visible in background (no vehicles wanted)"
+ },
+ {
+  "name": "d03_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d03_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d04_0",
+  "verdict": "BAD",
+  "issue": "post-war MBT look (not Tiger), odd building beside forest, tanks almost touching"
+ },
+ {
+  "name": "d04_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d04_2",
+  "verdict": "BAD",
+  "issue": "right tank's gun barrel misaligned with turret mantlet, broken geometry"
+ }
+]

@@ -1,0 +1,114 @@
+### c08  (candidates: img_modal/c08_0.jpg, img_modal/c08_1.jpg, img_modal/c08_2.jpg)
+INTENDED SCENE: an army censor officer at a desk with a lamp reading a soldier's letter with a pen in hand, piles of envelopes, indoors, only one person, no cars, no trucks, no vehicles, no trains
+
+### c09  (candidates: img_modal/c09_0.jpg, img_modal/c09_1.jpg, img_modal/c09_2.jpg)
+INTENDED SCENE: rows of round tents and Nissen huts of an American army camp in the green English countryside under grey rain clouds, soldiers walking between them, no cars, no trucks, no vehicles, no trains
+
+### c10  (candidates: img_modal/c10_0.jpg, img_modal/c10_1.jpg, img_modal/c10_2.jpg)
+INTENDED SCENE: a skinny eighteen-year-old American soldier named Eddie (thin clean-shaven boyish face, short light brown hair, freckles, slightly big ears) wearing a round 1940s US M1 steel helmet and an olive drab wool field jacket in a raincoat standing in the rain in a muddy English field, other soldiers training in the background, no cars, no trucks, no vehicles, no trains
+
+### c11  (candidates: img_modal/c11_0.jpg, img_modal/c11_1.jpg, img_modal/c11_2.jpg)
+INTENDED SCENE: a skinny eighteen-year-old American soldier named Eddie (thin clean-shaven boyish face, short light brown hair, freckles, slightly big ears) at a table writing on a small special letter sheet with a pencil, candle and helmet beside him, indoors, only one person, no cars, no trucks, no vehicles, no trains
+
+### c12  (candidates: img_modal/c12_0.jpg, img_modal/c12_1.jpg, img_modal/c12_2.jpg)
+INTENDED SCENE: a 1940s army office with a big boxy microfilm camera on a stand, a woman clerk in uniform feeding letter sheets into it, indoors, no cars, no trucks, no vehicles, no trains
+
+### c13  (candidates: img_modal/c13_0.jpg, img_modal/c13_1.jpg, img_modal/c13_2.jpg)
+INTENDED SCENE: a twin-engine 1940s cargo plane flying above the clouds over the ocean at sunset, seen from the side, no markings
+
+### c14  (candidates: img_modal/c14_0.jpg, img_modal/c14_1.jpg, img_modal/c14_2.jpg)
+INTENDED SCENE: thirty-seven bulging canvas mail sacks piled high in a warehouse next to one single small mail sack on the floor, dramatic light, indoors, no cars, no trucks, no vehicles, no trains
+
+### c15  (candidates: img_modal/c15_0.jpg, img_modal/c15_1.jpg, img_modal/c15_2.jpg)
+INTENDED SCENE: a mother in a 1940s dress sitting at a kitchen table holding a small photographic letter with a magnifying glass, lamp light, indoors, only one person, no cars, no trucks, no vehicles, no trains
+
+### c16  (candidates: img_modal/c16_0.jpg, img_modal/c16_1.jpg, img_modal/c16_2.jpg)
+INTENDED SCENE: a grey English Channel at dawn in summer 1944, many landing ships far away near a beach with balloons above, gulls, no cars, no trucks, no vehicles, no trains
+
+### c17  (candidates: img_modal/c17_0.jpg, img_modal/c17_1.jpg, img_modal/c17_2.jpg)
+INTENDED SCENE: a muddy tent city replacement depot in France, rows of tents, bored soldiers with duffel bags sitting and waiting, no cars, no trucks, no vehicles, no trains
+
+### c18  (candidates: img_modal/c18_0.jpg, img_modal/c18_1.jpg, img_modal/c18_2.jpg)
+INTENDED SCENE: one olive drab 1940s US Army deuce-and-a-half truck with a canvas-covered cargo bed parked far away at the edge of a field at night, empty with nobody inside, soldiers with duffel bags walking toward it in moonlight
+
+### c19  (candidates: img_modal/c19_0.jpg, img_modal/c19_1.jpg, img_modal/c19_2.jpg)
+INTENDED SCENE: a skinny eighteen-year-old American soldier named Eddie (thin clean-shaven boyish face, short light brown hair, freckles, slightly big ears) wearing a round 1940s US M1 steel helmet and an olive drab wool field jacket standing alone at night in a dark French orchard holding his rifle and a duffel bag, tired veteran soldiers sitting under trees ignoring him, no cars, no trucks, no vehicles, no trains
+
+### c20  (candidates: img_modal/c20_0.jpg, img_modal/c20_1.jpg, img_modal/c20_2.jpg)
+INTENDED SCENE: a group of tired, dirty, unshaven veteran American soldiers in M1 helmets sitting in a hedgerow eating, looking coldly at the viewer, no cars, no trucks, no vehicles, no trains
+
+### c21  (candidates: img_modal/c21_0.jpg, img_modal/c21_1.jpg, img_modal/c21_2.jpg)
+INTENDED SCENE: a long line of new replacement soldiers in clean uniforms walking along a muddy road past tired veteran soldiers going the other way, no cars, no trucks, no vehicles, no trains
+
+### c22  (candidates: img_modal/c22_0.jpg, img_modal/c22_1.jpg, img_modal/c22_2.jpg)
+INTENDED SCENE: an American infantry officer in an M1 helmet reading a list by flashlight in a dark farmhouse room, maps on the table, indoors, only one person, no cars, no trucks, no vehicles, no trains
+
+### c23  (candidates: img_modal/c23_0.jpg, img_modal/c23_1.jpg, img_modal/c23_2.jpg)
+INTENDED SCENE: a skinny eighteen-year-old American soldier named Eddie (thin clean-shaven boyish face, short light brown hair, freckles, slightly big ears) wearing a round 1940s US M1 steel helmet and an olive drab wool field jacket sitting alone in a muddy foxhole at dusk, looking around nervously, hedgerows and smoke in the distance, only one person, no cars, no trucks, no vehicles, no trains
+
+### c24  (candidates: img_modal/c24_0.jpg, img_modal/c24_1.jpg, img_modal/c24_2.jpg)
+INTENDED SCENE: a row of steel M1 helmets resting on rifles stuck bayonet-down into the ground in a quiet French field at sunset, poppies, no cars, no trucks, no vehicles, no trains
+
+### c25  (candidates: img_modal/c25_0.jpg, img_modal/c25_1.jpg, img_modal/c25_2.jpg)
+INTENDED SCENE: French countryside in summer 1944 with green hedgerows, golden fields and a stone church in the distance, a ruined farmhouse with smoke on one side, no cars, no trucks, no vehicles, no trains
+
+### c26  (candidates: img_modal/c26_0.jpg, img_modal/c26_1.jpg, img_modal/c26_2.jpg)
+INTENDED SCENE: a skinny eighteen-year-old American soldier named Eddie (thin clean-shaven boyish face, short light brown hair, freckles, slightly big ears) wearing a round 1940s US M1 steel helmet and an olive drab wool field jacket and a stocky dark-haired American soldier in his twenties with stubble and a big nose, round M1 steel helmet, olive drab field jacket sitting side by side about a meter apart in a deep foxhole, both eating from small tins, smiling slightly, no cars, no trucks, no vehicles, no trains
+
+### c27  (candidates: img_modal/c27_0.jpg, img_modal/c27_1.jpg, img_modal/c27_2.jpg)
+INTENDED SCENE: a stocky dark-haired American soldier in his twenties with stubble and a big nose, round M1 steel helmet, olive drab field jacket asleep in a foxhole under a blanket with his mouth open, helmet tilted, dawn mist, only one person, no cars, no trucks, no vehicles, no trains
+
+### c28  (candidates: img_modal/c28_0.jpg, img_modal/c28_1.jpg, img_modal/c28_2.jpg)
+INTENDED SCENE: a skinny eighteen-year-old American soldier named Eddie (thin clean-shaven boyish face, short light brown hair, freckles, slightly big ears) wearing a round 1940s US M1 steel helmet and an olive drab wool field jacket writing a letter with a pencil on his helmet resting on his knees in a foxhole, serious face, evening light, only one person, no cars, no trucks, no vehicles, no trains
+
+### c29  (candidates: img_modal/c29_0.jpg, img_modal/c29_1.jpg, img_modal/c29_2.jpg)
+INTENDED SCENE: American soldiers in M1 helmets running bent low along a tall green Normandy hedgerow, smoke and dust rising, explosions far in the distance, no cars, no trucks, no vehicles, no trains
+
+### c30  (candidates: img_modal/c30_0.jpg, img_modal/c30_1.jpg, img_modal/c30_2.jpg)
+INTENDED SCENE: a skinny eighteen-year-old American soldier named Eddie (thin clean-shaven boyish face, short light brown hair, freckles, slightly big ears) wearing a round 1940s US M1 steel helmet and an olive drab wool field jacket pressed flat against a hedgerow bank firing an M1 Garand rifle into a dense green hedge, smoke, terrified face, no cars, no trucks, no vehicles, no trains
+
+### c31  (candidates: img_modal/c31_0.jpg, img_modal/c31_1.jpg, img_modal/c31_2.jpg)
+INTENDED SCENE: a German MG 42 machine gun position hidden in a dark hedgerow seen from far away, smoke puffs, muzzle flashes, no cars, no trucks, no vehicles, no trains
+
+### c32  (candidates: img_modal/c32_0.jpg, img_modal/c32_1.jpg, img_modal/c32_2.jpg)
+INTENDED SCENE: close view of trembling dirty hands of a young soldier holding an M1 Garand rifle, smoke drifting, no cars, no trucks, no vehicles, no trains
+
+### c33  (candidates: img_modal/c33_0.jpg, img_modal/c33_1.jpg, img_modal/c33_2.jpg)
+INTENDED SCENE: three small waxed cardboard K-ration boxes on a muddy log with their contents spread out: small tins, biscuits, a fruit bar, gum, a tiny coffee packet, plain packaging with no printing, no cars, no trucks, no vehicles, no trains
+
+### c34  (candidates: img_modal/c34_0.jpg, img_modal/c34_1.jpg, img_modal/c34_2.jpg)
+INTENDED SCENE: a skinny eighteen-year-old American soldier named Eddie (thin clean-shaven boyish face, short light brown hair, freckles, slightly big ears) wearing a round 1940s US M1 steel helmet and an olive drab wool field jacket sitting on the edge of a foxhole eating cold canned meat from a small tin with a spoon, grey sky, only one person, no cars, no trucks, no vehicles, no trains
+
+### c35  (candidates: img_modal/c35_0.jpg, img_modal/c35_1.jpg, img_modal/c35_2.jpg)
+INTENDED SCENE: American soldiers huddled around a tiny fire in a forest in autumn, warming hands, breath steaming, rifles leaning on trees, no cars, no trucks, no vehicles, no trains
+
+### c36  (candidates: img_modal/c36_0.jpg, img_modal/c36_1.jpg, img_modal/c36_2.jpg)
+INTENDED SCENE: a foxhole half full of muddy rainwater in a dark forest in heavy autumn rain, a soldier in a raincoat sitting hunched inside it, only one person, no cars, no trucks, no vehicles, no trains
+
+### c37  (candidates: img_modal/c37_0.jpg, img_modal/c37_1.jpg, img_modal/c37_2.jpg)
+INTENDED SCENE: close view of worn brown leather combat boots and muddy wet wool socks drying on a stick beside a foxhole in the rain, no cars, no trucks, no vehicles, no trains
+
+### c38  (candidates: img_modal/c38_0.jpg, img_modal/c38_1.jpg, img_modal/c38_2.jpg)
+INTENDED SCENE: an army field hospital tent, a medic examining the pale swollen bare feet of a soldier sitting on a cot, indoors, no cars, no trucks, no vehicles, no trains
+
+### c39  (candidates: img_modal/c39_0.jpg, img_modal/c39_1.jpg, img_modal/c39_2.jpg)
+INTENDED SCENE: a stocky dark-haired American soldier in his twenties with stubble and a big nose, round M1 steel helmet, olive drab field jacket pulling a folded pair of dry wool socks out from inside his field jacket and handing them to a skinny eighteen-year-old American soldier named Eddie (thin clean-shaven boyish face, short light brown hair, freckles, slightly big ears) wearing a round 1940s US M1 steel helmet and an olive drab wool field jacket, rain, forest, no cars, no trucks, no vehicles, no trains
+
+### c40  (candidates: img_modal/c40_0.jpg, img_modal/c40_1.jpg, img_modal/c40_2.jpg)
+INTENDED SCENE: a skinny eighteen-year-old American soldier named Eddie (thin clean-shaven boyish face, short light brown hair, freckles, slightly big ears) in a helmet writing a short letter by candlelight in a log-covered dugout in the forest, small Christmas card propped up, indoors, only one person, no cars, no trucks, no vehicles, no trains
+
+### c41  (candidates: img_modal/c41_0.jpg, img_modal/c41_1.jpg, img_modal/c41_2.jpg)
+INTENDED SCENE: a cozy 1940s Ohio living room at Christmas, small decorated tree, a fruitcake on the table, an empty armchair, snow outside the window, indoors, no cars, no trucks, no vehicles, no trains
+
+### d01  (candidates: img_modal/d01_0.jpg, img_modal/d01_1.jpg, img_modal/d01_2.jpg)
+INTENDED SCENE: a quiet snowy pine forest in the Ardennes before dawn, foxholes with logs, a few American soldiers asleep under snow-covered blankets, blue light, no cars, no trucks, no vehicles, no trains
+
+### d02  (candidates: img_modal/d02_0.jpg, img_modal/d02_1.jpg, img_modal/d02_2.jpg)
+INTENDED SCENE: the dark horizon of a snowy forest lit up by dozens of bright orange artillery muzzle flashes before dawn, seen from far away, no cars, no trucks, no vehicles, no trains
+
+### d03  (candidates: img_modal/d03_0.jpg, img_modal/d03_1.jpg, img_modal/d03_2.jpg)
+INTENDED SCENE: explosions bursting high in the tops of snowy pine trees, splinters and snow flying, American soldiers diving into foxholes below, no cars, no trucks, no vehicles, no trains
+
+### d04  (candidates: img_modal/d04_0.jpg, img_modal/d04_1.jpg, img_modal/d04_2.jpg)
+INTENDED SCENE: two grey German Tiger tanks with long guns advancing through deep snow at the edge of a forest, about twenty meters apart, seen from the front at a distance, exhaust smoke, falling snow
+

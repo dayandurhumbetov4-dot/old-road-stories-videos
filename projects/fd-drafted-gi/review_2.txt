@@ -1,0 +1,117 @@
+### d05  (candidates: img_modal/d05_0.jpg, img_modal/d05_1.jpg, img_modal/d05_2.jpg)
+INTENDED SCENE: a skinny eighteen-year-old American soldier named Eddie (thin clean-shaven boyish face, short light brown hair, freckles, slightly big ears) wearing a round 1940s US M1 steel helmet and an olive drab wool field jacket with a snowy blanket over his shoulders digging into frozen ground with a small folding shovel, falling snow, pine forest, only one person, no cars, no trucks, no vehicles, no trains
+
+### d06  (candidates: img_modal/d06_0.jpg, img_modal/d06_1.jpg, img_modal/d06_2.jpg)
+INTENDED SCENE: American soldiers in white snow capes and M1 helmets walking in a line through deep snow in a pine forest, seen from the front, heavy snowfall, no cars, no trucks, no vehicles, no trains
+
+### d07  (candidates: img_modal/d07_0.jpg, img_modal/d07_1.jpg, img_modal/d07_2.jpg)
+INTENDED SCENE: a long column of American soldiers trudging through deep snow on a forest road, seen from far away, heavy snowfall, grey sky, no cars, no trucks, no vehicles, no trains
+
+### d08  (candidates: img_modal/d08_0.jpg, img_modal/d08_1.jpg, img_modal/d08_2.jpg)
+INTENDED SCENE: a stocky dark-haired American soldier in his twenties with stubble and a big nose, round M1 steel helmet, olive drab field jacket lying wounded in the snow being lifted onto a stretcher by two army medics with red cross armbands, pine trees, no cars, no trucks, no vehicles, no trains
+
+### d09  (candidates: img_modal/d09_0.jpg, img_modal/d09_1.jpg, img_modal/d09_2.jpg)
+INTENDED SCENE: a skinny eighteen-year-old American soldier named Eddie (thin clean-shaven boyish face, short light brown hair, freckles, slightly big ears) wearing a round 1940s US M1 steel helmet and an olive drab wool field jacket kneeling alone in the snowy forest holding a crumpled pack of cigarettes in his gloved hand, staring at it, snow falling, only one person, no cars, no trucks, no vehicles, no trains
+
+### d10  (candidates: img_modal/d10_0.jpg, img_modal/d10_1.jpg, img_modal/d10_2.jpg)
+INTENDED SCENE: a snowy Belgian village in ruins at dusk, broken roofs, a church steeple, smoke rising, footprints in the snow, no cars, no trucks, no vehicles, no trains
+
+### d11  (candidates: img_modal/d11_0.jpg, img_modal/d11_1.jpg, img_modal/d11_2.jpg)
+INTENDED SCENE: a skinny eighteen-year-old American soldier named Eddie (thin clean-shaven boyish face, short light brown hair, freckles, slightly big ears) with his arm bandaged in a white sling lying in a clean hospital bed with white sheets in a long army hospital ward, nurses far behind, indoors, no cars, no trucks, no vehicles, no trains
+
+### d12  (candidates: img_modal/d12_0.jpg, img_modal/d12_1.jpg, img_modal/d12_2.jpg)
+INTENDED SCENE: an army nurse in a 1940s uniform bringing a tray of hot food to a wounded soldier sitting in a hospital bed, indoors, no cars, no trucks, no vehicles, no trains
+
+### d13  (candidates: img_modal/d13_0.jpg, img_modal/d13_1.jpg, img_modal/d13_2.jpg)
+INTENDED SCENE: close view of a purple heart-shaped medal with a golden border lying on a white hospital blanket, indoors, no cars, no trucks, no vehicles, no trains
+
+### d14  (candidates: img_modal/d14_0.jpg, img_modal/d14_1.jpg, img_modal/d14_2.jpg)
+INTENDED SCENE: a skinny eighteen-year-old American soldier named Eddie (thin clean-shaven boyish face, short light brown hair, freckles, slightly big ears) wearing a round 1940s US M1 steel helmet and an olive drab wool field jacket walking back alone along a snowy forest road toward the front with his rifle on his shoulder, smoke on the horizon, only one person, no cars, no trucks, no vehicles, no trains
+
+### d15  (candidates: img_modal/d15_0.jpg, img_modal/d15_1.jpg, img_modal/d15_2.jpg)
+INTENDED SCENE: the wide Rhine river in spring 1945, a long pontoon bridge across it with tiny soldiers walking over, ruined town on the far bank, no cars, no trucks, no vehicles, no trains
+
+### d16  (candidates: img_modal/d16_0.jpg, img_modal/d16_1.jpg, img_modal/d16_2.jpg)
+INTENDED SCENE: a damaged German town street in spring 1945 with white sheets hanging from many windows, American soldiers walking carefully, no cars, no trucks, no vehicles, no trains
+
+### d17  (candidates: img_modal/d17_0.jpg, img_modal/d17_1.jpg, img_modal/d17_2.jpg)
+INTENDED SCENE: a skinny eighteen-year-old American soldier named Eddie (thin clean-shaven boyish face, short light brown hair, freckles, slightly big ears) wearing a round 1940s US M1 steel helmet and an olive drab wool field jacket standing silent with his helmet in his hand in front of a tall barbed wire fence and a wooden watchtower on a grey day, shocked face, only one person, no cars, no trucks, no vehicles, no trains
+
+### d18  (candidates: img_modal/d18_0.jpg, img_modal/d18_1.jpg, img_modal/d18_2.jpg)
+INTENDED SCENE: American soldiers walking through a German forest in spring, fresh green leaves, sunlight, rifles slung, no cars, no trucks, no vehicles, no trains
+
+### d19  (candidates: img_modal/d19_0.jpg, img_modal/d19_1.jpg, img_modal/d19_2.jpg)
+INTENDED SCENE: American soldiers cheering and throwing helmets in the air on a sunny German village road in May 1945, no cars, no trucks, no vehicles, no trains
+
+### d20  (candidates: img_modal/d20_0.jpg, img_modal/d20_1.jpg, img_modal/d20_2.jpg)
+INTENDED SCENE: a skinny eighteen-year-old American soldier named Eddie (thin clean-shaven boyish face, short light brown hair, freckles, slightly big ears) wearing a round 1940s US M1 steel helmet and an olive drab wool field jacket sitting down in the middle of a sunny country road with his helmet off, eyes closed, smiling, exhausted, only one person, no cars, no trucks, no vehicles, no trains
+
+### d21  (candidates: img_modal/d21_0.jpg, img_modal/d21_1.jpg, img_modal/d21_2.jpg)
+INTENDED SCENE: a skinny eighteen-year-old American soldier named Eddie (thin clean-shaven boyish face, short light brown hair, freckles, slightly big ears) writing a short letter on his knee sitting on a stone wall in the spring sun, apple blossoms, only one person, no cars, no trucks, no vehicles, no trains
+
+### d22  (candidates: img_modal/d22_0.jpg, img_modal/d22_1.jpg, img_modal/d22_2.jpg)
+INTENDED SCENE: an army clerk at a desk in a tent stacked with paper forms and file boxes, soldiers waiting in a long line outside in the sun, indoors, no cars, no trucks, no vehicles, no trains
+
+### d23  (candidates: img_modal/d23_0.jpg, img_modal/d23_1.jpg, img_modal/d23_2.jpg)
+INTENDED SCENE: a skinny eighteen-year-old American soldier named Eddie (thin clean-shaven boyish face, short light brown hair, freckles, slightly big ears) sitting on a cot counting on his fingers, the back of an envelope with small pencil marks on his knee, indoors, only one person, no cars, no trucks, no vehicles, no trains
+
+### d24  (candidates: img_modal/d24_0.jpg, img_modal/d24_1.jpg, img_modal/d24_2.jpg)
+INTENDED SCENE: close view of a soldier's hands holding a worn envelope and a short pencil, scribbled tally marks, soft light, no cars, no trucks, no vehicles, no trains
+
+### d25  (candidates: img_modal/d25_0.jpg, img_modal/d25_1.jpg, img_modal/d25_2.jpg)
+INTENDED SCENE: young American soldiers in clean uniforms standing guard at a checkpoint barrier in a ruined German city street in summer 1945, no cars, no trucks, no vehicles, no trains
+
+### d26  (candidates: img_modal/d26_0.jpg, img_modal/d26_1.jpg, img_modal/d26_2.jpg)
+INTENDED SCENE: soldiers with duffel bags boarding a grey troopship at a European harbor, cranes, summer haze, seen from far away
+
+### d27  (candidates: img_modal/d27_0.jpg, img_modal/d27_1.jpg, img_modal/d27_2.jpg)
+INTENDED SCENE: a mushroom cloud rising far away over the ocean horizon at dawn, seen from a quiet beach, eerie light, no cars, no trucks, no vehicles, no trains
+
+### d28  (candidates: img_modal/d28_0.jpg, img_modal/d28_1.jpg, img_modal/d28_2.jpg)
+INTENDED SCENE: a crowd of happy American soldiers with duffel bags at a harbor waving their caps, a big grey troopship behind, no cars, no trucks, no vehicles, no trains
+
+### d29  (candidates: img_modal/d29_0.jpg, img_modal/d29_1.jpg, img_modal/d29_2.jpg)
+INTENDED SCENE: the Statue of Liberty seen from the deck of a crowded troopship at dawn, soldiers at the rail looking at it, no cars, no trucks, no vehicles, no trains
+
+### d30  (candidates: img_modal/d30_0.jpg, img_modal/d30_1.jpg, img_modal/d30_2.jpg)
+INTENDED SCENE: a 1940s train station platform in Ohio in December snow, steam from a locomotive far behind, a mother in a coat running toward a young soldier with a duffel bag
+
+### d31  (candidates: img_modal/d31_0.jpg, img_modal/d31_1.jpg, img_modal/d31_2.jpg)
+INTENDED SCENE: a mother in a winter coat and hat embracing a skinny eighteen-year-old American soldier named Eddie (thin clean-shaven boyish face, short light brown hair, freckles, slightly big ears) in an army overcoat on a snowy station platform, eyes closed, no cars, no trucks, no vehicles, no trains
+
+### d32  (candidates: img_modal/d32_0.jpg, img_modal/d32_1.jpg, img_modal/d32_2.jpg)
+INTENDED SCENE: a skinny eighteen-year-old American soldier named Eddie (thin clean-shaven boyish face, short light brown hair, freckles, slightly big ears) in an army overcoat standing at the open front door of a small wooden Ohio house at night, warm light inside, snow, only one person, no cars, no trucks, no vehicles, no trains
+
+### d33  (candidates: img_modal/d33_0.jpg, img_modal/d33_1.jpg, img_modal/d33_2.jpg)
+INTENDED SCENE: President Franklin Roosevelt seen from far away sitting at a big desk signing a document with officials standing behind, 1944 office, indoors, no cars, no trucks, no vehicles, no trains
+
+### d34  (candidates: img_modal/d34_0.jpg, img_modal/d34_1.jpg, img_modal/d34_2.jpg)
+INTENDED SCENE: a skinny eighteen-year-old American soldier named Eddie (thin clean-shaven boyish face, short light brown hair, freckles, slightly big ears) in a civilian jacket filling out a printed form at a kitchen table with a fountain pen, morning light, indoors, only one person, no cars, no trucks, no vehicles, no trains
+
+### d35  (candidates: img_modal/d35_0.jpg, img_modal/d35_1.jpg, img_modal/d35_2.jpg)
+INTENDED SCENE: a crowded 1946 college lecture hall full of young men in jackets, many older veterans, a professor at the front, autumn light, indoors, no cars, no trucks, no vehicles, no trains
+
+### d36  (candidates: img_modal/d36_0.jpg, img_modal/d36_1.jpg, img_modal/d36_2.jpg)
+INTENDED SCENE: a skinny eighteen-year-old American soldier named Eddie (thin clean-shaven boyish face, short light brown hair, freckles, slightly big ears) in a sweater and tie carrying books walking across a leafy college campus in autumn, brick buildings, no cars, no trucks, no vehicles, no trains
+
+### d37  (candidates: img_modal/d37_0.jpg, img_modal/d37_1.jpg, img_modal/d37_2.jpg)
+INTENDED SCENE: a huge crowd of young American soldiers in olive uniforms seen from above on a parade ground, endless rows, no cars, no trucks, no vehicles, no trains
+
+### d38  (candidates: img_modal/d38_0.jpg, img_modal/d38_1.jpg, img_modal/d38_2.jpg)
+INTENDED SCENE: rows of white marble crosses in a green American military cemetery in Europe under a soft evening sky, trees, no cars, no trucks, no vehicles, no trains
+
+### d39  (candidates: img_modal/d39_0.jpg, img_modal/d39_1.jpg, img_modal/d39_2.jpg)
+INTENDED SCENE: a 1950s American suburb street with small new houses, young fathers mowing lawns, children playing, sunny, no cars, no trucks, no vehicles, no trains
+
+### d40  (candidates: img_modal/d40_0.jpg, img_modal/d40_1.jpg, img_modal/d40_2.jpg)
+INTENDED SCENE: an old man with white hair sitting quietly on a porch at sunset holding a faded army photograph, no flags, only one person, no cars, no trucks, no vehicles, no trains
+
+### d41  (candidates: img_modal/d41_0.jpg, img_modal/d41_1.jpg, img_modal/d41_2.jpg)
+INTENDED SCENE: an old shoebox of folded letters and a small photo of a young soldier on a dusty attic floor, sunbeam from a window, indoors, no cars, no trucks, no vehicles, no trains
+
+### d42  (candidates: img_modal/d42_0.jpg, img_modal/d42_1.jpg, img_modal/d42_2.jpg)
+INTENDED SCENE: American prisoners of war in worn uniforms standing behind a barbed wire fence in a snowy prison camp with wooden huts and a watchtower, grey winter, no cars, no trucks, no vehicles, no trains
+
+### d43  (candidates: img_modal/d43_0.jpg, img_modal/d43_1.jpg, img_modal/d43_2.jpg)
+INTENDED SCENE: a skinny eighteen-year-old American soldier named Eddie (thin clean-shaven boyish face, short light brown hair, freckles, slightly big ears) wearing a round 1940s US M1 steel helmet and an olive drab wool field jacket seen from the side standing on a hill looking at a sunset over a European valley, wind in the grass, only one person, no cars, no trucks, no vehicles, no trains
+

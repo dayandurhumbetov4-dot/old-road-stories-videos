@@ -13,7 +13,7 @@
 - [x] 1 mövzu+araşdırma
 - [x] 2 ssenari
 - [x] 3 promptlar (115 kadr × 3 = 345 namizəd)
-- [ ] 4 şəkillər (Modal)
+- [x] 4 şəkillər (Modal, 345 namizəd img_modal/)
 - [ ] 5 yoxlayıcı seçimi (picks.json)
 - [x] 6 səs (aud/timeline.json, 703 s; vo.wav lokal — itərsə tts.py GAP=1.3)
 - [ ] 7 canlı kliplər
@@ -24,3 +24,4 @@
 - heartbeat 02:51: Modal şəkillər gedir (run 47578350354)
 - heartbeat 03:12: Modal şəkillər hələ gedir
 - heartbeat 03:39: Modal şəkillər hələ gedir (uzun çəkir)
+- 5 raund 1: 345 namizəd yoxlandı (137 BAD), 96 kadr seçildi (picks.json); 19 kadr raund 2-də (prompts_r2.json → img_r2, _3.._6)

@@ -1,0 +1,587 @@
+[
+ {
+  "name": "d05_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d05_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d05_2",
+  "verdict": "BAD",
+  "issue": "three boots visible, extra leg/foot"
+ },
+ {
+  "name": "d06_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d06_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d06_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d07_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d07_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d07_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d08_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d08_1",
+  "verdict": "BAD",
+  "issue": "wounded man's body confused: extra limb ending in a boot near his head"
+ },
+ {
+  "name": "d08_2",
+  "verdict": "BAD",
+  "issue": "wounded man has two heads / merged bodies on stretcher"
+ },
+ {
+  "name": "d09_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d09_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d09_2",
+  "verdict": "BAD",
+  "issue": "artist signature lettering in bottom-right corner"
+ },
+ {
+  "name": "d10_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d10_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d10_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d11_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d11_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d11_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d12_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d12_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d12_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d13_0",
+  "verdict": "BAD",
+  "issue": "modern computer monitor on desk"
+ },
+ {
+  "name": "d13_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d13_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d14_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d14_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d14_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d15_0",
+  "verdict": "BAD",
+  "issue": "pontoon bridge forks/kinks into two branches, impossible geometry"
+ },
+ {
+  "name": "d15_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d15_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d16_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d16_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d16_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d17_0",
+  "verdict": "BAD",
+  "issue": "wears helmet while also holding a second helmet"
+ },
+ {
+  "name": "d17_1",
+  "verdict": "BAD",
+  "issue": "wears helmet while also holding a second helmet"
+ },
+ {
+  "name": "d17_2",
+  "verdict": "BAD",
+  "issue": "wears helmet while also holding a second helmet"
+ },
+ {
+  "name": "d18_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d18_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d18_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d19_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d19_1",
+  "verdict": "BAD",
+  "issue": "helmets floating on thin sticks, soldiers wearing helmets while holding others"
+ },
+ {
+  "name": "d19_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d20_0",
+  "verdict": "BAD",
+  "issue": "helmet worn on head plus second helmet in lap (should be off)"
+ },
+ {
+  "name": "d20_1",
+  "verdict": "BAD",
+  "issue": "helmet worn on head plus second helmet in lap (should be off)"
+ },
+ {
+  "name": "d20_2",
+  "verdict": "BAD",
+  "issue": "helmet worn on head plus second helmet beside him; left arm missing/unclear"
+ },
+ {
+  "name": "d21_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d21_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d21_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d22_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d22_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d22_2",
+  "verdict": "BAD",
+  "issue": "soldier's legs merge into a bucket/barrel; sign lettering on building"
+ },
+ {
+  "name": "d23_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d23_1",
+  "verdict": "BAD",
+  "issue": "car visible through window (scene says no cars)"
+ },
+ {
+  "name": "d23_2",
+  "verdict": "BAD",
+  "issue": "car visible on street outside window (scene says no cars)"
+ },
+ {
+  "name": "d24_0",
+  "verdict": "BAD",
+  "issue": "third hand under paper and two pencils"
+ },
+ {
+  "name": "d24_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d24_2",
+  "verdict": "BAD",
+  "issue": "extra hand/fingers below the paper"
+ },
+ {
+  "name": "d25_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d25_1",
+  "verdict": "BAD",
+  "issue": "two soldiers in center merged together; vehicle in background"
+ },
+ {
+  "name": "d25_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d26_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d26_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d26_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d27_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d27_1",
+  "verdict": "BAD",
+  "issue": "readable sign lettering on building at left; soldiers ignore the blast"
+ },
+ {
+  "name": "d27_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d28_0",
+  "verdict": "BAD",
+  "issue": "soldiers wave caps while still wearing caps; car at left edge; floating arms"
+ },
+ {
+  "name": "d28_1",
+  "verdict": "BAD",
+  "issue": "crowd of hands on heads, many arms without clear bodies"
+ },
+ {
+  "name": "d28_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d29_0",
+  "verdict": "BAD",
+  "issue": "soldiers standing outside the ship rail over the water"
+ },
+ {
+  "name": "d29_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d29_2",
+  "verdict": "BAD",
+  "issue": "soldiers standing outside the ship rail over the water"
+ },
+ {
+  "name": "d30_0",
+  "verdict": "BAD",
+  "issue": "young woman strolls beside soldier (no mother running to him); sign lettering on station"
+ },
+ {
+  "name": "d30_1",
+  "verdict": "BAD",
+  "issue": "large gibberish sign text on station; couple walking together, not mother running"
+ },
+ {
+  "name": "d30_2",
+  "verdict": "BAD",
+  "issue": "young couple strolling side by side on track bed, not a mother running toward him"
+ },
+ {
+  "name": "d31_0",
+  "verdict": "BAD",
+  "issue": "young girlfriend in romantic embrace, not a mother; coats merge, arms unclear"
+ },
+ {
+  "name": "d31_1",
+  "verdict": "BAD",
+  "issue": "young girlfriend in romantic embrace, not a mother; car in background"
+ },
+ {
+  "name": "d31_2",
+  "verdict": "BAD",
+  "issue": "young girlfriend about to kiss, not a mother; coats merge"
+ },
+ {
+  "name": "d32_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d32_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d32_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d33_0",
+  "verdict": "BAD",
+  "issue": "modern smartphone lying on desk"
+ },
+ {
+  "name": "d33_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d33_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d34_0",
+  "verdict": "BAD",
+  "issue": "bold gibberish heading lettering on the form"
+ },
+ {
+  "name": "d34_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d34_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d35_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d35_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d35_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d36_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d36_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d36_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d37_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d37_1",
+  "verdict": "BAD",
+  "issue": "truck in middle of crowd and parked cars at right"
+ },
+ {
+  "name": "d37_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d38_0",
+  "verdict": "BAD",
+  "issue": "soldiers standing among crosses, crosses merge into bodies; not an empty cemetery"
+ },
+ {
+  "name": "d38_1",
+  "verdict": "BAD",
+  "issue": "crowd of soldiers fused with crosses; not an empty cemetery"
+ },
+ {
+  "name": "d38_2",
+  "verdict": "BAD",
+  "issue": "soldiers fused with crosses (crosses through bodies); not an empty cemetery"
+ },
+ {
+  "name": "d39_0",
+  "verdict": "BAD",
+  "issue": "car on street in background; men sweeping road with odd brooms, not mowing lawns"
+ },
+ {
+  "name": "d39_1",
+  "verdict": "BAD",
+  "issue": "car on street in background; men sweeping road, not mowing lawns"
+ },
+ {
+  "name": "d39_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d40_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d40_1",
+  "verdict": "BAD",
+  "issue": "gibberish lettering across top of photograph"
+ },
+ {
+  "name": "d40_2",
+  "verdict": "BAD",
+  "issue": "two old men, scene needs only one person"
+ },
+ {
+  "name": "d41_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d41_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d41_2",
+  "verdict": "BAD",
+  "issue": "two soldiers sitting in the attic; scene wants empty attic with objects only"
+ },
+ {
+  "name": "d42_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d42_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d42_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d43_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d43_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "d43_2",
+  "verdict": "OK",
+  "issue": ""
+ }
+]

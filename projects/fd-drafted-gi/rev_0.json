@@ -1,0 +1,572 @@
+[
+ {
+  "name": "z01_0",
+  "verdict": "BAD",
+  "issue": "moon glowing inside the room on the wall; Eddie asleep not awake"
+ },
+ {
+  "name": "z01_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "z01_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "z02_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "z02_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "z02_2",
+  "verdict": "BAD",
+  "issue": "no injection visible, medic grabbing shirt like a confrontation"
+ },
+ {
+  "name": "z03_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "z03_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "z03_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "z04_0",
+  "verdict": "BAD",
+  "issue": "two near-identical sergeants shouting at each other instead of at recruits"
+ },
+ {
+  "name": "z04_1",
+  "verdict": "BAD",
+  "issue": "two sergeants shouting at each other, duplicated character"
+ },
+ {
+  "name": "z04_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "z05_0",
+  "verdict": "BAD",
+  "issue": "unrequested soldiers standing in attic; scene should be just the box"
+ },
+ {
+  "name": "z05_1",
+  "verdict": "BAD",
+  "issue": "crowd of uniformed people in attic, not the intended still-life"
+ },
+ {
+  "name": "z05_2",
+  "verdict": "BAD",
+  "issue": "group of soldiers in attic, not the intended still-life"
+ },
+ {
+  "name": "a01_0",
+  "verdict": "BAD",
+  "issue": "radio looks like a TV/microwave with glowing screen"
+ },
+ {
+  "name": "a01_1",
+  "verdict": "BAD",
+  "issue": "TV-like sets and modern toaster; mother in cap and trousers"
+ },
+ {
+  "name": "a01_2",
+  "verdict": "BAD",
+  "issue": "radio drawn as a TV with screen"
+ },
+ {
+  "name": "a02_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a02_1",
+  "verdict": "BAD",
+  "issue": "radio looks like glowing television set"
+ },
+ {
+  "name": "a02_2",
+  "verdict": "BAD",
+  "issue": "two women overlapping/merged; radio has TV-like glowing screen"
+ },
+ {
+  "name": "a03_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a03_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a03_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a04_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a04_1",
+  "verdict": "BAD",
+  "issue": "lettering on building facade"
+ },
+ {
+  "name": "a04_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a05_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a05_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a05_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a06_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a06_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a06_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a07_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a07_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a07_2",
+  "verdict": "BAD",
+  "issue": "men in uniform jackets with underwear and no trousers, odd"
+ },
+ {
+  "name": "a08_0",
+  "verdict": "BAD",
+  "issue": "modern laptop/monitor on counter"
+ },
+ {
+  "name": "a08_1",
+  "verdict": "BAD",
+  "issue": "doctor's fingers in his own mouth area, modern pump bottles"
+ },
+ {
+  "name": "a08_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a09_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a09_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a09_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a10_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a10_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a10_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a11_0",
+  "verdict": "BAD",
+  "issue": "readable sign lettering top left"
+ },
+ {
+  "name": "a11_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a11_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a12_0",
+  "verdict": "BAD",
+  "issue": "two identical women, scene asks one person"
+ },
+ {
+  "name": "a12_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "a12_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "b01_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "b01_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "b01_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "b02_0",
+  "verdict": "BAD",
+  "issue": "central crawling soldier appears to have two helmeted heads; on knees not belly"
+ },
+ {
+  "name": "b02_1",
+  "verdict": "BAD",
+  "issue": "merged soldiers in center (face under another's torso), on knees not belly"
+ },
+ {
+  "name": "b02_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "b03_0",
+  "verdict": "BAD",
+  "issue": "rifle looks like an AK with curved magazine, wrong period"
+ },
+ {
+  "name": "b03_1",
+  "verdict": "BAD",
+  "issue": "extra rifle barrel sticking out behind him, broken rifle geometry"
+ },
+ {
+  "name": "b03_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "b04_0",
+  "verdict": "BAD",
+  "issue": "rifles joined end to end into one chain like tug-of-war, merged weapons"
+ },
+ {
+  "name": "b04_1",
+  "verdict": "BAD",
+  "issue": "tangled crossing rifles through bodies, merged overlapping soldiers"
+ },
+ {
+  "name": "b04_2",
+  "verdict": "BAD",
+  "issue": "bodies and rifles merged in a crowded chain, straw piles not dummies"
+ },
+ {
+  "name": "b05_0",
+  "verdict": "BAD",
+  "issue": "hybrid rifle with stocks at both ends and AK-style curved magazine"
+ },
+ {
+  "name": "b05_1",
+  "verdict": "BAD",
+  "issue": "hybrid rifle with wooden stocks at both ends; car visible in window"
+ },
+ {
+  "name": "b05_2",
+  "verdict": "BAD",
+  "issue": "broken hybrid rifle, AK-style curved magazines"
+ },
+ {
+  "name": "b06_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "b06_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "b06_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "b07_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "b07_1",
+  "verdict": "BAD",
+  "issue": "third hand on the ground while both hands hold the cup"
+ },
+ {
+  "name": "b07_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "b08_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "b08_1",
+  "verdict": "BAD",
+  "issue": "laptop-like modern device on left desk, gibberish lettering on framed sign"
+ },
+ {
+  "name": "b08_2",
+  "verdict": "BAD",
+  "issue": "paymaster is a duplicate of Eddie (two identical boys), lettering on building"
+ },
+ {
+  "name": "b09_0",
+  "verdict": "BAD",
+  "issue": "readable gibberish lettering on candy boxes and sign"
+ },
+ {
+  "name": "b09_1",
+  "verdict": "BAD",
+  "issue": "Pringles-style can, modern chip bags, gibberish lettering on packages"
+ },
+ {
+  "name": "b09_2",
+  "verdict": "BAD",
+  "issue": "gibberish sign text, barcodes on packaging, modern chip bags"
+ },
+ {
+  "name": "b10_0",
+  "verdict": "BAD",
+  "issue": "almost everyone sitting up in boots not sleeping; soldier holds smartphone-like device; sign lettering"
+ },
+ {
+  "name": "b10_1",
+  "verdict": "BAD",
+  "issue": "soldiers sit up in boots instead of sleeping, tablet-like photos, merged bodies bottom left"
+ },
+ {
+  "name": "b10_2",
+  "verdict": "BAD",
+  "issue": "soldiers sitting up holding phone-like devices, not sleeping"
+ },
+ {
+  "name": "b11_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "b11_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "b11_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "b12_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "b12_1",
+  "verdict": "BAD",
+  "issue": "AK-style rifle with curved magazine; rifle shared/merged between both men's hands"
+ },
+ {
+  "name": "b12_2",
+  "verdict": "BAD",
+  "issue": "AK-47 style rifle with curved magazine, wrong period"
+ },
+ {
+  "name": "b13_0",
+  "verdict": "BAD",
+  "issue": "sergeant sits on thin air in impossible pose against wall"
+ },
+ {
+  "name": "b13_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "b13_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "b14_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "b14_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "b14_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c01_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c01_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c01_2",
+  "verdict": "BAD",
+  "issue": "gibberish lettering on station signs at right"
+ },
+ {
+  "name": "c02_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c02_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c02_2",
+  "verdict": "BAD",
+  "issue": "only two funnels (Queen Mary has three), odd emblem on hull"
+ },
+ {
+  "name": "c03_0",
+  "verdict": "BAD",
+  "issue": "another ship on horizon and a wooden boat edge in foreground; scene asks no other ships"
+ },
+ {
+  "name": "c03_1",
+  "verdict": "BAD",
+  "issue": "four funnels and two other ships visible"
+ },
+ {
+  "name": "c03_2",
+  "verdict": "BAD",
+  "issue": "letters on funnels and hull, signature-like scribble bottom right, ship on horizon"
+ },
+ {
+  "name": "c04_0",
+  "verdict": "BAD",
+  "issue": "soldier bottom left holds a phone-like device; tangled bodies in bunks"
+ },
+ {
+  "name": "c04_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c04_2",
+  "verdict": "BAD",
+  "issue": "visible border frame around the image"
+ },
+ {
+  "name": "c05_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c05_1",
+  "verdict": "BAD",
+  "issue": "ship deck merges into a city street with domed building, impossible geometry"
+ },
+ {
+  "name": "c05_2",
+  "verdict": "BAD",
+  "issue": "soldiers at right stand outside the rail over the water, rail passes through them"
+ },
+ {
+  "name": "c06_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c06_1",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c06_2",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c07_0",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "name": "c07_1",
+  "verdict": "BAD",
+  "issue": "readable gibberish lettering on telephone box sign"
+ },
+ {
+  "name": "c07_2",
+  "verdict": "BAD",
+  "issue": "gibberish lettering on telephone box; car visible down the street"
+ }
+]
