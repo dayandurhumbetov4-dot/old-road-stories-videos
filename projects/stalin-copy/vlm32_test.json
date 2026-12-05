@@ -1,0 +1,122 @@
+{
+"a01_0": {
+"verdict": "BAD",
+"issue": "multiple vehicles have duplicated or misaligned headlights and grilles; some cars show distorted wheels or mismatched body parts; several pedestrians have melted or distorted faces and limbs; readable text on storefronts and license plates; two streetcars appear to be fused or overlapping in the center; modern-style awnings with non-period-appropriate lettering"
+},
+"a03_2": {
+"verdict": "OK",
+"issue": ""
+},
+"a06_1": {
+"verdict": "OK",
+"issue": ""
+},
+"a10_0": {
+"verdict": "OK",
+"issue": ""
+},
+"a11_0": {
+"verdict": "OK",
+"issue": ""
+},
+"a12_1": {
+"verdict": "OK",
+"issue": ""
+},
+"a15_2": {
+"verdict": "OK",
+"issue": ""
+},
+"a17_1": {
+"verdict": "BAD",
+"issue": "two vehicles on the right side appear to be fused together with duplicated grilles and headlights, and the front bumper is shared incorrectly; also, the license plate on the rightmost car shows readable text 'N23' which is not appropriate for a 1930s Soviet setting"
+},
+"a21_2": {
+"verdict": "OK",
+"issue": ""
+},
+"a22_2": {
+"verdict": "OK",
+"issue": ""
+},
+"b10_1": {
+"verdict": "OK",
+"issue": ""
+},
+"b10_2": {
+"verdict": "OK",
+"issue": ""
+},
+"b11_1": {
+"verdict": "OK",
+"issue": ""
+},
+"b13_0": {
+"verdict": "OK",
+"issue": ""
+},
+"b26_0": {
+"verdict": "OK",
+"issue": ""
+},
+"c01_2": {
+"verdict": "BAD",
+"issue": "{\"verdict\":\"BAD\",\"issue\":\"The truck has a duplicated grille and mismatched headlights; the front fenders are incorrectly"
+},
+"c02_1": {
+"verdict": "OK",
+"issue": ""
+},
+"c12_2": {
+"verdict": "OK",
+"issue": ""
+},
+"c13_0": {
+"verdict": "OK",
+"issue": ""
+},
+"c20_0": {
+"verdict": "BAD",
+"issue": "{\"verdict\":\"BAD\",\"issue\":\"The vehicle in the foreground is not a ZIS-110; it has a grille and headlight configuration re"
+},
+"c22_0": {
+"verdict": "OK",
+"issue": ""
+},
+"d03_1": {
+"verdict": "OK",
+"issue": ""
+},
+"d04_0": {
+"verdict": "BAD",
+"issue": "{\"verdict\":\"BAD\",\"issue\":\"The Moskvich 400 in the foreground has a visible badge on the grille and a small emblem on the"
+},
+"d06_1": {
+"verdict": "OK",
+"issue": ""
+},
+"d06_2": {
+"verdict": "OK",
+"issue": ""
+},
+"d11_0": {
+"verdict": "BAD",
+"issue": "vehicle has only three visible wheels, missing rear left wheel; also, the front grille appears to have a duplicated or misaligned vertical bar pattern, and the headlights are not properly hooded as described for the GAZ-13 Chaika"
+},
+"d13_2": {
+"verdict": "OK",
+"issue": ""
+},
+"d17_1": {
+"verdict": "OK",
+"issue": ""
+},
+"d23_2": {
+"verdict": "OK",
+"issue": ""
+},
+"d24_1": {
+"verdict": "BAD",
+"issue": "{\"verdict\":\"BAD\",\"issue\":\"vehicle has only 3 visible wheels, missing rear left wheel; headlights are not built into fend"
+}
+}
