@@ -1,0 +1,57 @@
+<!doctype html><html><head><meta charset="utf-8"><script src="d3-array.min.js"></script><script src="d3-geo.min.js"></script><script src="topojson-client.min.js"></script><script src="world50m.js"></script><script src="world110m.js"></script>
+<style>html,body{margin:0;width:1280px;height:720px;overflow:hidden;background:#b9c4bf}
+#wrap{position:absolute;inset:0;transform-origin:55% 50%}svg{position:absolute;inset:0}
+.vig{position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(0,0,0,0) 55%,rgba(40,25,10,.55) 100%)}
+.grain{position:absolute;inset:0;opacity:.10;background-image:repeating-radial-gradient(circle at 17% 32%,#000 0 1px,transparent 1px 3px)}
+.title{position:absolute;left:46px;top:30px;font:700 36px/1.1 "DejaVu Serif",serif;color:#3a2a18;letter-spacing:2px;text-shadow:0 1px 0 #f3e6c8}
+.sub{position:absolute;left:48px;top:74px;font:700 18px "DejaVu Sans",sans-serif;color:#8a3b22;letter-spacing:3px}
+</style></head><body><div id="wrap"><svg id="s" width="1280" height="720"></svg></div><div class="grain"></div><div class="vig"></div>
+<div class="title" id="ti"></div><div class="sub" id="su"></div>
+<script>
+const W=1280,H=720,svg=document.getElementById('s'),NS='http://www.w3.org/2000/svg';
+const USSR=['Russia','Azerbaijan','Armenia','Georgia','Turkmenistan','Kazakhstan','Uzbekistan','Ukraine','Belarus','Lithuania','Latvia','Estonia','Moldova','Kyrgyzstan','Tajikistan'];
+const CFG={
+ atlantic:{w:'110m',proj:()=>d3.geoNaturalEarth1().rotate([38,0]).center([0,47]).scale(900).translate([W*0.5,H*0.5]),
+  title:'ACROSS THE ATLANTIC',sub:'QUEEN MARY · NEW YORK TO SCOTLAND · 1943',merge:true,hl:{'United States of America':'#c9c3a0','United Kingdom':'#d9b9a6'},
+  labels:[['USA',[-80,36],22,'#4a4a2a'],['BRITAIN',[-2,53],18,'#7a2a1a'],['New York',[-74,40.7],18,'#2c1c10',0],['Scotland',[-4.8,56],18,'#2c1c10',0.9],['ATLANTIC OCEAN',[-40,40],20,'#3e5a6a']],
+  dots:[[-74,40.7],[-4.8,55.95]],
+  routes:[{c:'#a3261b',w:6,t0:0.6,t1:4.8,pts:[[-74,40.7],[-60,43],[-45,48],[-30,53],[-15,56],[-4.8,55.95]]}]},
+ channel:{w:'50m',proj:()=>d3.geoConicConformal().rotate([1,0]).center([0,50.1]).parallels([48,52]).scale(9000).translate([W*0.5,H*0.5]),
+  title:'TO FRANCE AS A REPLACEMENT',sub:'ENGLAND → NORMANDY · SUMMER 1944',hl:{'United Kingdom':'#c9c3a0',France:'#d9cdb8'},
+  labels:[['ENGLAND',[-2.4,51.25],26,'#4a4a2a'],['FRANCE',[1.2,48.9],28,'#7a2a1a'],['ENGLISH CHANNEL',[-0.6,50.2],18,'#3e5a6a'],['Southampton',[-1.4,50.9],18,'#2c1c10',0],['Normandy',[-0.9,49.3],18,'#2c1c10',0.9]],
+  dots:[[-1.4,50.9],[-0.9,49.35]],
+  routes:[{c:'#a3261b',w:6,t0:0.6,t1:4.4,pts:[[-1.4,50.85],[-1.2,50.5],[-1.0,50.0],[-0.9,49.4]]}]},
+ bulge:{w:'50m',proj:()=>d3.geoConicConformal().rotate([-5.8,0]).center([0,50.15]).parallels([49,51]).scale(16000).translate([W*0.5,H*0.52]),
+  title:'THE BATTLE OF THE BULGE',sub:'ARDENNES · DECEMBER 16, 1944',hl:{Germany:'#8f8f86',Belgium:'#e2d3ae',Luxembourg:'#d9cdb8',France:'#d9cdb8',Netherlands:'#d9cdb8'},
+  labels:[['GERMANY',[7.1,50.55],26,'#3b3b36'],['BELGIUM',[4.7,50.7],26,'#7a2a1a'],['LUXEMBOURG',[6.0,49.55],18,'#4a4a2a'],['Bastogne',[5.72,50.0],17,'#2c1c10',0],['St. Vith',[6.12,50.28],17,'#2c1c10',0]],
+  dots:[[5.72,50.0],[6.12,50.28]],
+  routes:[{c:'#2b2b2b',w:9,t0:0.6,t1:4.4,pts:[[6.6,50.45],[6.0,50.35],[5.4,50.3],[5.0,50.25]]},{c:'#2b2b2b',w:9,t0:0.8,t1:4.6,pts:[[6.5,50.05],[6.0,50.1],[5.4,50.15],[4.95,50.15]]},{c:'#2b2b2b',w:7,t0:1.0,t1:4.6,pts:[[6.4,49.85],[6.0,49.9],[5.6,49.95]]}]},
+};
+const m=new URLSearchParams(location.search).get('m')||'deal';const cfg=CFG[m];
+document.getElementById('ti').textContent=cfg.title;document.getElementById('su').textContent=cfg.sub;
+const WD=cfg.w==='50m'?W50m:W110m;const C=topojson.feature(WD,WD.objects.countries).features;
+const pr=cfg.proj(),path=d3.geoPath(pr);
+function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);(p||svg).appendChild(e);return e}
+el('rect',{x:0,y:0,width:W,height:H,fill:'#b9c4bf'});
+el('path',{d:path(d3.geoGraticule10()),fill:'none',stroke:'#8fa0a0','stroke-width':.5,'stroke-opacity':.4});
+for(const f of C){const n=f.properties.name;el('path',{d:path(f),fill:cfg.hl[n]||'#e9dcc0',stroke:(cfg.merge&&cfg.hl[n])?cfg.hl[n]:'#8b7355','stroke-width':cfg.hl[n]?1.0:0.6,'stroke-opacity':.8})}
+const R=cfg.routes.map(r=>{const d=path({type:'LineString',coordinates:r.pts});
+ const sh=el('path',{d,fill:'none',stroke:'#000','stroke-opacity':.18,'stroke-width':r.w+4,'stroke-linecap':'round','stroke-linejoin':'round',transform:'translate(2,3)'});
+ const p=el('path',{d,fill:'none',stroke:r.c,'stroke-width':r.w,'stroke-linecap':'round','stroke-linejoin':'round'});
+ const L=p.getTotalLength();[p,sh].forEach(x=>{x.setAttribute('stroke-dasharray',L);x.setAttribute('stroke-dashoffset',L)});
+ const e=pr(r.pts[r.pts.length-1]),b=pr(r.pts[r.pts.length-2]);const a=Math.atan2(e[1]-b[1],e[0]-b[0])*180/Math.PI;
+ const hd=el('path',{d:`M0,0 L${-r.w*2.6},${-r.w*1.7} L${-r.w*2.6},${r.w*1.7}Z`,fill:r.c,transform:`translate(${e[0]},${e[1]}) rotate(${a})`,opacity:0});
+ return {r,p,sh,L,hd}});
+const dots=cfg.dots.map(ll=>{const p=pr(ll);const g=el('circle',{cx:p[0],cy:p[1],r:6,fill:'#2c1c10',stroke:'#f3e6c8','stroke-width':2,opacity:0});return g});
+const labs=cfg.labels.map(([t,ll,s,c,at])=>{const p=pr(ll);const x=el('text',{x:p[0]+(at!==undefined?14:0),y:p[1]+(at!==undefined?6:0),'font-family':at!==undefined?'DejaVu Sans':'DejaVu Serif','font-weight':700,'font-size':s,fill:c,'text-anchor':at!==undefined?'start':'middle','letter-spacing':at!==undefined?0:3,opacity:0,stroke:'#f3e6c8','stroke-width':at!==undefined?3:0,'paint-order':'stroke'});x.textContent=t;return [x,at]});
+let truck=null;if(cfg.truck){truck=el('g',{opacity:0});el('rect',{x:-12,y:-8,width:24,height:16,rx:3,fill:'#4b5320',stroke:'#f3e6c8','stroke-width':2},truck)}
+const ease=k=>k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;
+window.seek=function(t){
+ let prog=0;
+ for(const o of R){const k=Math.min(1,Math.max(0,(t-o.r.t0)/(o.r.t1-o.r.t0))),e=ease(k);o.p.setAttribute('stroke-dashoffset',o.L*(1-e));o.sh.setAttribute('stroke-dashoffset',o.L*(1-e));o.hd.setAttribute('opacity',k>=1?1:0);prog=e;
+  if(truck){const q=o.p.getPointAtLength(o.L*e);truck.setAttribute('transform',`translate(${q.x},${q.y})`);truck.setAttribute('opacity',k>0&&k<1?1:0)}}
+ dots.forEach(d=>d.setAttribute('opacity',Math.min(1,t/0.5)));
+ labs.forEach(([x,at])=>x.setAttribute('opacity',at===undefined?Math.min(1,t/0.6):Math.min(1,Math.max(0,(prog-at)*10+(at===0&&t>0.4?1:0)))));
+ document.getElementById('wrap').style.transform=`scale(${1+0.05*t/6})`;
+};seek(0);
+</script></body></html>

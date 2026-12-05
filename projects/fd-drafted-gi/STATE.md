@@ -15,9 +15,10 @@
 - [x] 3 promptlar (115 kadr × 3 = 345 namizəd)
 - [ ] 4 şəkillər (Modal)
 - [ ] 5 yoxlayıcı seçimi (picks.json)
-- [ ] 6 səs
+- [x] 6 səs (aud/timeline.json, 703 s; vo.wav lokal — itərsə tts.py GAP=1.3)
 - [ ] 7 canlı kliplər
 - [ ] 8 render
 - [ ] 9 yekun yoxlama
 - [ ] 10 video+thumbnail repoda
 - [ ] 11 yükləmə
+- heartbeat 02:51: Modal şəkillər gedir (run 47578350354)
