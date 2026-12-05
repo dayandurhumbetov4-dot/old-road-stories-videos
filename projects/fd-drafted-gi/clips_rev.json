@@ -1,0 +1,11 @@
+[
+  {"clip": "b06_ltx13", "verdict": "BAD", "issue": "From f3 the lower bodies and legs of the center-right soldiers dissolve into a dust smear and their legs vanish. The crisp ink linework also goes soft and painterly."},
+  {"clip": "c05_ltx13", "verdict": "OK", "issue": "The soldiers stay stable and only the sea and spray move. The water gets somewhat smooth and photo-like in f3-f6, but there is no anatomy or object problem. Style is a little softer than the still."},
+  {"clip": "c07_ltx13", "verdict": "BAD", "issue": "The background figure walking up the street vanishes by f6. Faces warp into goggle/sunglasses-like shapes, the left pair of soldiers partly merge, the red phone box deforms, and the rain is lost."},
+  {"clip": "c29_ltx13", "verdict": "BAD", "issue": "The soldiers slide sideways out toward the hedges instead of running forward. Their legs and lower bodies melt into the foliage (left soldier f4-f6, right soldier f6), and one of the two distant soldiers disappears."},
+  {"clip": "c35_ltx13", "verdict": "OK", "issue": "Stable. Only the fire and smoke move, and the men barely move, so there is very little motion. Anatomy is fine."},
+  {"clip": "c36_ltx13", "verdict": "BAD", "issue": "A dark rectangular object that looks like a phone appears in the soldier's hands from f3 and he fiddles with it. The rain from the source still is also gone."},
+  {"clip": "d05_ltx13", "verdict": "OK", "issue": "The shovel lifts and swings in f4-f5 with both hands, then snaps back to the starting pose by f6. Anatomy and the shovel stay coherent. Motion is low with a slight pose jump."},
+  {"clip": "d19_ltx13", "verdict": "BAD", "issue": "Helmets appear and vanish: the thrown helmet leaves frame, then extra helmets materialize in f5-f6. Raised hands are mushy and blurred, and the faces warp into cartoonish grimaces."},
+  {"clip": "z04_ltx13", "verdict": "BAD", "issue": "The sergeant's outstretched gesturing arm and hand smear in f2 and are gone from f3 on. The middle of the recruit line dissolves into a yellow haze/smear."}
+]

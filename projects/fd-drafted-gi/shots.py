@@ -18,7 +18,6 @@ IMG={
 'z04':f"a tough American drill sergeant in a campaign hat and khaki shirt shouting at a line of young recruits standing at attention on a dusty Georgia parade ground at dawn, wooden barracks behind{NV}",
 'z05':f"a cardboard shoebox full of old folded letters and envelopes on a dusty attic floor, warm light from a small attic window{IN}{NV}",
 # P1
-'a01':f"{ED} in a 1940s sweater and cap standing with his mother in a small kitchen of a modest Ohio house, a radio on the shelf, warm lamp light{IN}{NV}",
 'a02':f"a 1940s American family listening to a big wooden radio in a living room at night, worried faces, father in shirt sleeves, mother with apron{IN}{NV}",
 'a03':f"a crowded high school classroom in 1942, teenage boys in sweaters at wooden desks turning to look at the window, autumn light{IN}{NV}",
 'a04':f"a long line of young American men in civilian 1940s coats and hats waiting outside a brick government building in winter, breath steaming{NV}",
@@ -42,7 +41,6 @@ IMG={
 'b07':f"{EDH} exhausted, sitting on the ground against a pine tree after a long march, canteen in hand, sweat on his face{ONE}{NV}",
 # P5 pay
 'b08':f"a paymaster officer at a wooden table counting dollar bills into the hand of {ED}, other soldiers waiting in line{IN}{NV}",
-'b09':f"{ED} at a 1940s army post exchange counter buying candy bars and a pack of cigarettes, shelves of goods behind{IN}{NV}",
 'b10':f"a long army barracks at night, two rows of bunks with dozens of sleeping soldiers, one soldier sitting awake on his bunk looking at a small photograph{IN}{NV}",
 'b11':f"{ED} sitting alone on the wooden steps of a barracks at dusk looking at a small photograph of his family, pine trees behind{ONE}{NV}",
 # P6 letter two
@@ -52,7 +50,6 @@ IMG={
 # P7 Queen Mary
 'c01':f"a crowded 1940s railway station platform at night with steam, soldiers in olive uniforms with duffel bags waiting, a steam locomotive far in the background",
 'c02':f"the huge grey-painted ocean liner RMS Queen Mary (three tall funnels painted grey) docked at a New York pier at dusk, long lines of tiny soldiers walking up the gangways",
-'c03':f"the grey troopship Queen Mary with three grey funnels sailing fast alone across a stormy grey Atlantic ocean, big white wake, seen from far away, no other ships",
 'c04':f"the crowded interior of a former luxury liner cabin turned into troop quarters, soldiers sleeping in tall stacks of canvas bunks, elegant wood paneling behind{IN}{NV}",
 'c05':f"soldiers in olive uniforms and life vests crowded at the rail of a ship deck, staring at the grey ocean, wind and spray{NV}",
 'c06':f"a long line of soldiers holding mess tins waiting in a crowded ship galley corridor, steam from big cooking pots{IN}{NV}",
@@ -64,7 +61,6 @@ IMG={
 # P9 V-mail
 'c11':f"{ED} at a table writing on a small special letter sheet with a pencil, candle and helmet beside him{IN}{ONE}{NV}",
 'c12':f"a 1940s army office with a big boxy microfilm camera on a stand, a woman clerk in uniform feeding letter sheets into it{IN}{NV}",
-'c13':f"a twin-engine 1940s cargo plane flying above the clouds over the ocean at sunset, seen from the side, no markings",
 'c14':f"thirty-seven bulging canvas mail sacks piled high in a warehouse next to one single small mail sack on the floor, dramatic light{IN}{NV}",
 'c15':f"a mother in a 1940s dress sitting at a kitchen table holding a small photographic letter with a magnifying glass, lamp light{IN}{ONE}{NV}",
 # P10 replacement
@@ -162,15 +158,15 @@ M=lambda m:('map',m)
 C=lambda d:('info',d)
 P={
 0:[I('z01'),I('z02'),I('z03'),I('z04'),T("YOU'RE 18 AND DRAFTED",'YOUR LIFE AS A GI IN WORLD WAR II'),I('z05')],
-1:[I('a01'),I('a02'),I('a03'),S('10,000,000+','AMERICAN MEN DRAFTED','1940–1946'),I('a04'),C({"k":"bars","title":"WHO FOUGHT? · U.S. MILITARY IN WWII","unit":"%","items":[["DRAFTEES",61.2],["VOLUNTEERS",38.8]],"note":"SOURCE: NATIONAL WWII MUSEUM"}),I('a05')],
+1:[I('a02'),I('a03'),S('10,000,000+','AMERICAN MEN DRAFTED','1940–1946'),I('a04'),C({"k":"bars","title":"WHO FOUGHT? · U.S. MILITARY IN WWII","unit":"%","items":[["DRAFTEES",61.2],["VOLUNTEERS",38.8]],"note":"SOURCE: NATIONAL WWII MUSEUM"}),I('a05')],
 2:[I('a06'),I('a07'),I('a08'),S('4 IN 10','MEN EXAMINED WERE TURNED AWAY','BAD TEETH · EYESIGHT · FLAT FEET'),I('a09')],
 3:[T('LETTER ONE','DEAR MOM · FEBRUARY 1943'),I('a10'),I('a11'),I('a12')],
 4:[I('b01'),I('b02'),I('b03'),S('103 HOURS','WITH THE M1 RIFLE','CAMP WHEELER, GEORGIA · BAYONET: 16 HOURS'),I('b04'),I('b05'),I('b06'),I('b07')],
-5:[S('$50','A MONTH · PRIVATE\'S PAY','FROM JUNE 1942'),I('b08'),I('b09'),I('b10'),I('b11')],
+5:[S('$50','A MONTH · PRIVATE\'S PAY','FROM JUNE 1942'),I('b08'),I('b10'),I('b11')],
 6:[T('LETTER TWO','DEAR DAD · SUMMER 1943'),I('b12'),I('b13'),I('b14')],
-7:[I('c01'),I('c02'),M('atlantic'),I('c03'),S('16,683','PEOPLE ON ONE VOYAGE','QUEEN MARY · JULY 1943'),I('c04'),I('c05'),I('c06')],
+7:[I('c01'),I('c02'),M('atlantic'),S('16,683','PEOPLE ON ONE VOYAGE','QUEEN MARY · JULY 1943'),I('c04'),I('c05'),I('c06')],
 8:[T('LETTER THREE','DEAR MOM · ENGLAND, 1943'),I('c07'),I('c08'),I('c09'),I('c10')],
-9:[I('c11'),I('c12'),I('c13'),C({"k":"bars","title":"150,000 LETTERS","unit":" SACKS","items":[["ORDINARY MAIL",37],["V-MAIL",1]],"note":"SOURCE: SMITHSONIAN NATIONAL POSTAL MUSEUM"}),I('c14'),I('c15')],
+9:[I('c11'),I('c12'),C({"k":"bars","title":"150,000 LETTERS","unit":" SACKS","items":[["ORDINARY MAIL",37],["V-MAIL",1]],"note":"SOURCE: SMITHSONIAN NATIONAL POSTAL MUSEUM"}),I('c14'),I('c15')],
 10:[M('channel'),I('c16'),I('c17'),I('c18'),I('c19'),I('c20')],
 11:[I('c21'),I('c22'),I('c23'),C({"k":"compare","title":"HOW MEN JOINED THE FIGHT","left":"A UNIT","right":"A REPLACEMENT","rows":[["Trained","together","alone"],["Arrived","with friends","among strangers"],["Knew the men","for months","for hours"]]}),I('c24')],
 12:[T('LETTER FOUR','DEAR MOM · FRANCE, 1944'),I('c25'),I('c26'),I('c27'),I('c28')],

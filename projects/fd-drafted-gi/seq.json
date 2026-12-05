@@ -55,66 +55,57 @@
 },
 {
 "kind": "img",
-"dur": 4.59,
+"dur": 5.738,
 "p": 1,
 "j": 0,
-"name": "a01",
-"src": "img/a01.jpg",
+"name": "a02",
+"src": "img/a02.jpg",
 "t0": 25.375
 },
 {
 "kind": "img",
-"dur": 4.59,
+"dur": 5.738,
 "p": 1,
 "j": 1,
-"name": "a02",
-"src": "img/a02.jpg",
-"t0": 29.965
-},
-{
-"kind": "img",
-"dur": 4.59,
-"p": 1,
-"j": 2,
 "name": "a03",
 "src": "img/a03.jpg",
-"t0": 34.555
+"t0": 31.113
 },
 {
 "kind": "stat",
 "dur": 4.5,
 "p": 1,
-"j": 3,
-"src": "clips/h01_3.mp4",
+"j": 2,
+"src": "clips/h01_2.mp4",
 "url": "card.html?k=stat&n=10%2C000%2C000%2B&l=AMERICAN+MEN+DRAFTED&s=1940%E2%80%931946",
-"t0": 39.145
+"t0": 36.851
 },
 {
 "kind": "img",
-"dur": 4.59,
+"dur": 5.738,
 "p": 1,
-"j": 4,
+"j": 3,
 "name": "a04",
 "src": "img/a04.jpg",
-"t0": 43.645
+"t0": 41.351
 },
 {
 "kind": "info",
 "dur": 7.0,
 "p": 1,
-"j": 5,
-"src": "clips/h01_5.mp4",
+"j": 4,
+"src": "clips/h01_4.mp4",
 "url": "infocards.html?d=eyJrIjogImJhcnMiLCAidGl0bGUiOiAiV0hPIEZPVUdIVD8gwrcgVS5TLiBNSUxJVEFSWSBJTiBXV0lJIiwgInVuaXQiOiAiJSIsICJpdGVtcyI6IFtbIkRSQUZURUVTIiwgNjEuMl0sIFsiVk9MVU5URUVSUyIsIDM4LjhdXSwgIm5vdGUiOiAiU09VUkNFOiBOQVRJT05BTCBXV0lJIE1VU0VVTSJ9",
-"t0": 48.235
+"t0": 47.089
 },
 {
 "kind": "img",
-"dur": 4.59,
+"dur": 5.738,
 "p": 1,
-"j": 6,
+"j": 5,
 "name": "a05",
 "src": "img/a05.jpg",
-"t0": 55.235
+"t0": 54.089
 },
 {
 "kind": "img",
@@ -123,7 +114,7 @@
 "j": 0,
 "name": "a06",
 "src": "img/a06.jpg",
-"t0": 59.825
+"t0": 59.827
 },
 {
 "kind": "img",
@@ -132,7 +123,7 @@
 "j": 1,
 "name": "a07",
 "src": "img/a07.jpg",
-"t0": 65.532
+"t0": 65.534
 },
 {
 "kind": "img",
@@ -141,7 +132,7 @@
 "j": 2,
 "name": "a08",
 "src": "img/a08.jpg",
-"t0": 71.239
+"t0": 71.241
 },
 {
 "kind": "stat",
@@ -150,7 +141,7 @@
 "j": 3,
 "src": "clips/h02_3.mp4",
 "url": "card.html?k=stat&n=4+IN+10&l=MEN+EXAMINED+WERE+TURNED+AWAY&s=BAD+TEETH+%C2%B7+EYESIGHT+%C2%B7+FLAT+FEET",
-"t0": 76.946
+"t0": 76.948
 },
 {
 "kind": "img",
@@ -159,7 +150,7 @@
 "j": 4,
 "name": "a09",
 "src": "img/a09.jpg",
-"t0": 81.446
+"t0": 81.448
 },
 {
 "kind": "title",
@@ -168,7 +159,7 @@
 "j": 0,
 "src": "clips/h03_0.mp4",
 "url": "card.html?k=title&n=LETTER+ONE&l=DEAR+MOM+%C2%B7+FEBRUARY+1943",
-"t0": 87.153
+"t0": 87.155
 },
 {
 "kind": "img",
@@ -177,7 +168,7 @@
 "j": 1,
 "name": "a10",
 "src": "img/a10.jpg",
-"t0": 91.153
+"t0": 91.155
 },
 {
 "kind": "img",
@@ -186,7 +177,7 @@
 "j": 2,
 "name": "a11",
 "src": "img/a11.jpg",
-"t0": 95.606
+"t0": 95.608
 },
 {
 "kind": "img",
@@ -195,7 +186,7 @@
 "j": 3,
 "name": "a12",
 "src": "img/a12.jpg",
-"t0": 100.059
+"t0": 100.061
 },
 {
 "kind": "img",
@@ -204,7 +195,7 @@
 "j": 0,
 "name": "b01",
 "src": "img/b01.jpg",
-"t0": 104.512
+"t0": 104.514
 },
 {
 "kind": "img",
@@ -213,7 +204,7 @@
 "j": 1,
 "name": "b02",
 "src": "img/b02.jpg",
-"t0": 108.891
+"t0": 108.893
 },
 {
 "kind": "img",
@@ -222,7 +213,7 @@
 "j": 2,
 "name": "b03",
 "src": "img/b03.jpg",
-"t0": 113.27
+"t0": 113.272
 },
 {
 "kind": "stat",
@@ -231,7 +222,7 @@
 "j": 3,
 "src": "clips/h04_3.mp4",
 "url": "card.html?k=stat&n=103+HOURS&l=WITH+THE+M1+RIFLE&s=CAMP+WHEELER%2C+GEORGIA+%C2%B7+BAYONET%3A+16+HOURS",
-"t0": 117.649
+"t0": 117.651
 },
 {
 "kind": "img",
@@ -240,7 +231,7 @@
 "j": 4,
 "name": "b04",
 "src": "img/b04.jpg",
-"t0": 122.149
+"t0": 122.151
 },
 {
 "kind": "img",
@@ -249,7 +240,7 @@
 "j": 5,
 "name": "b05",
 "src": "img/b05.jpg",
-"t0": 126.528
+"t0": 126.53
 },
 {
 "kind": "img",
@@ -258,7 +249,7 @@
 "j": 6,
 "name": "b06",
 "src": "img/b06.jpg",
-"t0": 130.907
+"t0": 130.909
 },
 {
 "kind": "img",
@@ -267,7 +258,7 @@
 "j": 7,
 "name": "b07",
 "src": "img/b07.jpg",
-"t0": 135.286
+"t0": 135.288
 },
 {
 "kind": "stat",
@@ -276,43 +267,34 @@
 "j": 0,
 "src": "clips/h05_0.mp4",
 "url": "card.html?k=stat&n=%2450&l=A+MONTH+%C2%B7+PRIVATE%27S+PAY&s=FROM+JUNE+1942",
-"t0": 139.665
+"t0": 139.667
 },
 {
 "kind": "img",
-"dur": 3.459,
+"dur": 4.612,
 "p": 5,
 "j": 1,
 "name": "b08",
 "src": "img/b08.jpg",
-"t0": 144.165
+"t0": 144.167
 },
 {
 "kind": "img",
-"dur": 3.459,
+"dur": 4.612,
 "p": 5,
 "j": 2,
-"name": "b09",
-"src": "img/b09.jpg",
-"t0": 147.624
-},
-{
-"kind": "img",
-"dur": 3.459,
-"p": 5,
-"j": 3,
 "name": "b10",
 "src": "img/b10.jpg",
-"t0": 151.083
+"t0": 148.779
 },
 {
 "kind": "img",
-"dur": 3.459,
+"dur": 4.612,
 "p": 5,
-"j": 4,
+"j": 3,
 "name": "b11",
 "src": "img/b11.jpg",
-"t0": 154.542
+"t0": 153.391
 },
 {
 "kind": "title",
@@ -321,7 +303,7 @@
 "j": 0,
 "src": "clips/h06_0.mp4",
 "url": "card.html?k=title&n=LETTER+TWO&l=DEAR+DAD+%C2%B7+SUMMER+1943",
-"t0": 158.001
+"t0": 158.003
 },
 {
 "kind": "img",
@@ -330,7 +312,7 @@
 "j": 1,
 "name": "b12",
 "src": "img/b12.jpg",
-"t0": 162.001
+"t0": 162.003
 },
 {
 "kind": "img",
@@ -339,7 +321,7 @@
 "j": 2,
 "name": "b13",
 "src": "img/b13.jpg",
-"t0": 166.833
+"t0": 166.835
 },
 {
 "kind": "img",
@@ -348,25 +330,25 @@
 "j": 3,
 "name": "b14",
 "src": "img/b14.jpg",
-"t0": 171.665
+"t0": 171.667
 },
 {
 "kind": "img",
-"dur": 3.494,
+"dur": 4.192,
 "p": 7,
 "j": 0,
 "name": "c01",
 "src": "img/c01.jpg",
-"t0": 176.497
+"t0": 176.499
 },
 {
 "kind": "img",
-"dur": 3.494,
+"dur": 4.192,
 "p": 7,
 "j": 1,
 "name": "c02",
 "src": "img/c02.jpg",
-"t0": 179.991
+"t0": 180.691
 },
 {
 "kind": "map",
@@ -375,52 +357,43 @@
 "j": 2,
 "src": "clips/h07_2.mp4",
 "url": "map.html?m=atlantic",
-"t0": 183.485
-},
-{
-"kind": "img",
-"dur": 3.494,
-"p": 7,
-"j": 3,
-"name": "c03",
-"src": "img/c03.jpg",
-"t0": 190.485
+"t0": 184.883
 },
 {
 "kind": "stat",
 "dur": 4.5,
 "p": 7,
-"j": 4,
-"src": "clips/h07_4.mp4",
+"j": 3,
+"src": "clips/h07_3.mp4",
 "url": "card.html?k=stat&n=16%2C683&l=PEOPLE+ON+ONE+VOYAGE&s=QUEEN+MARY+%C2%B7+JULY+1943",
-"t0": 193.979
+"t0": 191.883
 },
 {
 "kind": "img",
-"dur": 3.494,
+"dur": 4.192,
 "p": 7,
-"j": 5,
+"j": 4,
 "name": "c04",
 "src": "img/c04.jpg",
-"t0": 198.479
+"t0": 196.383
 },
 {
 "kind": "img",
-"dur": 3.494,
+"dur": 4.192,
 "p": 7,
-"j": 6,
+"j": 5,
 "name": "c05",
 "src": "img/c05.jpg",
-"t0": 201.973
+"t0": 200.575
 },
 {
 "kind": "img",
-"dur": 3.494,
+"dur": 4.192,
 "p": 7,
-"j": 7,
+"j": 6,
 "name": "c06",
 "src": "img/c06.jpg",
-"t0": 205.467
+"t0": 204.767
 },
 {
 "kind": "title",
@@ -429,7 +402,7 @@
 "j": 0,
 "src": "clips/h08_0.mp4",
 "url": "card.html?k=title&n=LETTER+THREE&l=DEAR+MOM+%C2%B7+ENGLAND%2C+1943",
-"t0": 208.961
+"t0": 208.959
 },
 {
 "kind": "img",
@@ -438,7 +411,7 @@
 "j": 1,
 "name": "c07",
 "src": "img/c07.jpg",
-"t0": 212.961
+"t0": 212.959
 },
 {
 "kind": "img",
@@ -447,7 +420,7 @@
 "j": 2,
 "name": "c08",
 "src": "img/c08.jpg",
-"t0": 216.851
+"t0": 216.849
 },
 {
 "kind": "img",
@@ -456,7 +429,7 @@
 "j": 3,
 "name": "c09",
 "src": "img/c09.jpg",
-"t0": 220.741
+"t0": 220.739
 },
 {
 "kind": "img",
@@ -465,61 +438,52 @@
 "j": 4,
 "name": "c10",
 "src": "img/c10.jpg",
-"t0": 224.631
+"t0": 224.629
 },
 {
 "kind": "img",
-"dur": 5.026,
+"dur": 6.282,
 "p": 9,
 "j": 0,
 "name": "c11",
 "src": "img/c11.jpg",
-"t0": 228.521
+"t0": 228.519
 },
 {
 "kind": "img",
-"dur": 5.026,
+"dur": 6.282,
 "p": 9,
 "j": 1,
 "name": "c12",
 "src": "img/c12.jpg",
-"t0": 233.547
-},
-{
-"kind": "img",
-"dur": 5.026,
-"p": 9,
-"j": 2,
-"name": "c13",
-"src": "img/c13.jpg",
-"t0": 238.573
+"t0": 234.801
 },
 {
 "kind": "info",
 "dur": 7.0,
 "p": 9,
-"j": 3,
-"src": "clips/h09_3.mp4",
+"j": 2,
+"src": "clips/h09_2.mp4",
 "url": "infocards.html?d=eyJrIjogImJhcnMiLCAidGl0bGUiOiAiMTUwLDAwMCBMRVRURVJTIiwgInVuaXQiOiAiIFNBQ0tTIiwgIml0ZW1zIjogW1siT1JESU5BUlkgTUFJTCIsIDM3XSwgWyJWLU1BSUwiLCAxXV0sICJub3RlIjogIlNPVVJDRTogU01JVEhTT05JQU4gTkFUSU9OQUwgUE9TVEFMIE1VU0VVTSJ9",
-"t0": 243.599
+"t0": 241.083
 },
 {
 "kind": "img",
-"dur": 5.026,
+"dur": 6.282,
 "p": 9,
-"j": 4,
+"j": 3,
 "name": "c14",
 "src": "img/c14.jpg",
-"t0": 250.599
+"t0": 248.083
 },
 {
 "kind": "img",
-"dur": 5.026,
+"dur": 6.282,
 "p": 9,
-"j": 5,
+"j": 4,
 "name": "c15",
 "src": "img/c15.jpg",
-"t0": 255.625
+"t0": 254.365
 },
 {
 "kind": "map",
@@ -528,7 +492,7 @@
 "j": 0,
 "src": "clips/h10_0.mp4",
 "url": "map.html?m=channel",
-"t0": 260.651
+"t0": 260.647
 },
 {
 "kind": "img",
@@ -537,7 +501,7 @@
 "j": 1,
 "name": "c16",
 "src": "img/c16.jpg",
-"t0": 267.651
+"t0": 267.647
 },
 {
 "kind": "img",
@@ -546,7 +510,7 @@
 "j": 2,
 "name": "c17",
 "src": "img/c17.jpg",
-"t0": 271.673
+"t0": 271.669
 },
 {
 "kind": "img",
@@ -555,7 +519,7 @@
 "j": 3,
 "name": "c18",
 "src": "img/c18.jpg",
-"t0": 275.695
+"t0": 275.691
 },
 {
 "kind": "img",
@@ -564,7 +528,7 @@
 "j": 4,
 "name": "c19",
 "src": "img/c19.jpg",
-"t0": 279.717
+"t0": 279.713
 },
 {
 "kind": "img",
@@ -573,7 +537,7 @@
 "j": 5,
 "name": "c20",
 "src": "img/c20.jpg",
-"t0": 283.739
+"t0": 283.735
 },
 {
 "kind": "img",
@@ -582,7 +546,7 @@
 "j": 0,
 "name": "c21",
 "src": "img/c21.jpg",
-"t0": 287.761
+"t0": 287.757
 },
 {
 "kind": "img",
@@ -591,7 +555,7 @@
 "j": 1,
 "name": "c22",
 "src": "img/c22.jpg",
-"t0": 293.272
+"t0": 293.268
 },
 {
 "kind": "img",
@@ -600,7 +564,7 @@
 "j": 2,
 "name": "c23",
 "src": "img/c23.jpg",
-"t0": 298.783
+"t0": 298.779
 },
 {
 "kind": "info",
@@ -609,7 +573,7 @@
 "j": 3,
 "src": "clips/h11_3.mp4",
 "url": "infocards.html?d=eyJrIjogImNvbXBhcmUiLCAidGl0bGUiOiAiSE9XIE1FTiBKT0lORUQgVEhFIEZJR0hUIiwgImxlZnQiOiAiQSBVTklUIiwgInJpZ2h0IjogIkEgUkVQTEFDRU1FTlQiLCAicm93cyI6IFtbIlRyYWluZWQiLCAidG9nZXRoZXIiLCAiYWxvbmUiXSwgWyJBcnJpdmVkIiwgIndpdGggZnJpZW5kcyIsICJhbW9uZyBzdHJhbmdlcnMiXSwgWyJLbmV3IHRoZSBtZW4iLCAiZm9yIG1vbnRocyIsICJmb3IgaG91cnMiXV19",
-"t0": 304.294
+"t0": 304.29
 },
 {
 "kind": "img",
@@ -618,7 +582,7 @@
 "j": 4,
 "name": "c24",
 "src": "img/c24.jpg",
-"t0": 311.294
+"t0": 311.29
 },
 {
 "kind": "title",
@@ -627,7 +591,7 @@
 "j": 0,
 "src": "clips/h12_0.mp4",
 "url": "card.html?k=title&n=LETTER+FOUR&l=DEAR+MOM+%C2%B7+FRANCE%2C+1944",
-"t0": 316.805
+"t0": 316.801
 },
 {
 "kind": "img",
@@ -636,7 +600,7 @@
 "j": 1,
 "name": "c25",
 "src": "img/c25.jpg",
-"t0": 320.805
+"t0": 320.801
 },
 {
 "kind": "img",
@@ -645,7 +609,7 @@
 "j": 2,
 "name": "c26",
 "src": "img/c26.jpg",
-"t0": 324.888
+"t0": 324.884
 },
 {
 "kind": "img",
@@ -654,7 +618,7 @@
 "j": 3,
 "name": "c27",
 "src": "img/c27.jpg",
-"t0": 328.971
+"t0": 328.967
 },
 {
 "kind": "img",
@@ -663,7 +627,7 @@
 "j": 4,
 "name": "c28",
 "src": "img/c28.jpg",
-"t0": 333.054
+"t0": 333.05
 },
 {
 "kind": "img",
@@ -672,7 +636,7 @@
 "j": 0,
 "name": "c29",
 "src": "img/c29.jpg",
-"t0": 337.137
+"t0": 337.133
 },
 {
 "kind": "img",
@@ -681,7 +645,7 @@
 "j": 1,
 "name": "c30",
 "src": "img/c30.jpg",
-"t0": 342.784
+"t0": 342.78
 },
 {
 "kind": "img",
@@ -690,7 +654,7 @@
 "j": 2,
 "name": "c31",
 "src": "img/c31.jpg",
-"t0": 348.431
+"t0": 348.427
 },
 {
 "kind": "img",
@@ -699,7 +663,7 @@
 "j": 3,
 "name": "c32",
 "src": "img/c32.jpg",
-"t0": 354.078
+"t0": 354.074
 },
 {
 "kind": "img",
@@ -708,7 +672,7 @@
 "j": 0,
 "name": "c33",
 "src": "img/c33.jpg",
-"t0": 359.725
+"t0": 359.721
 },
 {
 "kind": "stat",
@@ -717,7 +681,7 @@
 "j": 1,
 "src": "clips/h14_1.mp4",
 "url": "card.html?k=stat&n=%E2%89%882%2C800&l=CALORIES+A+DAY&s=THREE+K-RATION+MEALS",
-"t0": 367.399
+"t0": 367.395
 },
 {
 "kind": "img",
@@ -726,7 +690,7 @@
 "j": 2,
 "name": "c34",
 "src": "img/c34.jpg",
-"t0": 371.899
+"t0": 371.895
 },
 {
 "kind": "img",
@@ -735,7 +699,7 @@
 "j": 3,
 "name": "c35",
 "src": "img/c35.jpg",
-"t0": 379.573
+"t0": 379.569
 },
 {
 "kind": "img",
@@ -744,7 +708,7 @@
 "j": 0,
 "name": "c36",
 "src": "img/c36.jpg",
-"t0": 387.247
+"t0": 387.243
 },
 {
 "kind": "img",
@@ -753,7 +717,7 @@
 "j": 1,
 "name": "c37",
 "src": "img/c37.jpg",
-"t0": 394.56
+"t0": 394.556
 },
 {
 "kind": "stat",
@@ -762,7 +726,7 @@
 "j": 2,
 "src": "clips/h15_2.mp4",
 "url": "card.html?k=stat&n=17%2C500&l=CASES+OF+TRENCH+FOOT&s=U.S.+ARMY+IN+EUROPE+%C2%B7+BY+DEC.+12%2C+1944",
-"t0": 401.873
+"t0": 401.869
 },
 {
 "kind": "img",
@@ -771,7 +735,7 @@
 "j": 3,
 "name": "c38",
 "src": "img/c38.jpg",
-"t0": 406.373
+"t0": 406.369
 },
 {
 "kind": "img",
@@ -780,7 +744,7 @@
 "j": 4,
 "name": "c39",
 "src": "img/c39.jpg",
-"t0": 413.686
+"t0": 413.682
 },
 {
 "kind": "title",
@@ -789,7 +753,7 @@
 "j": 0,
 "src": "clips/h16_0.mp4",
 "url": "card.html?k=title&n=LETTER+FIVE&l=DEAR+MOM+%C2%B7+DECEMBER+1944",
-"t0": 420.999
+"t0": 420.995
 },
 {
 "kind": "img",
@@ -798,7 +762,7 @@
 "j": 1,
 "name": "c40",
 "src": "img/c40.jpg",
-"t0": 424.999
+"t0": 424.995
 },
 {
 "kind": "img",
@@ -807,7 +771,7 @@
 "j": 2,
 "name": "c41",
 "src": "img/c41.jpg",
-"t0": 429.587
+"t0": 429.583
 },
 {
 "kind": "img",
@@ -816,7 +780,7 @@
 "j": 0,
 "name": "d01",
 "src": "img/d01.jpg",
-"t0": 434.175
+"t0": 434.171
 },
 {
 "kind": "img",
@@ -825,7 +789,7 @@
 "j": 1,
 "name": "d02",
 "src": "img/d02.jpg",
-"t0": 437.555
+"t0": 437.551
 },
 {
 "kind": "map",
@@ -834,7 +798,7 @@
 "j": 2,
 "src": "clips/h17_2.mp4",
 "url": "map.html?m=bulge",
-"t0": 440.935
+"t0": 440.931
 },
 {
 "kind": "img",
@@ -843,7 +807,7 @@
 "j": 3,
 "name": "d03",
 "src": "img/d03.jpg",
-"t0": 447.935
+"t0": 447.931
 },
 {
 "kind": "img",
@@ -852,7 +816,7 @@
 "j": 4,
 "name": "d04",
 "src": "img/d04.jpg",
-"t0": 451.315
+"t0": 451.311
 },
 {
 "kind": "img",
@@ -861,7 +825,7 @@
 "j": 5,
 "name": "d05",
 "src": "img/d05.jpg",
-"t0": 454.695
+"t0": 454.691
 },
 {
 "kind": "img",
@@ -870,7 +834,7 @@
 "j": 6,
 "name": "d06",
 "src": "img/d06.jpg",
-"t0": 458.075
+"t0": 458.071
 },
 {
 "kind": "img",
@@ -879,7 +843,7 @@
 "j": 0,
 "name": "d07",
 "src": "img/d07.jpg",
-"t0": 461.455
+"t0": 461.451
 },
 {
 "kind": "stat",
@@ -888,7 +852,7 @@
 "j": 1,
 "src": "clips/h18_1.mp4",
 "url": "card.html?k=stat&n=%E2%89%8875%2C000&l=AMERICAN+CASUALTIES&s=BATTLE+OF+THE+BULGE+%C2%B7+19%2C000%2B+KILLED",
-"t0": 465.287
+"t0": 465.283
 },
 {
 "kind": "img",
@@ -897,7 +861,7 @@
 "j": 2,
 "name": "d08",
 "src": "img/d08.jpg",
-"t0": 469.787
+"t0": 469.783
 },
 {
 "kind": "img",
@@ -906,7 +870,7 @@
 "j": 3,
 "name": "d09",
 "src": "img/d09.jpg",
-"t0": 473.619
+"t0": 473.615
 },
 {
 "kind": "img",
@@ -915,7 +879,7 @@
 "j": 4,
 "name": "d10",
 "src": "img/d10.jpg",
-"t0": 477.451
+"t0": 477.447
 },
 {
 "kind": "title",
@@ -924,7 +888,7 @@
 "j": 0,
 "src": "clips/h19_0.mp4",
 "url": "card.html?k=title&n=LETTER+SIX&l=DEAR+MOM+%C2%B7+JANUARY+1945",
-"t0": 481.283
+"t0": 481.279
 },
 {
 "kind": "img",
@@ -933,7 +897,7 @@
 "j": 1,
 "name": "d11",
 "src": "img/d11.jpg",
-"t0": 485.283
+"t0": 485.279
 },
 {
 "kind": "img",
@@ -942,7 +906,7 @@
 "j": 2,
 "name": "d12",
 "src": "img/d12.jpg",
-"t0": 489.5
+"t0": 489.496
 },
 {
 "kind": "img",
@@ -951,7 +915,7 @@
 "j": 3,
 "name": "d13",
 "src": "img/d13.jpg",
-"t0": 493.717
+"t0": 493.713
 },
 {
 "kind": "img",
@@ -960,7 +924,7 @@
 "j": 4,
 "name": "d14",
 "src": "img/d14.jpg",
-"t0": 497.934
+"t0": 497.93
 },
 {
 "kind": "img",
@@ -969,7 +933,7 @@
 "j": 0,
 "name": "d15",
 "src": "img/d15.jpg",
-"t0": 502.151
+"t0": 502.147
 },
 {
 "kind": "img",
@@ -978,7 +942,7 @@
 "j": 1,
 "name": "d16",
 "src": "img/d16.jpg",
-"t0": 507.37
+"t0": 507.366
 },
 {
 "kind": "img",
@@ -987,7 +951,7 @@
 "j": 2,
 "name": "d17",
 "src": "img/d17.jpg",
-"t0": 512.589
+"t0": 512.585
 },
 {
 "kind": "img",
@@ -996,7 +960,7 @@
 "j": 3,
 "name": "d18",
 "src": "img/d18.jpg",
-"t0": 517.808
+"t0": 517.804
 },
 {
 "kind": "img",
@@ -1005,7 +969,7 @@
 "j": 0,
 "name": "d19",
 "src": "img/d19.jpg",
-"t0": 523.027
+"t0": 523.023
 },
 {
 "kind": "img",
@@ -1014,7 +978,7 @@
 "j": 1,
 "name": "d20",
 "src": "img/d20.jpg",
-"t0": 527.973
+"t0": 527.969
 },
 {
 "kind": "title",
@@ -1023,7 +987,7 @@
 "j": 2,
 "src": "clips/h21_2.mp4",
 "url": "card.html?k=title&n=LETTER+SEVEN&l=DEAR+MOM+%C2%B7+MAY+1945",
-"t0": 532.919
+"t0": 532.915
 },
 {
 "kind": "img",
@@ -1032,7 +996,7 @@
 "j": 3,
 "name": "d21",
 "src": "img/d21.jpg",
-"t0": 536.919
+"t0": 536.915
 },
 {
 "kind": "img",
@@ -1041,7 +1005,7 @@
 "j": 0,
 "name": "d22",
 "src": "img/d22.jpg",
-"t0": 541.865
+"t0": 541.861
 },
 {
 "kind": "info",
@@ -1050,7 +1014,7 @@
 "j": 1,
 "src": "clips/h22_1.mp4",
 "url": "infocards.html?d=eyJrIjogImNvbXBhcmUiLCAidGl0bGUiOiAiVEhFIFBPSU5UIFNZU1RFTSDCtyAxOTQ1IiwgImxlZnQiOiAiUE9JTlRTIiwgInJpZ2h0IjogIkVERElFIiwgInJvd3MiOiBbWyJNb250aCBpbiB1bmlmb3JtIiwgIjEiLCAiMjciXSwgWyJNb250aCBvdmVyc2VhcyIsICIxIiwgIjE5Il0sIFsiQ29tYmF0IHN0YXIiLCAiNSIsICIyMCJdLCBbIlB1cnBsZSBIZWFydCIsICI1IiwgIjUiXSwgWyJUT1RBTCDCtyBORUVERUQgODUiLCAiIiwgIjcxIl1dfQ==",
-"t0": 548.5
+"t0": 548.496
 },
 {
 "kind": "img",
@@ -1059,7 +1023,7 @@
 "j": 2,
 "name": "d23",
 "src": "img/d23.jpg",
-"t0": 555.5
+"t0": 555.496
 },
 {
 "kind": "img",
@@ -1068,7 +1032,7 @@
 "j": 3,
 "name": "d24",
 "src": "img/d24.jpg",
-"t0": 562.135
+"t0": 562.131
 },
 {
 "kind": "img",
@@ -1077,7 +1041,7 @@
 "j": 0,
 "name": "d25",
 "src": "img/d25.jpg",
-"t0": 568.77
+"t0": 568.766
 },
 {
 "kind": "img",
@@ -1086,7 +1050,7 @@
 "j": 1,
 "name": "d26",
 "src": "img/d26.jpg",
-"t0": 574.522
+"t0": 574.518
 },
 {
 "kind": "img",
@@ -1095,7 +1059,7 @@
 "j": 2,
 "name": "d27",
 "src": "img/d27.jpg",
-"t0": 580.274
+"t0": 580.27
 },
 {
 "kind": "img",
@@ -1104,7 +1068,7 @@
 "j": 3,
 "name": "d28",
 "src": "img/d28.jpg",
-"t0": 586.026
+"t0": 586.022
 },
 {
 "kind": "img",
@@ -1113,7 +1077,7 @@
 "j": 0,
 "name": "d29",
 "src": "img/d29.jpg",
-"t0": 591.778
+"t0": 591.774
 },
 {
 "kind": "info",
@@ -1122,7 +1086,7 @@
 "j": 1,
 "src": "clips/h24_1.mp4",
 "url": "infocards.html?d=eyJrIjogInRpbWVsaW5lIiwgInRpdGxlIjogIkVERElFJ1MgV0FSIiwgIml0ZW1zIjogW1siMTk0MyIsICJEcmFmdGVkIGF0IDE4Il0sIFsiMTk0MyIsICJRdWVlbiBNYXJ5IHRvIEJyaXRhaW4iXSwgWyIxOTQ0IiwgIkZyYW5jZSDCtyB0aGUgQnVsZ2UiXSwgWyIxOTQ1IiwgIkdlcm1hbnkgwrcgaG9tZSJdXX0=",
-"t0": 595.872
+"t0": 595.868
 },
 {
 "kind": "img",
@@ -1131,7 +1095,7 @@
 "j": 2,
 "name": "d30",
 "src": "img/d30.jpg",
-"t0": 602.872
+"t0": 602.868
 },
 {
 "kind": "img",
@@ -1140,7 +1104,7 @@
 "j": 3,
 "name": "d31",
 "src": "img/d31.jpg",
-"t0": 606.966
+"t0": 606.962
 },
 {
 "kind": "img",
@@ -1149,7 +1113,7 @@
 "j": 4,
 "name": "d32",
 "src": "img/d32.jpg",
-"t0": 611.06
+"t0": 611.056
 },
 {
 "kind": "title",
@@ -1158,7 +1122,7 @@
 "j": 0,
 "src": "clips/h25_0.mp4",
 "url": "card.html?k=title&n=LETTER+EIGHT&l=THE+GI+BILL+%C2%B7+1946",
-"t0": 615.154
+"t0": 615.15
 },
 {
 "kind": "img",
@@ -1167,7 +1131,7 @@
 "j": 1,
 "name": "d33",
 "src": "img/d33.jpg",
-"t0": 619.154
+"t0": 619.15
 },
 {
 "kind": "img",
@@ -1176,7 +1140,7 @@
 "j": 2,
 "name": "d34",
 "src": "img/d34.jpg",
-"t0": 624.035
+"t0": 624.031
 },
 {
 "kind": "stat",
@@ -1185,7 +1149,7 @@
 "j": 3,
 "src": "clips/h25_3.mp4",
 "url": "card.html?k=stat&n=%E2%89%888%2C000%2C000&l=VETERANS+USED+ITS+EDUCATION+BENEFITS&s=THE+GI+BILL+%C2%B7+SIGNED+JUNE+22%2C+1944",
-"t0": 628.916
+"t0": 628.912
 },
 {
 "kind": "img",
@@ -1194,7 +1158,7 @@
 "j": 4,
 "name": "d35",
 "src": "img/d35.jpg",
-"t0": 633.416
+"t0": 633.412
 },
 {
 "kind": "img",
@@ -1203,7 +1167,7 @@
 "j": 5,
 "name": "d36",
 "src": "img/d36.jpg",
-"t0": 638.297
+"t0": 638.293
 },
 {
 "kind": "img",
@@ -1212,7 +1176,7 @@
 "j": 0,
 "name": "d37",
 "src": "img/d37.jpg",
-"t0": 643.178
+"t0": 643.174
 },
 {
 "kind": "img",
@@ -1221,7 +1185,7 @@
 "j": 1,
 "name": "d38",
 "src": "img/d38.jpg",
-"t0": 652.036
+"t0": 652.032
 },
 {
 "kind": "stat",
@@ -1230,7 +1194,7 @@
 "j": 2,
 "src": "clips/h26_2.mp4",
 "url": "card.html?k=stat&n=407%2C316&l=AMERICAN+MILITARY+DEAD&s=WORLD+WAR+II",
-"t0": 660.894
+"t0": 660.89
 },
 {
 "kind": "img",
@@ -1239,7 +1203,7 @@
 "j": 3,
 "name": "d39",
 "src": "img/d39.jpg",
-"t0": 665.394
+"t0": 665.39
 },
 {
 "kind": "img",
@@ -1248,7 +1212,7 @@
 "j": 4,
 "name": "d40",
 "src": "img/d40.jpg",
-"t0": 674.252
+"t0": 674.248
 },
 {
 "kind": "img",
@@ -1257,7 +1221,7 @@
 "j": 0,
 "name": "d41",
 "src": "img/d41.jpg",
-"t0": 683.11
+"t0": 683.106
 },
 {
 "kind": "img",
@@ -1266,7 +1230,7 @@
 "j": 1,
 "name": "d42",
 "src": "img/d42.jpg",
-"t0": 688.394
+"t0": 688.39
 },
 {
 "kind": "img",
@@ -1275,7 +1239,7 @@
 "j": 2,
 "name": "d43",
 "src": "img/d43.jpg",
-"t0": 693.678
+"t0": 693.674
 },
 {
 "kind": "end",
@@ -1284,6 +1248,6 @@
 "j": 3,
 "src": "clips/h27_3.mp4",
 "url": "card.html?k=title&n=FRONTLINE+DAYS&l=SUBSCRIBE+%C2%B7+NEXT%3A+LIFE+IN+A+GERMAN+STALAG",
-"t0": 698.962
+"t0": 698.958
 }
 ]

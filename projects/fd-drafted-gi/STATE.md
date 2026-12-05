@@ -14,7 +14,7 @@
 - [x] 2 ssenari
 - [x] 3 promptlar (115 kadr × 3 = 345 namizəd)
 - [x] 4 şəkillər (Modal, 345 namizəd img_modal/)
-- [ ] 5 yoxlayıcı seçimi (picks.json)
+- [x] 5 yoxlayıcı seçimi (picks.json) — raund 2: 19 kadr×4, 15 seçildi; a01,b09,c03,c13 hamısı BAD → kadrlar çıxarıldı (111 şəkil)
 - [x] 6 səs (aud/timeline.json, 703 s; vo.wav lokal — itərsə tts.py GAP=1.3)
 - [ ] 7 canlı kliplər
 - [ ] 8 render
@@ -25,3 +25,4 @@
 - heartbeat 03:12: Modal şəkillər hələ gedir
 - heartbeat 03:39: Modal şəkillər hələ gedir (uzun çəkir)
 - 5 raund 1: 345 namizəd yoxlandı (137 BAD), 96 kadr seçildi (picks.json); 19 kadr raund 2-də (prompts_r2.json → img_r2, _3.._6)
+- LTX yoxlama: OK c05,c35,d05; BAD b06,c07,c29,c36,d19,z04 (atılır). Wan gözlənilir. clips_ok.json
