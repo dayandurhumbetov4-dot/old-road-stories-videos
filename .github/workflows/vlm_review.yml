@@ -1,0 +1,27 @@
+name: vlm-review
+on:
+  workflow_dispatch:
+    inputs:
+      project: {description: "projects/<name>", required: true}
+      dirs: {description: "comma-separated image folders", required: true, default: "img_modal"}
+      scenes: {description: "comma-separated scene json files (optional)", required: false, default: ""}
+      out: {description: "output json in the project", required: false, default: "vlm_review.json"}
+      model: {description: "HF model id", required: false, default: "Qwen/Qwen3-VL-8B-Instruct"}
+permissions: {contents: write}
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q modal
+      - run: modal run scripts/modal_vlm.py --project "${{ inputs.project }}" --dirs "${{ inputs.dirs }}" --scenes "${{ inputs.scenes }}" --out "${{ inputs.out }}" --model "${{ inputs.model }}"
+        env:
+          MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
+          MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
+      - run: |
+          git config user.name "github-actions" && git config user.email "actions@github.com"
+          git add "projects/${{ inputs.project }}/${{ inputs.out }}" && git commit -m "vlm-review: ${{ inputs.project }}" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
