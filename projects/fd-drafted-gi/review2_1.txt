@@ -1,0 +1,27 @@
+### c33  (candidates: img_r2/c33_3.jpg, img_r2/c33_4.jpg, img_r2/c33_5.jpg, img_r2/c33_6.jpg)
+INTENDED SCENE: a few small plain brown waxed cardboard boxes, small unlabeled metal tins and square crackers lying on a muddy log in a forest, nobody, plain packaging with no printing and no writing, no cars, no trucks, no vehicles, no trains
+
+### c38  (candidates: img_r2/c38_3.jpg, img_r2/c38_4.jpg, img_r2/c38_5.jpg, img_r2/c38_6.jpg)
+INTENDED SCENE: a row of cots inside a canvas army field hospital tent, wounded soldiers lying under grey blankets, one army nurse walking between them, lantern light, indoors, no cars, no trucks, no vehicles, no trains
+
+### c41  (candidates: img_r2/c41_3.jpg, img_r2/c41_4.jpg, img_r2/c41_5.jpg, img_r2/c41_6.jpg)
+INTENDED SCENE: an empty cozy 1940s living room at Christmas, a small decorated tree, a cake on a table, an empty armchair, snow falling outside the window, nobody in the room, no people, indoors, no cars, no trucks, no vehicles, no trains
+
+### d02  (candidates: img_r2/d02_3.jpg, img_r2/d02_4.jpg, img_r2/d02_5.jpg, img_r2/d02_6.jpg)
+INTENDED SCENE: a dark snowy pine forest horizon before dawn seen from very far away, the sky lit by many orange flashes of distant artillery fire, nobody visible, no cars, no trucks, no vehicles, no trains
+
+### d17  (candidates: img_r2/d17_3.jpg, img_r2/d17_4.jpg, img_r2/d17_5.jpg, img_r2/d17_6.jpg)
+INTENDED SCENE: a skinny eighteen-year-old American soldier named Eddie (thin clean-shaven boyish face, short light brown hair, freckles, slightly big ears) bareheaded, holding his one steel helmet in both hands, standing alone in front of a tall barbed wire fence and a wooden watchtower on a grey day, shocked face, only one person, no cars, no trucks, no vehicles, no trains
+
+### d20  (candidates: img_r2/d20_3.jpg, img_r2/d20_4.jpg, img_r2/d20_5.jpg, img_r2/d20_6.jpg)
+INTENDED SCENE: a skinny eighteen-year-old American soldier named Eddie (thin clean-shaven boyish face, short light brown hair, freckles, slightly big ears), bareheaded with short light brown hair and no helmet, sitting in the middle of an empty sunny country road, eyes closed, smiling, exhausted, green fields, only one person, no cars, no trucks, no vehicles, no trains
+
+### d30  (candidates: img_r2/d30_3.jpg, img_r2/d30_4.jpg, img_r2/d30_5.jpg, img_r2/d30_6.jpg)
+INTENDED SCENE: a mother in a long 1940s winter coat and hat running with open arms along a snowy train station platform, steam clouds behind her, seen from the front, no signs
+
+### d31  (candidates: img_r2/d31_3.jpg, img_r2/d31_4.jpg, img_r2/d31_5.jpg, img_r2/d31_6.jpg)
+INTENDED SCENE: an older woman about fifty years old with grey hair in a winter coat hugging her son a skinny eighteen-year-old American soldier named Eddie (thin clean-shaven boyish face, short light brown hair, freckles, slightly big ears) in an army overcoat on a snowy station platform, mother and son, she is much older and shorter than him, no cars, no trucks, no vehicles, no trains
+
+### d38  (candidates: img_r2/d38_3.jpg, img_r2/d38_4.jpg, img_r2/d38_5.jpg, img_r2/d38_6.jpg)
+INTENDED SCENE: rows of white marble crosses on green grass in a quiet military cemetery in Europe under a soft evening sky, trees, empty cemetery, no people, no cars, no trucks, no vehicles, no trains
+
