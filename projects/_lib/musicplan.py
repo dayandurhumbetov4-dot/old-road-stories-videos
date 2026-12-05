@@ -12,6 +12,8 @@ usage:
   cues = [dict(at=0.0, dur=32, file='sfx/m_Stormfront.mp3', ss=0, level='cue'), ...]
   level: 'cue' (A üslubu, diktor altında aydın: ~-23 dB orta) | 'bed' (B üslubu: ~-27 dB) | 'sting' (qısa vurğu: ~-21 dB)
 Qaytarır: ffmpeg filter_complex hissəsi ([music] etiketi ilə) və əlavə '-i' arqumentləri.
+Miksdə sidechain-dən SONRAKI musiqini ayrıca yaz: ...[md]asplit=2[md][mo] ... -map [mo] aud/music_only.wav
+sonra check_levels(cues,'aud/music_only.wav') — hər cue -31…-20 dB olmalıdır (TOPICS.md MUSİQİ QAYDASI).
 Ducking yumşaqdır — musiqi diktor danışanda da EŞİDİLİR (ölçülüb: cue ≈ -25 dB, diktor ≈ -14 dB; köhnə ratio=10 sidechain musiqini -36…-90 dB-ə salıb itirirdi — "Stalin's Copy"-də musiqi eşidilmirdi).
 """
 import subprocess,re
@@ -33,3 +35,13 @@ def music_filter(cues,T,i0):
     return ';'.join(flt),ins
 # Miksdə: [music][vo_key]sidechaincompress=threshold=0.2:ratio=1.6:attack=30:release=700[md]  (vo_key = YALNIZ diktor, effektlər DEYİL)
 SC="sidechaincompress=threshold=0.2:ratio=1.6:attack=30:release=700"
+
+def check_levels(cues, music_wav):
+    """Hər cue-nun ortasından 10 san ölçür; -31 dB-dən aşağı = EŞİDİLMİR (xəta)."""
+    out=[];bad=[]
+    for c in cues:
+        mid=max(c['at'], c['at']+c['dur']/2-5); db=mean_db(music_wav, mid, min(10, c['dur']))
+        out.append((round(c['at'],1), db));
+        if db < -31 or db > -20: bad.append((c['at'], db))
+    print('musiqi cue səviyyələri:', out); assert not bad, f'musiqi səviyyəsi qayda xaricində: {bad}'
+    return out
