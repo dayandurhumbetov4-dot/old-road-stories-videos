@@ -20,12 +20,13 @@ Look carefully at every person and every vehicle. Answer BAD only for defects an
 Parked cars without drivers are fine. Small distant figures that are simply small are fine.
 Reply ONLY with JSON: {"verdict":"OK" or "BAD","issue":"short reason, empty if OK"}"""
 
-@app.function(image=image, volumes={"/cache": vol}, cpu=4, memory=16384, timeout=3600)
+@app.function(image=image, volumes={"/cache": vol}, cpu=4, memory=16384, timeout=7200)
 def dl(repo):
     from huggingface_hub import snapshot_download
     snapshot_download(repo); vol.commit(); return "ok"
 
-@app.function(image=image, volumes={"/cache": vol}, gpu="L40S", timeout=3600)
+GPU = __import__("os").environ.get("VLM_GPU", "L40S")
+@app.function(image=image, volumes={"/cache": vol}, gpu=GPU, timeout=3600)
 def review(model_id, items):
     import io, re, time, os; os.environ["HF_HUB_OFFLINE"] = "1"; import torch
     from PIL import Image
