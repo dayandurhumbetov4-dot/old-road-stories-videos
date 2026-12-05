@@ -1,0 +1,107 @@
+{
+"a01_0": {
+"verdict": "BAD",
+"issue": "Visible gibberish text on buildings and vehicles.",
+"model": "gemini-3-flash-preview"
+},
+"a01_1": {
+"verdict": "BAD",
+"issue": "visible black border frame",
+"model": "gemini-3-flash-preview"
+},
+"a01_2": {
+"verdict": "BAD",
+"issue": "Gibberish text on storefronts and distorted wheels on multiple cars.",
+"model": "gemini-3-flash-preview"
+},
+"a02_0": {
+"verdict": "BAD",
+"issue": "distorted and melted figures inside the cart",
+"model": "gemini-3-flash-preview"
+},
+"a02_1": {
+"verdict": "BAD",
+"issue": "distorted cart wheels and spokes",
+"model": "gemini-3-flash-preview"
+},
+"a02_2": {
+"verdict": "BAD",
+"issue": "distorted hand and missing cart wheel",
+"model": "gemini-3-flash-preview"
+},
+"a03_0": {
+"verdict": "BAD",
+"issue": "Visible border and illegible text on the railcar.",
+"model": "gemini-3-flash-preview"
+},
+"a03_1": {
+"verdict": "BAD",
+"issue": "distorted faces on several figures and no driver in the prominent truck",
+"model": "gemini-3-flash-preview"
+},
+"a03_2": {
+"verdict": "BAD",
+"issue": "Visible gibberish text on truck doors and road vehicles positioned incorrectly on train tracks.",
+"model": "gemini-3-flash-preview"
+},
+"a04_0": {
+"verdict": "BAD",
+"issue": "Table placed in the middle of the street; distorted hands and gibberish markings on blueprints.",
+"model": "gemini-3-flash-preview"
+},
+"a04_1": {
+"verdict": "BAD",
+"issue": "Image contains a border and a desk/table is placed in the middle of a street.",
+"model": "gemini-3-flash-preview"
+},
+"a04_2": {
+"verdict": "BAD",
+"issue": "Desk and lamp positioned in the street; smoke emitting from lamp fixture.",
+"model": "gemini-3-flash-preview"
+},
+"a05_0": {
+"verdict": "BAD",
+"issue": "Desk is placed outdoors in the street; two people instead of one.",
+"model": "gemini-3-flash-preview"
+},
+"a05_1": {
+"verdict": "BAD",
+"issue": "Lamp fused to man's head and distorted hands holding the book.",
+"model": "gemini-3-flash-preview"
+},
+"a05_2": {
+"verdict": "BAD",
+"issue": "Desk is positioned outdoors on a street; distorted wheels on background vehicles.",
+"model": "gemini-3-flash-preview"
+},
+"a06_0": {
+"verdict": "BAD",
+"issue": "The image contains a visible black border/frame.",
+"model": "gemini-3-flash-preview"
+},
+"a06_1": {
+"verdict": "BAD",
+"issue": "Trucks are positioned directly on railway tracks and appear as hybrid truck-train vehicles.",
+"model": "gemini-3-flash-preview"
+},
+"a06_2": {
+"verdict": "BAD",
+"issue": "Hybrid truck-train vehicles and visible border",
+"model": "gemini-3-flash-preview"
+},
+"a07_0": {
+"verdict": "BAD",
+"issue": "car wheel inside office and gibberish text on documents",
+"model": "gemini-3-flash-preview"
+},
+"a07_1": {
+"verdict": "BAD",
+"issue": "Distorted hands and extra fingers in the handshake and on the desk.",
+"model": "gemini-3-flash-preview"
+},
+"a07_2": {
+"verdict": "BAD",
+"issue": "Car located inside the office and gibberish text on the document.",
+"model": "gemini-3-flash-preview"
+}
+}
