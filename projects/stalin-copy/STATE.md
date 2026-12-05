@@ -15,7 +15,7 @@
 - [x] 8 render (726 s, 94.4 MB)
 - [x] 9 yekun yoxlama (müstəqil agentlər: 494 kadr + düzəlişlərin 3 təkrar yoxlaması → 0 problem)
 - [x] 10 video+thumbnail repoda (videos/OldRoadStories_Stalins_Copy.mp4, thumbnails/OldRoadStories_Stalins_Copy.jpg, description_final.txt)
-- [ ] 11 yükləmə
+- [x] 11 yükləmə (https://www.youtube.com/watch?v=EY63q7iIYlI, yayım 2026-12-06 05:00 Bakı)
 - heartbeat 23:38: round2 şəkillər + Wan kliplər gözlənilir; LTX hazır
 - bərpa sessiyası işləyir, 2026-12-05 01:38 Bakı (5-ci addımdan davam)
 - 3D yoxlama (qa3d, müstəqil agent): d01 → flat, d23 (iki hissəli şəkil) ← d25_3

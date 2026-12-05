@@ -6,7 +6,7 @@ Siyahı bitəndə vidIQ outliers / WebSearch ilə 5 yeni mövzu tapıb sona əla
 - [x] The Day Detroit Stopped Making Cars (1942) — 2026-12-03 — https://www.youtube.com/watch?v=3V4e4r0--d0
 - [x] Stalin's American Truck (Studebaker US6, Lend-Lease) — 2026-12-03 — https://www.youtube.com/watch?v=XnyFmheCRqU
 - [x] How the Jeep Won WW2 — and Then Conquered America — 2026-12-04 — AI anomaliyalarına görə gizli edildi və buraxıldı (təkrar etmə)
-- [ ] Stalin's Copy: How the USSR Built Its Cars From American Blueprints (ZIS-110 ← Packard, GAZ-A ← Ford)
+- [x] Stalin's Copy: How the USSR Built Its Cars From American Blueprints (ZIS-110 ← Packard, GAZ-A ← Ford) — 2026-12-05 — https://www.youtube.com/watch?v=EY63q7iIYlI (yayım 2026-12-06 05:00)
 - [ ] Why Every 1946 Car Looked Like a 1942 Car
 - [ ] The 1973 Oil War That Killed the American V8
 - [ ] Your Life on a Detroit Assembly Line in 1943
