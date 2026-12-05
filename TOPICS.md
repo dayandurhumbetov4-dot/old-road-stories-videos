@@ -25,6 +25,13 @@ Səbəb: "How the Jeep Won WW2" videosunda ilk 5 dəqiqədə ~15 süni intellekt
   - Stil sözü: "Single full-bleed hand-painted graphic novel illustration (one image, not a comic page, no panels, no border, no frame, no margin)" — "comic" sözü tək olanda model çərçivə/panel çəkir.
   - Dövrə uyğun əşyanı adla yaz ("boxy 1940s Speed Graphic press camera with a round flash reflector") — yoxsa müasir fotoaparat çəkir. Qəzet, plakat, lövhə kimi yazılı əşyaları ön plana qoyma.
   - Hər promptun sonuna: "Anatomically correct people with one head, two arms and two legs each, clearly separate from vehicles and each other."
+  - **Prompt düzəlişləri (5 dek 2026, "Stalin's Copy" yoxlamasından; istifadəçi təsdiqləyib):**
+    - Ümumi üslub önəkində (bütün promptlara gedən hissə) "vehicles" sözü OLMASIN — "historically accurate period vehicles" yazanda model maşınsız səhnələrə də maşın çəkirdi (ofisdə, rəsm otağında maşın; küçədə masa). Önəkdə yalnız "historically accurate 1930s–1950s clothes and buildings" yaz; maşını yalnız maşın olan kadrın öz təsvirində ver.
+    - Maşın olmayan HƏR kadrın sonuna: "no cars, no trucks, no vehicles, no trains". Daxili səhnələrə əlavə: "indoors"; bir nəfərlik səhnəyə: "only one person".
+    - "Seen from behind / driving away" YAZMA — model maşını HEÇ VAXT arxadan çəkmir (bütün belə namizədlər rədd olundu). Maşını önündən ("seen from the front") göstər; uzaqlaşma hissi lazımdırsa maşını təsvir etmədən "one tiny dark car silhouette far away on the road near the horizon" yaz, ya da maşınsız yol/mənzərə kadrı qur.
+    - Yaxın planda (close-up, grille) maşına model emblem/yazı qoyur — yaxın plan maşın kadrını az işlət, orta/uzaq plana üstünlük ver.
+    - 1950-ci illərin sonu modelləri (Chaika, tailfin-li sedanlar) Klein-də alınmır — belə maşını uzaqdan kiçik siluet kimi və ya gecə səhnəsində göstər.
+    - Eyni kadrda bir-birinə yaxın bir neçə maşın ("row of cars") birləşir — "wide gaps between them, each car separate and complete" yaz və ya bir maşın göstər.
   - Çəkilişdən sonra `projects/jeep-ww2/autocrop.py img` — kənar çərçivələri avtomatik kəsir (yalnız 2+ tərəfdə zolaq olanda).
   - Sınaq nəticəsi: bu qaydalarla FLUX Klein-də kadr başına 3–4 namizəddən ən azı biri ~75–85% hallarda təmiz çıxır; qalanlar ikinci raundda düzəlir və ya kadr əvəz olunur.
 - **Model seçimi (sınaqdan keçib):** Qwen-Image (H100, 30 addım) sınandı — 24 şəkildən 23-ü qüsurlu çıxdı (iki sükan, çərçivə), Klein-dən yaxşı DEYİL və bahadır → işlətmə. Əsas model FLUX.2 Klein 4B (Modal L4, ucuz) + yuxarıdakı kadr dizaynı + namizəd seçimi.
