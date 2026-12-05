@@ -10,8 +10,8 @@
 - Səs üslubu: A (vacib anlarda musiqi cue-ları). Əvvəlki stalin-copy = davamlı (ducking ilə itmiş) musiqi → fərqli.
 - Uzunluq hədəfi: ~13:30 (~2000 söz)
 
-- [ ] 1 mövzu+araşdırma
-- [ ] 2 ssenari
+- [x] 1 mövzu+araşdırma
+- [x] 2 ssenari
 - [ ] 3 promptlar
 - [ ] 4 şəkillər (Modal)
 - [ ] 5 yoxlayıcı seçimi (picks.json)
