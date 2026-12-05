@@ -6,8 +6,8 @@ import json, glob, os, pathlib, modal
 app = modal.App("old-road-vlm")
 vol = modal.Volume.from_name("ltx-cache", create_if_missing=True)
 image = (modal.Image.debian_slim(python_version="3.11")
-         .pip_install("torch==2.7.1", "torchvision==0.22.1", "transformers>=4.57", "accelerate", "pillow", "huggingface_hub", "qwen-vl-utils")
-         .env({"HF_HOME": "/cache/hf", "HF_XET_HIGH_PERFORMANCE": "1"}))
+         .pip_install("torch==2.7.1", "torchvision==0.22.1", "transformers==4.57.1", "accelerate", "pillow", "huggingface_hub", "qwen-vl-utils")
+         .env({"HF_HOME": "/cache/hf", "HF_XET_HIGH_PERFORMANCE": "1", "USE_HUB_KERNELS": "0"}))
 CRIT = """You are a strict quality reviewer for an AI-generated illustration for a YouTube history video (1920s-1950s, cars, WW2).
 Look carefully at every person and every vehicle. Answer BAD only for defects an ordinary viewer would notice within a few seconds:
 - a person with an extra/missing head, arm or leg, a melted or distorted face, a body merged into a vehicle, wall, machine or another person
@@ -27,7 +27,7 @@ def dl(repo):
 
 @app.function(image=image, volumes={"/cache": vol}, gpu="L40S", timeout=3600)
 def review(model_id, items):
-    import io, re, time, torch
+    import io, re, time, os; os.environ["HF_HUB_OFFLINE"] = "1"; import torch
     from PIL import Image
     from transformers import AutoProcessor, AutoModelForImageTextToText
     t0 = time.time()
