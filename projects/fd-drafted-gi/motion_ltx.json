@@ -1,0 +1,47 @@
+[
+{
+"name": "z04",
+"image": "img/z04.jpg",
+"prompt": "the drill sergeant shouts and gestures, the recruits stand still at attention, dust drifts, slow camera push in"
+},
+{
+"name": "b06",
+"image": "img/b06.jpg",
+"prompt": "the recruits run forward along the dirt road toward the camera, packs bouncing, dust rising"
+},
+{
+"name": "c05",
+"image": "img/c05.jpg",
+"prompt": "wind blows, sea spray flies over the rail, the soldiers sway with the ship, waves roll below"
+},
+{
+"name": "c07",
+"image": "img/c07.jpg",
+"prompt": "rain falls steadily, soldiers walk slowly along the wet street, puddles ripple"
+},
+{
+"name": "c29",
+"image": "img/c29.jpg",
+"prompt": "the soldiers run bent low along the hedgerow, smoke drifts, distant flashes"
+},
+{
+"name": "c35",
+"image": "img/c35.jpg",
+"prompt": "the small fire flickers, the soldiers rub their hands over it, breath steams, smoke rises"
+},
+{
+"name": "d05",
+"image": "img/d05.jpg",
+"prompt": "the soldier digs with the shovel into the frozen ground, snow falls steadily"
+},
+{
+"name": "d19",
+"image": "img/d19.jpg",
+"prompt": "the soldiers cheer and wave their arms, helmets fly up into the air, sunlight"
+},
+{
+"name": "c36",
+"image": "img/c36.jpg",
+"prompt": "heavy rain falls into the flooded foxhole, ripples on the water, the soldier shivers"
+}
+]
