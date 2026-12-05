@@ -1,0 +1,1238 @@
+{
+"a01_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"a01_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"a01_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"a02_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"a02_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"a02_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"a03_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"a03_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"a03_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"a04_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"a04_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"a04_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"a05_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"a05_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"a05_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"a06_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"a06_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"a06_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"a07_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"a07_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"a07_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"a08_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"a08_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"a08_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"a09_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"a09_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"a09_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"a10_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"a10_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"a10_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"a11_0": {
+"verdict": "OK",
+"issue": " "
+},
+"a11_1": {
+"verdict": "OK",
+"issue": " "
+},
+"a11_2": {
+"verdict": "OK",
+"issue": " "
+},
+"a12_0": {
+"verdict": "OK",
+"issue": " "
+},
+"a12_1": {
+"verdict": "OK",
+"issue": " "
+},
+"a12_2": {
+"verdict": "OK",
+"issue": " "
+},
+"a13_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"a13_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"a13_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"a14_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"a14_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"a14_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"a15_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"a15_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"a15_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"a16_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"a16_1": {
+"verdict": "BAD",
+"issue": "The young worker's right hand is missing a thumb and index finger, which is an obvious anatomical defect an ordinary viewer would notice within seconds."
+},
+"a16_2": {
+"verdict": "BAD",
+"issue": "The young worker is wearing a vest with a pocket flap that appears to be stitched on the wrong side, and the pocket seems anatomically incorrect and misaligned with the rest of the vest's construction, which is inconsistent with realistic 1930s workwear."
+},
+"a17_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"a17_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"a17_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"a18_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"a18_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"a18_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"a19_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"a19_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"a19_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"a20_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"a20_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"a20_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"a21_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"a21_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"a21_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"a22_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"a22_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"a22_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"a23_0": {
+"verdict": "OK",
+"issue": " "
+},
+"a23_1": {
+"verdict": "OK",
+"issue": " "
+},
+"a23_2": {
+"verdict": "OK",
+"issue": " "
+},
+"a24_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"a24_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"a24_2": {
+"verdict": "OK",
+"issue": " "
+},
+"b01_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"b01_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"b01_2": {
+"verdict": "OK",
+"issue": " "
+},
+"b02_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"b02_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"b02_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"b03_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"b03_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"b03_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"b04_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"b04_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"b04_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"b05_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"b05_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"b05_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"b06_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"b06_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"b06_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"b07_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"b07_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"b07_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"b08_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"b08_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"b08_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"b09_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"b09_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"b09_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"b10_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"b10_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"b10_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"b11_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"b11_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"b11_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"b12_0": {
+"verdict": "OK",
+"issue": " "
+},
+"b12_1": {
+"verdict": "OK",
+"issue": " "
+},
+"b12_2": {
+"verdict": "OK",
+"issue": " "
+},
+"b13_0": {
+"verdict": "OK",
+"issue": " "
+},
+"b13_1": {
+"verdict": "OK",
+"issue": " "
+},
+"b13_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"b14_0": {
+"verdict": "OK",
+"issue": " "
+},
+"b14_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"b14_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"b15_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"b15_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"b15_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"b16_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"b16_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"b16_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"b17_0": {
+"verdict": "OK",
+"issue": " "
+},
+"b17_1": {
+"verdict": "OK",
+"issue": " "
+},
+"b17_2": {
+"verdict": "OK",
+"issue": " "
+},
+"b18_0": {
+"verdict": "OK",
+"issue": " "
+},
+"b18_1": {
+"verdict": "OK",
+"issue": " "
+},
+"b18_2": {
+"verdict": "OK",
+"issue": " "
+},
+"b19_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"b19_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"b19_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"b20_0": {
+"verdict": "OK",
+"issue": " "
+},
+"b20_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"b20_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"b21_0": {
+"verdict": "OK",
+"issue": " "
+},
+"b21_1": {
+"verdict": "OK",
+"issue": " "
+},
+"b21_2": {
+"verdict": "OK",
+"issue": " "
+},
+"b22_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"b22_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"b22_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"b23_0": {
+"verdict": "OK",
+"issue": " "
+},
+"b23_1": {
+"verdict": "OK",
+"issue": " "
+},
+"b23_2": {
+"verdict": "BAD",
+"issue": "The vehicle in the foreground is not a 1942 Packard Super Eight limousine; it has a short hood, a wide grille with horizontal bars, and headlights mounted on the fenders, which are inconsistent with the described model. The grille and headlights are misaligned with the intended 1942 Packard design."
+},
+"b24_0": {
+"verdict": "BAD",
+"issue": "{\"verdict\":\"BAD\",\"issue\":\"The car is a 1942 Packard Super Eight, but the grille is not tall and narrow with vertical bar"
+},
+"b24_1": {
+"verdict": "BAD",
+"issue": "{\"verdict\":\"BAD\",\"issue\":\"The car is a 1942 Packard Super Eight limousine, but the grille is not tall and narrow with ve"
+},
+"b24_2": {
+"verdict": "BAD",
+"issue": "The car has a wrong number of wheels: it appears to have only three wheels visible (two front, one rear), while a full-size limousine like a 1942 Packard Super Eight should have four wheels."
+},
+"b25_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"b25_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"b25_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"b26_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"b26_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"b26_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"c01_0": {
+"verdict": "BAD",
+"issue": "{\"verdict\":\"BAD\",\"issue\":\"The truck has a grille that is too wide and flat, not matching the tall narrow vertical radiat"
+},
+"c01_1": {
+"verdict": "BAD",
+"issue": "The truck is shown from the front, not the rear as intended. The scene depicts soldiers marching beside the truck, not behind it as described. The truck's grille and headlights are visible, contradicting the 'driving away' perspective."
+},
+"c01_2": {
+"verdict": "BAD",
+"issue": "The truck has a grille with vertical slats, but the intended GAZ-AA has a tall narrow vertical radiator with a distinct grille pattern; also, the headlights are mounted on curved fenders, but the illustration shows them mounted on the front of the cab with no visible fender curves."
+},
+"c02_0": {
+"verdict": "OK",
+"issue": " "
+},
+"c02_1": {
+"verdict": "OK",
+"issue": " "
+},
+"c02_2": {
+"verdict": "OK",
+"issue": " "
+},
+"c03_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"c03_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"c03_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"c04_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"c04_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"c04_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"c05_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"c05_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"c05_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"c06_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"c06_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"c06_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"c07_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"c07_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"c07_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"c08_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"c08_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"c08_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"c09_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"c09_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"c09_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"c10_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"c10_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"c10_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"c11_0": {
+"verdict": "OK",
+"issue": " "
+},
+"c11_1": {
+"verdict": "OK",
+"issue": " "
+},
+"c11_2": {
+"verdict": "BAD",
+"issue": "{\"verdict\":\"BAD\",\"issue\":\"The car is a 1942 Packard Super Eight, but the grille is not tall and narrow with vertical bar"
+},
+"c12_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"c12_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"c12_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"c13_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"c13_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"c13_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"c14_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"c14_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"c14_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"c15_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"c15_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"c15_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"c16_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"c16_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"c16_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"c17_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"c17_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"c17_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"c18_0": {
+"verdict": "BAD",
+"issue": "vehicles are not ZIS-110s or Packards; they are generic 1930s-40s sedans with wrong grille and headlight shapes, and the scene is a street with buildings, not a factory yard"
+},
+"c18_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"c18_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"c19_0": {
+"verdict": "BAD",
+"issue": "{\"verdict\":\"BAD\",\"issue\":\"The vehicle is not a 1946 Soviet ZIS-110 limousine. It is a 1930s-40s American car (like a Pac"
+},
+"c19_1": {
+"verdict": "BAD",
+"issue": "{\"verdict\":\"BAD\",\"issue\":\"The car is not a 1946 Soviet ZIS-110 limousine. It is a 1930s-40s American car (looks like a F"
+},
+"c19_2": {
+"verdict": "BAD",
+"issue": "{\"verdict\":\"BAD\",\"issue\":\"The car is not a 1946 Soviet ZIS-110 limousine. It is a 1930s-40s American car (looks like a 1"
+},
+"c20_0": {
+"verdict": "BAD",
+"issue": "{\"verdict\":\"BAD\",\"issue\":\"The car is not a 1946 Soviet ZIS-110 limousine. It is a 1930s-40s American sedan (looks like a"
+},
+"c20_1": {
+"verdict": "BAD",
+"issue": "{\"verdict\":\"BAD\",\"issue\":\"The vehicle is not a 1946 Soviet ZIS-110 limousine. It is a 1930s-40s American car (looks like"
+},
+"c20_2": {
+"verdict": "BAD",
+"issue": "{\"verdict\":\"BAD\",\"issue\":\"The car in the foreground is not a 1946 Soviet ZIS-110 limousine. It has a short hood, a wide "
+},
+"c21_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"c21_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"c21_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"c22_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"c22_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"c22_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"c23_0": {
+"verdict": "OK",
+"issue": " "
+},
+"c23_1": {
+"verdict": "OK",
+"issue": " "
+},
+"c23_2": {
+"verdict": "OK",
+"issue": " "
+},
+"d01_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"d01_1": {
+"verdict": "OK",
+"issue": " "
+},
+"d01_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"d02_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"d02_1": {
+"verdict": "OK",
+"issue": " "
+},
+"d02_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"d03_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"d03_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"d03_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"d04_0": {
+"verdict": "OK",
+"issue": " "
+},
+"d04_1": {
+"verdict": "OK",
+"issue": " "
+},
+"d04_2": {
+"verdict": "OK",
+"issue": " "
+},
+"d05_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"d05_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"d05_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"d06_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"d06_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"d06_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"d07_0": {
+"verdict": "BAD",
+"issue": "license plates are gibberish"
+},
+"d07_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"d07_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"d08_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"d08_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"d08_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"d09_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"d09_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"d09_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"d10_0": {
+"verdict": "OK",
+"issue": " "
+},
+"d10_1": {
+"verdict": "BAD",
+"issue": "The car is shown parked with a man getting out, but the intended scene is of the car driving away. The dust cloud is inconsistent with a parked car, and the man is not in the driver's seat as if driving."
+},
+"d10_2": {
+"verdict": "BAD",
+"issue": "The car has two steering wheels visible, which is impossible and clearly wrong for a single driver vehicle."
+},
+"d11_0": {
+"verdict": "OK",
+"issue": " "
+},
+"d11_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"d11_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"d12_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"d12_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"d12_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"d13_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"d13_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"d13_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"d14_0": {
+"verdict": "BAD",
+"issue": "{\"verdict\":\"BAD\",\"issue\":\"The vehicle is a 1959 GAZ-13 Chaika, but the illustration shows a 1940s American-style sedan w"
+},
+"d14_1": {
+"verdict": "BAD",
+"issue": "{\"verdict\":\"BAD\",\"issue\":\"The vehicle is a 1959 GAZ-13 Chaika, but the illustration shows a car with hooded headlights a"
+},
+"d14_2": {
+"verdict": "BAD",
+"issue": "{\"verdict\":\"BAD\",\"issue\":\"The vehicle is a 1959 GAZ-13 Chaika, but the illustration shows a 1950s American-style luxury "
+},
+"d15_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"d15_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"d15_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"d16_0": {
+"verdict": "OK",
+"issue": " "
+},
+"d16_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"d16_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"d17_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"d17_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"d17_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"d18_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"d18_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"d18_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"d19_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"d19_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"d19_2": {
+"verdict": "OK",
+"issue": " "
+},
+"d20_0": {
+"verdict": "BAD",
+"issue": "driver visible but not driving (car is stationary, no motion blur or dust), and car is not driving away as described"
+},
+"d20_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"d20_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"d21_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"d21_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"d21_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"d22_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"d22_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"d22_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"d23_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"d23_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"d23_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"d24_0": {
+"verdict": "OK",
+"issue": " "
+},
+"d24_1": {
+"verdict": "OK",
+"issue": " "
+},
+"d24_2": {
+"verdict": "BAD",
+"issue": "{\"verdict\":\"BAD\",\"issue\":\"The car is not a 1946 Soviet ZIS-110 limousine. It is a 1940s American car (looks like a Packa"
+},
+"d25_0": {
+"verdict": "OK",
+"issue": " "
+},
+"d25_1": {
+"verdict": "BAD",
+"issue": "The car has a wrong number of wheels: it appears to have only three wheels visible (front left, front right, rear right), while the rear left wheel is missing or obscured. A 1946 ZIS-110 limousine should have four wheels."
+},
+"d25_2": {
+"verdict": "BAD",
+"issue": "{\"verdict\":\"BAD\",\"issue\":\"The car is a 1946 Soviet ZIS-110 limousine, but the grille is not tall and narrow with vertica"
+},
+"d26_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"d26_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"d26_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"z01_0": {
+"verdict": "BAD",
+"issue": "{\"verdict\":\"BAD\",\"issue\":\"The car is not a 1946 Soviet ZIS-110 limousine; it is a 1930s American car (looks like a Ford "
+},
+"z01_1": {
+"verdict": "OK",
+"issue": " "
+},
+"z01_2": {
+"verdict": "OK",
+"issue": " "
+},
+"z02_0": {
+"verdict": "OK",
+"issue": " "
+},
+"z02_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"z02_2": {
+"verdict": "OK",
+"issue": " "
+},
+"z03_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"z03_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"z03_2": {
+"verdict": "OK",
+"issue": "none"
+},
+"z04_0": {
+"verdict": "OK",
+"issue": "none"
+},
+"z04_1": {
+"verdict": "OK",
+"issue": "none"
+},
+"z04_2": {
+"verdict": "OK",
+"issue": "none"
+}
+}
