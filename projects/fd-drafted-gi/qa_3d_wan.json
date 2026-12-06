@@ -1,0 +1,10 @@
+{
+  "bad3d": [
+    {"clip": "i_c41_0", "issue": "Window frame warps: left jamb and centre mullion bend and wave in the first and middle frames, then straighten by the last frame (the source window is straight). The right curtain also bends. Easy to see on the straight lines."}
+  ],
+  "wan": [
+    {"clip": "a05_wan5", "verdict": "BAD", "issue": "Faces morph and become uncanny. Legs go translucent and ghost (f2-f3). A grey bar-like object appears at the right edge (f2). The style drifts from ink line-art to a smeary painted/photo look by f5-f6. The camera pushes into a crowd whose faces keep changing."},
+    {"clip": "d03_wan5", "verdict": "BAD", "issue": "People vanish and merge: 5 soldiers in the foxhole become 4 (f3), then 3 (f4-f6). Bodies reshuffle and morph. The left soldier stands up, then disappears and a different one appears. The explosion turns into a speckled smear."},
+    {"clip": "d07_wan5", "verdict": "BAD", "issue": "Borderline. The marching formation holds and no limbs melt. But the style drifts steadily from clean line-art to a dark, gritty, photo-like look. Mud smears build up on uniforms. A khaki-trousered figure appears on the right (f3+). Faces turn uncanny by f5-f6. If one has to be kept, use only the first ~2 s."}
+  ]
+}

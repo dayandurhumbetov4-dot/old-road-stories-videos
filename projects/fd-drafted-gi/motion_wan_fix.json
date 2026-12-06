@@ -1,0 +1,17 @@
+[
+{
+"name": "c16",
+"image": "img/c16.jpg",
+"prompt": "gentle waves roll across the grey sea, gulls glide slowly, light mist drifts, camera slowly pans right, no people"
+},
+{
+"name": "d02",
+"image": "img/d02.jpg",
+"prompt": "orange flashes of distant artillery flicker on the dark horizon, snow falls gently, the trees stay still"
+},
+{
+"name": "d01",
+"image": "img/d01.jpg",
+"prompt": "snow falls gently through the pine forest, light mist drifts, the sleeping soldiers stay still, very slow camera push in"
+}
+]
