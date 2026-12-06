@@ -16,7 +16,7 @@
 - [x] 4 şəkillər (Modal, 345 namizəd img_modal/)
 - [x] 5 yoxlayıcı seçimi (picks.json) — raund 2: 19 kadr×4, 15 seçildi; a01,b09,c03,c13 hamısı BAD → kadrlar çıxarıldı (111 şəkil)
 - [x] 6 səs (aud/timeline.json, 703 s; vo.wav lokal — itərsə tts.py GAP=1.3)
-- [ ] 7 canlı kliplər
+- [x] 7 canlı kliplər (yekun: c05,c35,d05 ltx; d01 wan; d38 ltx — clips_ok.json; qalanları BAD)
 - [ ] 8 render
 - [ ] 9 yekun yoxlama
 - [ ] 10 video+thumbnail repoda

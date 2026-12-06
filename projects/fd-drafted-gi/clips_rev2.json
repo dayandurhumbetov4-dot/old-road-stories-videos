@@ -1,0 +1,9 @@
+[
+  {"clip": "c16_wan5", "verdict": "BAD", "issue": "Top-left barrage balloon morphs into a giant seagull (f1-f5), then that gull dissolves into a thin streak; several right-side balloons drift out or vanish"},
+  {"clip": "d02_wan5", "verdict": "BAD", "issue": "Large blurry bokeh-like white orbs (photographic out-of-focus snowflakes) float across the ink illustration from f1 on; this breaks the drawn style and looks like lens smudges"},
+  {"clip": "d01_wan5", "verdict": "OK", "issue": "Sleeping soldiers and dugouts stay stable, with gentle small snowfall that matches the drawn style; no deformation"},
+  {"clip": "d27_ltx13", "verdict": "BAD", "issue": "Faces of the soldier group go soft and mushy and keep shifting (the man at center-right picks up dark glasses-like eyes by f4-f6); line detail is softened from the source"},
+  {"clip": "b01_ltx13", "verdict": "BAD", "issue": "Dust fog swallows the right half of the frame; soldiers fade and vanish, rifles disappear, figures turn into ghostly smears by f4-f6"},
+  {"clip": "d10_ltx13", "verdict": "BAD", "issue": "Faces of the soldiers smear and morph (the right-side men turn bearded or blotchy by f4-f6); detail turns into soft mush compared with the source"},
+  {"clip": "d38_ltx13", "verdict": "OK", "issue": "Cemetery scene is nearly static and stable across all frames; it is slightly softer than the source but has no artifacts"}
+]
