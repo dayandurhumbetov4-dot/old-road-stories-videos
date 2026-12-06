@@ -15,9 +15,10 @@
 - [x] 3 promptlar (90 kadr × 1)
 - [x] 4 şəkillər (Cloudflare 90/90, img/)
 - [ ] 5 yoxlayıcı seçimi (picks.json)
-- [ ] 6 səs
+- [x] 6 səs (aud/timeline.json, 756 s; vo.wav lokal — itərsə tts.py)
 - [ ] 7 canlı kliplər
 - [ ] 8 render
 - [ ] 9 yekun yoxlama
 - [ ] 10 video+thumbnail repoda
 - [ ] 11 yükləmə
+- heartbeat 00:36: raund1 yoxlama 90→67 BAD; raund2 (57 yeni + 10 kəsilmiş + 12 əlavə) yoxlanır; səs hazır (aud/timeline.json 756 s); html klipləri hazır
