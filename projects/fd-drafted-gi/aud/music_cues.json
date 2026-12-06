@@ -1,0 +1,39 @@
+[
+{
+"at": 0.0,
+"dur": 30,
+"file": "sfx/m_Darkness_Speaks.mp3"
+},
+{
+"at": 86.153,
+"dur": 22,
+"file": "sfx/m_Americana.mp3",
+"ss": 2
+},
+{
+"at": 176.495,
+"dur": 30,
+"file": "sfx/m_Rising_Tide.mp3"
+},
+{
+"at": 337.132,
+"dur": 25,
+"file": "sfx/m_Heavy_Interlude.mp3"
+},
+{
+"at": 434.169,
+"dur": 35,
+"file": "sfx/m_Lightless_Dawn.mp3",
+"ss": 5
+},
+{
+"at": 523.02,
+"dur": 25,
+"file": "sfx/Heroic_Age.mp3"
+},
+{
+"at": 682.1,
+"dur": 24.85799999999972,
+"file": "sfx/m_Sad_Trio.mp3"
+}
+]
