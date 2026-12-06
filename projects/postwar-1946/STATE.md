@@ -13,7 +13,7 @@
 - [x] 1 mövzu+araşdırma (sources.md)
 - [x] 2 ssenari (script.txt)
 - [x] 3 promptlar (90 kadr × 1)
-- [ ] 4 şəkillər
+- [x] 4 şəkillər (Cloudflare 90/90, img/)
 - [ ] 5 yoxlayıcı seçimi (picks.json)
 - [ ] 6 səs
 - [ ] 7 canlı kliplər
