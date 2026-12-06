@@ -14,7 +14,7 @@ Gecə tapşırığı ilk `[ ]` mövzunu götürür; yükləndikdən sonra `[x]` 
 Siyahı bitəndə WebSearch ilə eyni formatda yeni mövzular əlavə et.
 
 - [x] Operation Bagration, Day by Day (1944) — 2026-12-04 (köhnə format)
-- [ ] You're 18 and Drafted: Your Life as a GI in WW2 (1942–1945)
+- [x] You're 18 and Drafted: Your Life as a GI in WW2 (1942–1945) — 2026-12-06 — https://www.youtube.com/watch?v=CEG-pXeasmA — yayım 2026-12-06 23:00 Bakı
 - [ ] Your Life as an American POW in a German Stalag (1944–1945)
 - [ ] You're 19 in a Sherman Tank: Your Life in Normandy (1944)
 - [ ] Your Life as a Paratrooper on D-Day Night (101st Airborne)

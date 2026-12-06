@@ -20,7 +20,7 @@
 - [x] 8 render (bərpa sessiyası)
 - [x] 9 yekun yoxlama — Opus: 3D vərəqlər + kartlar; 3 kart problemi düzəldildi (h09_2, h10_0, h22_1), təkrar yoxlama 0 problem
 - [x] 10 video+thumbnail repoda (videos/FrontlineDays_Drafted_GI.mp4, HEVC 93.5 MiB; h264 nüsxə hazırlanır)
-- [ ] 11 yükləmə
+- [x] 11 yükləmə — https://www.youtube.com/watch?v=CEG-pXeasmA (private, açılış 2026-12-06 23:00 Bakı), HEVC
 - heartbeat 02:51: Modal şəkillər gedir (run 47578350354)
 - heartbeat 03:12: Modal şəkillər hələ gedir
 - heartbeat 03:39: Modal şəkillər hələ gedir (uzun çəkir)
