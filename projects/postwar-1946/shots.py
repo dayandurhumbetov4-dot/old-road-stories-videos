@@ -148,7 +148,7 @@ C=lambda d:('info',d)
 P={
 0:[I('z01'),I('c04'),I('z03'),I('z04')],
 1:[I('a01'),I('a02'),I('a03'),T('WHY EVERY 1946 CAR','LOOKED LIKE A 1942 CAR'),I('a04'),I('a05')],
-2:[T('CLUE ONE','THE FROZEN LINE'),I('a06'),S('FEB 10, 1942','THE LAST CIVILIAN FORD','"FOR THE DURATION"'),I('a07'),I('a08')],
+2:[T('CLUE ONE','THE FROZEN LINE'),I('a06'),S('FEB 10','THE LAST CIVILIAN FORD','1942 · "FOR THE DURATION"'),I('a07'),I('a08')],
 3:[I('a09'),I('a19'),I('a10'),M('rubber'),I('a11')],
 4:[C({"k":"bars","title":"FORD CARS BUILT","unit":"","items":[["1941",691455],["1942",160432]],"note":"ALMOST ALL OF 1942 BEFORE FEBRUARY 10"}),I('a12'),I('a20'),I('a14')],
 5:[I('a16'),S('~3 YEARS','FROM FIRST SKETCH TO SHOWROOM','A 1940s CAR'),I('a17'),I('a18')],

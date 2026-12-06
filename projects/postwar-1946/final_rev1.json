@@ -1,0 +1,9 @@
+{"problems":[
+{"file":"scene04_0.jpg","row_or_item":"stat card FEB 10, 1942 (73.9s)","issue":"Big date wraps to two lines; the second line '1942' sits directly on top of the subtitle 'THE LAST CIVILIAN FORD' and the quote '\"FOR THE DURATION\"', so both are unreadable. Shrink the number or keep it on one line."},
+{"file":"scene21_0.jpg","row_or_item":"timeline THE JAMMED MACHINE (398.6s)","issue":"The horizontal timeline line runs straight through the year text (1945/1946) instead of passing under the labels or between them and the dots."},
+{"file":"scene32_0.jpg","row_or_item":"timeline FROM FROZEN TO NEW (629.0s)","issue":"Same layout bug: the timeline line strikes through the years 1942/1945/1946/1948."},
+{"file":"scene22_0.jpg","row_or_item":"quote card (433.9s)","issue":"Attribution reads 'OLD ROAD STORIES · OUR VIEW' but the end card (scene35) brands the video FRONTLINE DAYS. The channel name is inconsistent."},
+{"file":"scene29_2.jpg","row_or_item":"live clip of d14 (562.9s), last frame","issue":"AI motion artifact: a blue/purple smear appears in the smoke on the right, the ink-outlined smoke turns into soft photoreal haze, and the right searchlight beam breaks into a short streak. Consider trimming the clip before this point."},
+{"file":"scene25_0.jpg / scene28_0.jpg","row_or_item":"maps 'makers' (467.5s) and 'gorky' (541.2s)","issue":"Minor geography issue: the Great Lakes are not drawn on the makers map, so Chicago and Detroit look landlocked. On the gorky map the US fill stops short of the East Coast, and the red route ends at the Soviet border instead of reaching the unlabeled Gorky/Volga dot."}
+],
+"audio":"PASS"}

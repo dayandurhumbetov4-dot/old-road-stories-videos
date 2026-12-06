@@ -20,7 +20,7 @@ for p in sorted(P):
             elif k=='stat': s['url']='card.html?'+urllib.parse.urlencode({'k':'stat','n':x[1],'l':x[2],'s':x[3]})
             elif k=='info': s['url']=card(x[1])
             elif k=='title': s['url']='card.html?'+urllib.parse.urlencode({'k':'title','n':x[1],'l':x[2]})
-            else: s['url']='card.html?'+urllib.parse.urlencode({'k':'title','n':'FRONTLINE DAYS','l':'SUBSCRIBE · NEXT: LIFE IN A GERMAN STALAG'})
+            else: s['url']='card.html?'+urllib.parse.urlencode({'k':'title','n':'OLD ROAD STORIES','l':'SUBSCRIBE · NEXT: THE 1973 OIL WAR'})
         seq.append(s)
 t=0
 for s in seq: s['t0']=round(t,3); t+=s['dur']
