@@ -9,7 +9,7 @@ H=f'''<html><body style="margin:0;width:1280px;height:720px;overflow:hidden;back
 <div style="position:absolute;left:50px;top:350px;background:#c41e16;color:#fff;font:900 74px/1 'DejaVu Sans',sans-serif;padding:10px 26px 14px;box-shadow:0 8px 0 #000;transform:rotate(-2deg)">1943</div>
 <div style="position:absolute;left:50px;top:500px;font:900 52px 'DejaVu Sans',sans-serif;color:#f0c060;text-shadow:0 5px 0 #000">8 LETTERS HOME</div>
 </body></html>'''
-open('/tmp/claude-0/th.html','w').write(H)
+open('/home/claude/th.html','w').write(H)
 with sync_playwright() as pw:
-    b=pw.chromium.launch();pg=b.new_page(viewport={'width':1280,'height':720});pg.goto('file:///tmp/claude-0/th.html');pg.wait_for_timeout(300)
+    b=pw.chromium.launch();pg=b.new_page(viewport={'width':1280,'height':720});pg.goto('file:///home/claude/th.html');pg.wait_for_timeout(300)
     os.makedirs('../../thumbnails',exist_ok=True);pg.screenshot(path='../../thumbnails/FrontlineDays_Drafted_GI.jpg',type='jpeg',quality=92);b.close()

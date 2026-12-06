@@ -30,3 +30,4 @@
 - bərpa sessiyası işləyir, 2026-12-06 13:07 Bakı (addım 8 render-dən davam)
 - heartbeat 13:19: bərpa — klipler render olundu (vo.wav yenidən yığıldı), assemble gedir
 - Musiqi ölçüsü: cue1 -29.1, cue2 -24.5, cue3 -26.4, cue4 -25.2, cue5 -24.9, cue6 -25.0, cue7 -26.7 dB; miks orta -14.0 dB
+- heartbeat 13:33: encode (H.265 + H.264) gedir; thumbnail + description hazır
