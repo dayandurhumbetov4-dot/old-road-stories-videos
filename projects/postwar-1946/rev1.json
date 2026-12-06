@@ -1,0 +1,452 @@
+[
+ {
+  "file": "img01.jpg",
+  "verdict": "BAD",
+  "issue": "winged emblem badge on hood; car looks mid-1950s rather than 1947 Kaiser"
+ },
+ {
+  "file": "img02.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img03.jpg",
+  "verdict": "BAD",
+  "issue": "frame border; license plate and hood emblem on car; car is 1950s style"
+ },
+ {
+  "file": "img04.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img05.jpg",
+  "verdict": "BAD",
+  "issue": "readable text on hotel facade (JIEN 1948 GER, JUNE 1948); frame border"
+ },
+ {
+  "file": "img06.jpg",
+  "verdict": "BAD",
+  "issue": "white frame border around image; model plane is a biplane not twin-boom"
+ },
+ {
+  "file": "img07.jpg",
+  "verdict": "BAD",
+  "issue": "frame border; pseudo lettering on front fender of first car; grille badges"
+ },
+ {
+  "file": "img08.jpg",
+  "verdict": "BAD",
+  "issue": "frame border; mid-1950s car with grille badge and blank license plate; people around"
+ },
+ {
+  "file": "img09.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img10.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img11.jpg",
+  "verdict": "BAD",
+  "issue": "frame border; pump face has pseudo numbers/text"
+ },
+ {
+  "file": "img12.jpg",
+  "verdict": "BAD",
+  "issue": "pseudo-text sign on factory gable; frame border"
+ },
+ {
+  "file": "img13.jpg",
+  "verdict": "BAD",
+  "issue": "frame border; license plate with numbers; chrome grille not painted grey; crowd around car"
+ },
+ {
+  "file": "img14.jpg",
+  "verdict": "BAD",
+  "issue": "frame border"
+ },
+ {
+  "file": "img15.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img16.jpg",
+  "verdict": "BAD",
+  "issue": "only three cars instead of five; pseudo-text signs on buildings"
+ },
+ {
+  "file": "img17.jpg",
+  "verdict": "BAD",
+  "issue": "winged emblem badge on hood"
+ },
+ {
+  "file": "img18.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img19.jpg",
+  "verdict": "BAD",
+  "issue": "frame border"
+ },
+ {
+  "file": "img20.jpg",
+  "verdict": "BAD",
+  "issue": "giant spoked wheels/turbines instead of radial aircraft engines (off-topic)"
+ },
+ {
+  "file": "img21.jpg",
+  "verdict": "BAD",
+  "issue": "many people walking through a warehouse that should be empty; dies mostly not under tarps"
+ },
+ {
+  "file": "img22.jpg",
+  "verdict": "BAD",
+  "issue": "pseudo-text poster on left wall and label on machine at right"
+ },
+ {
+  "file": "img23.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img24.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img25.jpg",
+  "verdict": "BAD",
+  "issue": "second man half-hidden behind/fused with car (should be one person); frame border"
+ },
+ {
+  "file": "img26.jpg",
+  "verdict": "BAD",
+  "issue": "frame border; large group of people posing in foreground instead of distant view"
+ },
+ {
+  "file": "img27.jpg",
+  "verdict": "BAD",
+  "issue": "pseudo-text sign on left building; people present though scene says nobody"
+ },
+ {
+  "file": "img28.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img29.jpg",
+  "verdict": "BAD",
+  "issue": "pseudo-text shop signs; emblem badge on grille"
+ },
+ {
+  "file": "img30.jpg",
+  "verdict": "BAD",
+  "issue": "not a Studebaker Starlight (generic 1950s sedan, single color); grille emblem badge"
+ },
+ {
+  "file": "img31.jpg",
+  "verdict": "BAD",
+  "issue": "frame border around image"
+ },
+ {
+  "file": "img32.jpg",
+  "verdict": "BAD",
+  "issue": "pseudo-text sign on dealership; old car at left edge in no-car scene; frame border"
+ },
+ {
+  "file": "img33.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img34.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img35.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img36.jpg",
+  "verdict": "BAD",
+  "issue": "pseudo-text signature scribble lower right; street of houses instead of factory yard"
+ },
+ {
+  "file": "img37.jpg",
+  "verdict": "BAD",
+  "issue": "pseudo lettering on car fender, license plate, thin frame border"
+ },
+ {
+  "file": "img38.jpg",
+  "verdict": "BAD",
+  "issue": "frame border around image"
+ },
+ {
+  "file": "img39.jpg",
+  "verdict": "BAD",
+  "issue": "frame border; cars have wheels and people visible inside; grille badge"
+ },
+ {
+  "file": "img40.jpg",
+  "verdict": "BAD",
+  "issue": "license plate with text, hood emblem"
+ },
+ {
+  "file": "img41.jpg",
+  "verdict": "BAD",
+  "issue": "frame border; radiator emblem"
+ },
+ {
+  "file": "img42.jpg",
+  "verdict": "BAD",
+  "issue": "two boxy closed-cab vehicles side by side instead of column of four Willys jeeps"
+ },
+ {
+  "file": "img43.jpg",
+  "verdict": "BAD",
+  "issue": "hood emblem badge; thin border"
+ },
+ {
+  "file": "img44.jpg",
+  "verdict": "BAD",
+  "issue": "frame border"
+ },
+ {
+  "file": "img45.jpg",
+  "verdict": "BAD",
+  "issue": "highway full of walking people instead of empty"
+ },
+ {
+  "file": "img46.jpg",
+  "verdict": "BAD",
+  "issue": "engine hybrid with headlights and a wheel attached"
+ },
+ {
+  "file": "img47.jpg",
+  "verdict": "BAD",
+  "issue": "red sign with pseudo text at right edge"
+ },
+ {
+  "file": "img48.jpg",
+  "verdict": "BAD",
+  "issue": "pseudo-text signs on buildings; partial car at right edge"
+ },
+ {
+  "file": "img49.jpg",
+  "verdict": "BAD",
+  "issue": "1950s car with chrome script/badges and license plate"
+ },
+ {
+  "file": "img50.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img51.jpg",
+  "verdict": "BAD",
+  "issue": "frame border"
+ },
+ {
+  "file": "img52.jpg",
+  "verdict": "BAD",
+  "issue": "pseudo-text sign upper right"
+ },
+ {
+  "file": "img53.jpg",
+  "verdict": "BAD",
+  "issue": "old vehicles and many people in a scene that should be empty; text signs"
+ },
+ {
+  "file": "img54.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img55.jpg",
+  "verdict": "BAD",
+  "issue": "frame border"
+ },
+ {
+  "file": "img56.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img57.jpg",
+  "verdict": "BAD",
+  "issue": "frame border; driver sits left while steering wheel on right (not behind wheel)"
+ },
+ {
+  "file": "img58.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img59.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img60.jpg",
+  "verdict": "BAD",
+  "issue": "mid-1950s cars with badges and plates, wrong era"
+ },
+ {
+  "file": "img61.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img62.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img63.jpg",
+  "verdict": "BAD",
+  "issue": "frame border"
+ },
+ {
+  "file": "img64.jpg",
+  "verdict": "BAD",
+  "issue": "driver on right side; lettering on hood emblem"
+ },
+ {
+  "file": "img65.jpg",
+  "verdict": "BAD",
+  "issue": "frame border; person sitting inside red car; license plates"
+ },
+ {
+  "file": "img66.jpg",
+  "verdict": "BAD",
+  "issue": "pseudo-text plaque on factory gate"
+ },
+ {
+  "file": "img67.jpg",
+  "verdict": "BAD",
+  "issue": "ghostly translucent figure behind lamp, extra people"
+ },
+ {
+  "file": "img68.jpg",
+  "verdict": "BAD",
+  "issue": "hood emblem badge"
+ },
+ {
+  "file": "img69.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img70.jpg",
+  "verdict": "BAD",
+  "issue": "three photos instead of five"
+ },
+ {
+  "file": "img71.jpg",
+  "verdict": "BAD",
+  "issue": "frame border; people present though scene says nobody"
+ },
+ {
+  "file": "img72.jpg",
+  "verdict": "BAD",
+  "issue": "frame border; pseudo-text shop signs; signature scribble lower right"
+ },
+ {
+  "file": "img73.jpg",
+  "verdict": "BAD",
+  "issue": "Tucker has four headlights instead of three; person inside"
+ },
+ {
+  "file": "img74.jpg",
+  "verdict": "BAD",
+  "issue": "car has four headlights; frame border"
+ },
+ {
+  "file": "img75.jpg",
+  "verdict": "BAD",
+  "issue": "twin-engine plane instead of four-engine bomber; frame border"
+ },
+ {
+  "file": "img76.jpg",
+  "verdict": "BAD",
+  "issue": "pseudo lettering emblem on hood and above windshield"
+ },
+ {
+  "file": "img77.jpg",
+  "verdict": "BAD",
+  "issue": "hood emblem; license plates on other cars"
+ },
+ {
+  "file": "img78.jpg",
+  "verdict": "BAD",
+  "issue": "frame border"
+ },
+ {
+  "file": "img79.jpg",
+  "verdict": "BAD",
+  "issue": "mid-1950s style car, not 1949 Ford; badges"
+ },
+ {
+  "file": "img80.jpg",
+  "verdict": "BAD",
+  "issue": "single-engine plane, not twin-boom P-38; letters on wing/fuselage"
+ },
+ {
+  "file": "img81.jpg",
+  "verdict": "BAD",
+  "issue": "pseudo-text license plate on bumper; mid-1950s car style"
+ },
+ {
+  "file": "img82.jpg",
+  "verdict": "BAD",
+  "issue": "readable shop sign text upper left; license plate; both cars 1950s style"
+ },
+ {
+  "file": "img83.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img84.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img85.jpg",
+  "verdict": "BAD",
+  "issue": "only two officials instead of three; grille badge"
+ },
+ {
+  "file": "img86.jpg",
+  "verdict": "BAD",
+  "issue": "readable text WILLOW RUN on building; frame border"
+ },
+ {
+  "file": "img87.jpg",
+  "verdict": "BAD",
+  "issue": "1950s cars instead of early-1970s; people outside; plates and signs with text"
+ },
+ {
+  "file": "img88.jpg",
+  "verdict": "BAD",
+  "issue": "pseudo-text captions under wall drawings"
+ },
+ {
+  "file": "img89.jpg",
+  "verdict": "BAD",
+  "issue": "frame border"
+ },
+ {
+  "file": "img90.jpg",
+  "verdict": "OK",
+  "issue": ""
+ }
+]
