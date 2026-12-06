@@ -190,7 +190,7 @@
 },
 {
 "kind": "img",
-"dur": 5.554,
+"dur": 9.256,
 "p": 4,
 "j": 1,
 "name": "a12",
@@ -199,84 +199,57 @@
 },
 {
 "kind": "img",
-"dur": 5.554,
+"dur": 9.256,
 "p": 4,
 "j": 2,
 "name": "a20",
 "src": "img/a20.jpg",
-"t0": 130.984
+"t0": 134.686
 },
 {
 "kind": "img",
-"dur": 5.554,
+"dur": 9.256,
 "p": 4,
 "j": 3,
-"name": "a13",
-"src": "img/a13.jpg",
-"t0": 136.538
-},
-{
-"kind": "img",
-"dur": 5.554,
-"p": 4,
-"j": 4,
 "name": "a14",
 "src": "img/a14.jpg",
-"t0": 142.092
+"t0": 143.942
 },
 {
 "kind": "img",
-"dur": 5.554,
-"p": 4,
-"j": 5,
-"name": "a21",
-"src": "img/a21.jpg",
-"t0": 147.646
-},
-{
-"kind": "img",
-"dur": 7.227,
+"dur": 9.636,
 "p": 5,
 "j": 0,
-"name": "a15",
-"src": "img/a15.jpg",
-"t0": 153.2
-},
-{
-"kind": "img",
-"dur": 7.227,
-"p": 5,
-"j": 1,
 "name": "a16",
 "src": "img/a16.jpg",
-"t0": 160.427
+"t0": 153.198
 },
 {
 "kind": "stat",
 "dur": 4.5,
 "p": 5,
-"j": 2,
-"src": "clips/h05_2.mp4",
+"j": 1,
+"src": "clips/h05_1.mp4",
 "url": "card.html?k=stat&n=~3+YEARS&l=FROM+FIRST+SKETCH+TO+SHOWROOM&s=A+1940s+CAR",
-"t0": 167.654
+"t0": 162.834
 },
 {
 "kind": "img",
-"dur": 7.227,
+"dur": 9.636,
 "p": 5,
-"j": 3,
+"j": 2,
 "name": "a17",
 "src": "img/a17.jpg",
-"t0": 172.154
+"t0": 167.334
 },
 {
 "kind": "img",
-"dur": 7.227,
+"dur": 9.636,
 "p": 5,
-"j": 4,
+"j": 3,
 "name": "a18",
 "src": "img/a18.jpg",
-"t0": 179.381
+"t0": 176.97
 },
 {
 "kind": "title",
@@ -285,7 +258,7 @@
 "j": 0,
 "src": "clips/h06_0.mp4",
 "url": "card.html?k=title&n=CLUE+TWO&l=THE+HUNGRY+COUNTRY",
-"t0": 186.608
+"t0": 186.606
 },
 {
 "kind": "img",
@@ -294,7 +267,7 @@
 "j": 1,
 "name": "b01",
 "src": "img/b01.jpg",
-"t0": 190.608
+"t0": 190.606
 },
 {
 "kind": "img",
@@ -303,7 +276,7 @@
 "j": 2,
 "name": "b02",
 "src": "img/b02.jpg",
-"t0": 196.584
+"t0": 196.582
 },
 {
 "kind": "stat",
@@ -312,7 +285,7 @@
 "j": 3,
 "src": "clips/h06_3.mp4",
 "url": "card.html?k=stat&n=35+MPH&l=THE+NATIONAL+%22VICTORY+SPEED%22&s=FROM+1942",
-"t0": 202.56
+"t0": 202.558
 },
 {
 "kind": "img",
@@ -321,7 +294,7 @@
 "j": 4,
 "name": "b03",
 "src": "img/b03.jpg",
-"t0": 207.06
+"t0": 207.058
 },
 {
 "kind": "stat",
@@ -330,7 +303,7 @@
 "j": 0,
 "src": "clips/h07_0.mp4",
 "url": "card.html?k=stat&n=26%2C000%2C000&l=CARS+STILL+ON+THE+ROAD&s=AUGUST+1945+%C2%B7+MOST+OF+THEM+WORN+OUT",
-"t0": 213.036
+"t0": 213.034
 },
 {
 "kind": "img",
@@ -339,7 +312,7 @@
 "j": 1,
 "name": "b04",
 "src": "img/b04.jpg",
-"t0": 217.536
+"t0": 217.534
 },
 {
 "kind": "img",
@@ -348,7 +321,7 @@
 "j": 2,
 "name": "b05",
 "src": "img/b05.jpg",
-"t0": 222.388
+"t0": 222.386
 },
 {
 "kind": "info",
@@ -357,7 +330,7 @@
 "j": 3,
 "src": "clips/h07_3.mp4",
 "url": "infocards.html?d=eyJrIjogImJhcnMiLCAidGl0bGUiOiAiSE9VU0VIT0xEUyBXSVRIIEEgQ0FSIiwgInVuaXQiOiAiJSIsICJpdGVtcyI6IFtbIjE5NDEiLCA4OF0sIFsiMTk0NSIsIDczXV0sICJub3RlIjogIlNPVVJDRTogTkFUSU9OQUwgV1dJSSBNVVNFVU0ifQ==",
-"t0": 227.24
+"t0": 227.238
 },
 {
 "kind": "img",
@@ -366,7 +339,7 @@
 "j": 4,
 "name": "b06",
 "src": "img/b06.jpg",
-"t0": 234.24
+"t0": 234.238
 },
 {
 "kind": "img",
@@ -375,7 +348,7 @@
 "j": 5,
 "name": "b07",
 "src": "img/b07.jpg",
-"t0": 239.092
+"t0": 239.09
 },
 {
 "kind": "img",
@@ -384,7 +357,7 @@
 "j": 0,
 "name": "b08",
 "src": "img/b08.jpg",
-"t0": 243.944
+"t0": 243.942
 },
 {
 "kind": "img",
@@ -393,7 +366,7 @@
 "j": 1,
 "name": "b09",
 "src": "img/b09.jpg",
-"t0": 250.643
+"t0": 250.641
 },
 {
 "kind": "img",
@@ -402,7 +375,7 @@
 "j": 2,
 "name": "b10",
 "src": "img/b10.jpg",
-"t0": 257.342
+"t0": 257.34
 },
 {
 "kind": "img",
@@ -411,7 +384,7 @@
 "j": 3,
 "name": "b11",
 "src": "img/b11.jpg",
-"t0": 264.041
+"t0": 264.039
 },
 {
 "kind": "img",
@@ -420,7 +393,7 @@
 "j": 4,
 "name": "b16",
 "src": "img/b16.jpg",
-"t0": 270.74
+"t0": 270.738
 },
 {
 "kind": "img",
@@ -429,7 +402,7 @@
 "j": 0,
 "name": "b12",
 "src": "img/b12.jpg",
-"t0": 277.439
+"t0": 277.437
 },
 {
 "kind": "img",
@@ -438,7 +411,7 @@
 "j": 1,
 "name": "b13",
 "src": "img/b13.jpg",
-"t0": 282.841
+"t0": 282.839
 },
 {
 "kind": "img",
@@ -447,7 +420,7 @@
 "j": 2,
 "name": "b14",
 "src": "img/b14.jpg",
-"t0": 288.243
+"t0": 288.241
 },
 {
 "kind": "img",
@@ -456,7 +429,7 @@
 "j": 3,
 "name": "b15",
 "src": "img/b15.jpg",
-"t0": 293.645
+"t0": 293.643
 },
 {
 "kind": "title",
@@ -465,7 +438,7 @@
 "j": 0,
 "src": "clips/h10_0.mp4",
 "url": "card.html?k=title&n=CLUE+THREE&l=THE+FIRST+POSTWAR+CAR",
-"t0": 299.047
+"t0": 299.045
 },
 {
 "kind": "img",
@@ -474,7 +447,7 @@
 "j": 1,
 "name": "c01",
 "src": "img/c01.jpg",
-"t0": 303.047
+"t0": 303.045
 },
 {
 "kind": "img",
@@ -483,7 +456,7 @@
 "j": 2,
 "name": "c02",
 "src": "img/c02.jpg",
-"t0": 309.476
+"t0": 309.474
 },
 {
 "kind": "img",
@@ -492,7 +465,7 @@
 "j": 3,
 "name": "c03",
 "src": "img/c03.jpg",
-"t0": 315.905
+"t0": 315.903
 },
 {
 "kind": "info",
@@ -501,7 +474,7 @@
 "j": 0,
 "src": "clips/h11_0.mp4",
 "url": "infocards.html?d=eyJrIjogImNvbXBhcmUiLCAidGl0bGUiOiAiMTk0MiBGT1JEIHZzIDE5NDYgRk9SRCIsICJsZWZ0IjogIjE5NDIiLCAicmlnaHQiOiAiMTk0NiIsICJyb3dzIjogW1siQm9keSIsICJwcmUtd2FyIiwgInRoZSBzYW1lIl0sIFsiR3JpbGxlIiwgInZlcnRpY2FsIGJhcnMiLCAiaG9yaXpvbnRhbCBiYXJzIl0sIFsiVi04IHBvd2VyIiwgIjkwIGhwIiwgIjEwMCBocCJdLCBbIkRlc2lnbmVkIiwgIjE5NDDigJM0MSIsICIxOTQw4oCTNDEiXV19",
-"t0": 322.334
+"t0": 322.332
 },
 {
 "kind": "img",
@@ -510,7 +483,7 @@
 "j": 1,
 "name": "c05",
 "src": "img/c05.jpg",
-"t0": 329.334
+"t0": 329.332
 },
 {
 "kind": "img",
@@ -519,7 +492,7 @@
 "j": 2,
 "name": "c06",
 "src": "img/c06.jpg",
-"t0": 337.353
+"t0": 337.351
 },
 {
 "kind": "img",
@@ -528,7 +501,7 @@
 "j": 0,
 "name": "c07",
 "src": "img/c07.jpg",
-"t0": 345.372
+"t0": 345.37
 },
 {
 "kind": "stat",
@@ -537,7 +510,7 @@
 "j": 1,
 "src": "clips/h12_1.mp4",
 "url": "card.html?k=stat&n=75%2C000&l=CARS+HOPED+FOR+IN+JANUARY+1946&s=%3D+ALL+OF+1945",
-"t0": 351.941
+"t0": 351.939
 },
 {
 "kind": "img",
@@ -546,7 +519,7 @@
 "j": 2,
 "name": "c08",
 "src": "img/c08.jpg",
-"t0": 356.441
+"t0": 356.439
 },
 {
 "kind": "img",
@@ -555,7 +528,7 @@
 "j": 3,
 "name": "c09",
 "src": "img/c09.jpg",
-"t0": 363.01
+"t0": 363.008
 },
 {
 "kind": "title",
@@ -564,7 +537,7 @@
 "j": 0,
 "src": "clips/h13_0.mp4",
 "url": "card.html?k=title&n=CLUE+FOUR&l=THE+STRIKES",
-"t0": 369.579
+"t0": 369.577
 },
 {
 "kind": "img",
@@ -573,7 +546,7 @@
 "j": 1,
 "name": "c10",
 "src": "img/c10.jpg",
-"t0": 373.579
+"t0": 373.577
 },
 {
 "kind": "img",
@@ -582,7 +555,7 @@
 "j": 2,
 "name": "c11",
 "src": "img/c11.jpg",
-"t0": 380.414
+"t0": 380.412
 },
 {
 "kind": "stat",
@@ -591,7 +564,7 @@
 "j": 3,
 "src": "clips/h13_3.mp4",
 "url": "card.html?k=stat&n=113+DAYS&l=THE+GENERAL+MOTORS+STRIKE&s=320%2C000+WORKERS+%C2%B7+NOV+1945+%E2%80%93+MAR+1946",
-"t0": 387.249
+"t0": 387.247
 },
 {
 "kind": "img",
@@ -600,7 +573,7 @@
 "j": 4,
 "name": "c12",
 "src": "img/c12.jpg",
-"t0": 391.749
+"t0": 391.747
 },
 {
 "kind": "info",
@@ -609,7 +582,7 @@
 "j": 0,
 "src": "clips/h14_0.mp4",
 "url": "infocards.html?d=eyJrIjogInRpbWVsaW5lIiwgInRpdGxlIjogIlRIRSBKQU1NRUQgTUFDSElORSIsICJpdGVtcyI6IFtbIk5PViAxOTQ1IiwgIkdNIHN0cmlrZSBiZWdpbnMiXSwgWyJKQU4gMTk0NiIsICJTdGVlbCBzdHJpa2UiXSwgWyJNQVIgMTk0NiIsICJHTSBzdHJpa2UgZW5kcyJdLCBbIkFQUiAxOTQ2IiwgIkNvYWwgc3RyaWtlIl1dfQ==",
-"t0": 398.584
+"t0": 398.582
 },
 {
 "kind": "img",
@@ -618,7 +591,7 @@
 "j": 1,
 "name": "c13",
 "src": "img/c13.jpg",
-"t0": 405.584
+"t0": 405.582
 },
 {
 "kind": "img",
@@ -627,7 +600,7 @@
 "j": 2,
 "name": "c14",
 "src": "img/c14.jpg",
-"t0": 410.133
+"t0": 410.131
 },
 {
 "kind": "img",
@@ -636,7 +609,7 @@
 "j": 3,
 "name": "c15",
 "src": "img/c15.jpg",
-"t0": 414.682
+"t0": 414.68
 },
 {
 "kind": "img",
@@ -645,7 +618,7 @@
 "j": 0,
 "name": "c16",
 "src": "img/c16.jpg",
-"t0": 419.231
+"t0": 419.229
 },
 {
 "kind": "img",
@@ -654,7 +627,7 @@
 "j": 1,
 "name": "c17",
 "src": "img/c17.jpg",
-"t0": 426.566
+"t0": 426.564
 },
 {
 "kind": "info",
@@ -663,7 +636,7 @@
 "j": 2,
 "src": "clips/h15_2.mp4",
 "url": "infocards.html?d=eyJrIjogInF1b3RlIiwgInRleHQiOiAiV2h5IHBvdXIgbWlsbGlvbnMgaW50byBuZXcgZGllcyB3aGVuIHRoZSBwcmljZSB5b3UgY291bGQgY2hhcmdlIHdhcyBmcm96ZW4gaW4gMTk0Mj8iLCAid2hvIjogIk9MRCBST0FEIFNUT1JJRVMgwrcgT1VSIFZJRVcifQ==",
-"t0": 433.901
+"t0": 433.899
 },
 {
 "kind": "img",
@@ -672,7 +645,7 @@
 "j": 3,
 "name": "c18",
 "src": "img/c18.jpg",
-"t0": 440.901
+"t0": 440.899
 },
 {
 "kind": "img",
@@ -681,7 +654,7 @@
 "j": 0,
 "name": "c19",
 "src": "img/c19.jpg",
-"t0": 448.236
+"t0": 448.234
 },
 {
 "kind": "img",
@@ -690,7 +663,7 @@
 "j": 1,
 "name": "c21",
 "src": "img/c21.jpg",
-"t0": 453.339
+"t0": 453.337
 },
 {
 "kind": "img",
@@ -699,7 +672,7 @@
 "j": 2,
 "name": "c20",
 "src": "img/c20.jpg",
-"t0": 458.442
+"t0": 458.44
 },
 {
 "kind": "title",
@@ -708,7 +681,7 @@
 "j": 0,
 "src": "clips/h17_0.mp4",
 "url": "card.html?k=title&n=CLUE+FIVE&l=THE+GAMBLERS",
-"t0": 463.545
+"t0": 463.543
 },
 {
 "kind": "map",
@@ -717,34 +690,25 @@
 "j": 1,
 "src": "clips/h17_1.mp4",
 "url": "map.html?m=makers",
-"t0": 467.545
+"t0": 467.543
 },
 {
 "kind": "img",
-"dur": 6.172,
+"dur": 9.258,
 "p": 17,
 "j": 2,
 "name": "d01",
 "src": "img/d01.jpg",
-"t0": 474.545
+"t0": 474.543
 },
 {
 "kind": "img",
-"dur": 6.172,
+"dur": 9.258,
 "p": 17,
 "j": 3,
-"name": "d02",
-"src": "img/d02.jpg",
-"t0": 480.717
-},
-{
-"kind": "img",
-"dur": 6.172,
-"p": 17,
-"j": 4,
 "name": "d03",
 "src": "img/d03.jpg",
-"t0": 486.889
+"t0": 483.801
 },
 {
 "kind": "img",
@@ -753,7 +717,7 @@
 "j": 0,
 "name": "d04",
 "src": "img/d04.jpg",
-"t0": 493.061
+"t0": 493.059
 },
 {
 "kind": "img",
@@ -762,7 +726,7 @@
 "j": 1,
 "name": "d05",
 "src": "img/d05.jpg",
-"t0": 497.267
+"t0": 497.265
 },
 {
 "kind": "img",
@@ -771,7 +735,7 @@
 "j": 2,
 "name": "d06",
 "src": "img/d06.jpg",
-"t0": 501.473
+"t0": 501.471
 },
 {
 "kind": "img",
@@ -780,7 +744,7 @@
 "j": 3,
 "name": "d07",
 "src": "img/d07.jpg",
-"t0": 505.679
+"t0": 505.677
 },
 {
 "kind": "img",
@@ -789,7 +753,7 @@
 "j": 0,
 "name": "d08",
 "src": "img/d08.jpg",
-"t0": 509.885
+"t0": 509.883
 },
 {
 "kind": "img",
@@ -798,7 +762,7 @@
 "j": 1,
 "name": "d09",
 "src": "img/d09.jpg",
-"t0": 516.583
+"t0": 516.581
 },
 {
 "kind": "img",
@@ -807,7 +771,7 @@
 "j": 2,
 "name": "d10",
 "src": "img/d10.jpg",
-"t0": 523.281
+"t0": 523.279
 },
 {
 "kind": "stat",
@@ -816,7 +780,7 @@
 "j": 3,
 "src": "clips/h19_3.mp4",
 "url": "card.html?k=stat&n=~50&l=TUCKER+48s+EVER+BUILT&s=CHICAGO+%C2%B7+1947%E2%80%931948",
-"t0": 529.979
+"t0": 529.977
 },
 {
 "kind": "img",
@@ -825,7 +789,7 @@
 "j": 4,
 "name": "d11",
 "src": "img/d11.jpg",
-"t0": 534.479
+"t0": 534.477
 },
 {
 "kind": "map",
@@ -834,7 +798,7 @@
 "j": 0,
 "src": "clips/h20_0.mp4",
 "url": "map.html?m=gorky",
-"t0": 541.177
+"t0": 541.175
 },
 {
 "kind": "img",
@@ -843,7 +807,7 @@
 "j": 1,
 "name": "d12",
 "src": "img/d12.jpg",
-"t0": 548.177
+"t0": 548.175
 },
 {
 "kind": "img",
@@ -852,7 +816,7 @@
 "j": 2,
 "name": "d13",
 "src": "img/d13.jpg",
-"t0": 555.562
+"t0": 555.56
 },
 {
 "kind": "img",
@@ -861,7 +825,7 @@
 "j": 3,
 "name": "d14",
 "src": "img/d14.jpg",
-"t0": 562.947
+"t0": 562.945
 },
 {
 "kind": "img",
@@ -870,7 +834,7 @@
 "j": 4,
 "name": "d15",
 "src": "img/d15.jpg",
-"t0": 570.332
+"t0": 570.33
 },
 {
 "kind": "info",
@@ -879,7 +843,7 @@
 "j": 0,
 "src": "clips/h21_0.mp4",
 "url": "infocards.html?d=eyJrIjogImNvbXBhcmUiLCAidGl0bGUiOiAiVFdPIENBUlMgT0YgMTk0NiIsICJsZWZ0IjogIkZPUkQgwrcgVVNBIiwgInJpZ2h0IjogIlBPQkVEQSDCtyBVU1NSIiwgInJvd3MiOiBbWyJGZW5kZXJzIiwgInNlcGFyYXRlIiwgImJ1aWx0IGludG8gYm9keSJdLCBbIlNoYXBlIGRyYXduIiwgIjE5NDDigJM0MSIsICIxOTQz4oCTNDQiXSwgWyJNYXNzIHByb2R1Y3Rpb24iLCAiSnVseSAxOTQ1IiwgIjE5NDciXSwgWyJXaG8gZGVjaWRlZCIsICJ0aGUgYnV5ZXJzIiwgIk1vc2NvdyJdXX0=",
-"t0": 577.717
+"t0": 577.715
 },
 {
 "kind": "img",
@@ -888,7 +852,7 @@
 "j": 1,
 "name": "d16",
 "src": "img/d16.jpg",
-"t0": 584.717
+"t0": 584.715
 },
 {
 "kind": "img",
@@ -897,7 +861,7 @@
 "j": 2,
 "name": "d19",
 "src": "img/d19.jpg",
-"t0": 591.382
+"t0": 591.38
 },
 {
 "kind": "img",
@@ -906,7 +870,7 @@
 "j": 3,
 "name": "d17",
 "src": "img/d17.jpg",
-"t0": 598.047
+"t0": 598.045
 },
 {
 "kind": "img",
@@ -915,7 +879,7 @@
 "j": 4,
 "name": "d20",
 "src": "img/d20.jpg",
-"t0": 604.712
+"t0": 604.71
 },
 {
 "kind": "img",
@@ -924,7 +888,7 @@
 "j": 5,
 "name": "d18",
 "src": "img/d18.jpg",
-"t0": 611.377
+"t0": 611.375
 },
 {
 "kind": "title",
@@ -933,52 +897,43 @@
 "j": 0,
 "src": "clips/h22_0.mp4",
 "url": "card.html?k=title&n=THE+ANSWER&l=FIVE+CLUES+%C2%B7+ONE+REASON",
-"t0": 618.042
+"t0": 618.04
 },
 {
 "kind": "img",
-"dur": 5.191,
+"dur": 6.922,
 "p": 22,
 "j": 1,
 "name": "e01",
 "src": "img/e01.jpg",
-"t0": 622.042
-},
-{
-"kind": "img",
-"dur": 5.191,
-"p": 22,
-"j": 2,
-"name": "e15",
-"src": "img/e15.jpg",
-"t0": 627.233
+"t0": 622.04
 },
 {
 "kind": "info",
 "dur": 7.0,
 "p": 22,
-"j": 3,
-"src": "clips/h22_3.mp4",
+"j": 2,
+"src": "clips/h22_2.mp4",
 "url": "infocards.html?d=eyJrIjogInRpbWVsaW5lIiwgInRpdGxlIjogIkZST00gRlJPWkVOIFRPIE5FVyIsICJpdGVtcyI6IFtbIkZFQiAxOTQyIiwgIkNhciBsaW5lIHN0b3BzIl0sIFsiSlVMIDE5NDUiLCAiRmlyc3QgcG9zdHdhciBGb3JkIl0sIFsiQVBSIDE5NDYiLCAiTmV3IFN0dWRlYmFrZXIiXSwgWyJKVU4gMTk0OCIsICIxOTQ5IEZvcmQgdW52ZWlsZWQiXV19",
-"t0": 632.424
+"t0": 628.962
 },
 {
 "kind": "img",
-"dur": 5.191,
+"dur": 6.922,
 "p": 22,
-"j": 4,
+"j": 3,
 "name": "e02",
 "src": "img/e02.jpg",
-"t0": 639.424
+"t0": 635.962
 },
 {
 "kind": "img",
-"dur": 5.191,
+"dur": 6.922,
 "p": 22,
-"j": 5,
+"j": 4,
 "name": "e16",
 "src": "img/e16.jpg",
-"t0": 644.615
+"t0": 642.884
 },
 {
 "kind": "img",
@@ -1000,7 +955,7 @@
 },
 {
 "kind": "img",
-"dur": 5.522,
+"dur": 8.284,
 "p": 24,
 "j": 0,
 "name": "e06",
@@ -1009,12 +964,12 @@
 },
 {
 "kind": "img",
-"dur": 5.522,
+"dur": 8.284,
 "p": 24,
 "j": 1,
 "name": "e07",
 "src": "img/e07.jpg",
-"t0": 677.164
+"t0": 679.926
 },
 {
 "kind": "stat",
@@ -1023,16 +978,7 @@
 "j": 2,
 "src": "clips/h24_2.mp4",
 "url": "card.html?k=stat&n=1%2C118%2C308&l=1949+FORDS+BUILT&s=THE+CAR+THAT+SAVED+THE+COMPANY",
-"t0": 682.686
-},
-{
-"kind": "img",
-"dur": 5.522,
-"p": 24,
-"j": 3,
-"name": "e08",
-"src": "img/e08.jpg",
-"t0": 687.186
+"t0": 688.21
 },
 {
 "kind": "stat",
@@ -1041,7 +987,7 @@
 "j": 0,
 "src": "clips/h25_0.mp4",
 "url": "card.html?k=stat&n=5%2C000%2C000&l=PASSENGER+CARS+BUILT+IN+1949&s=MORE+THAN+EVER+BEFORE",
-"t0": 692.708
+"t0": 692.71
 },
 {
 "kind": "img",
@@ -1050,7 +996,7 @@
 "j": 1,
 "name": "e09",
 "src": "img/e09.jpg",
-"t0": 697.208
+"t0": 697.21
 },
 {
 "kind": "img",
@@ -1059,7 +1005,7 @@
 "j": 2,
 "name": "e17",
 "src": "img/e17.jpg",
-"t0": 702.353
+"t0": 702.355
 },
 {
 "kind": "img",
@@ -1068,7 +1014,7 @@
 "j": 3,
 "name": "e10",
 "src": "img/e10.jpg",
-"t0": 707.498
+"t0": 707.5
 },
 {
 "kind": "img",
@@ -1077,7 +1023,7 @@
 "j": 0,
 "name": "e11",
 "src": "img/e11.jpg",
-"t0": 712.643
+"t0": 712.645
 },
 {
 "kind": "img",
@@ -1086,7 +1032,7 @@
 "j": 1,
 "name": "e18",
 "src": "img/e18.jpg",
-"t0": 719.97
+"t0": 719.972
 },
 {
 "kind": "img",
@@ -1095,7 +1041,7 @@
 "j": 2,
 "name": "e12",
 "src": "img/e12.jpg",
-"t0": 727.297
+"t0": 727.299
 },
 {
 "kind": "img",
@@ -1104,7 +1050,7 @@
 "j": 3,
 "name": "e13",
 "src": "img/e13.jpg",
-"t0": 734.624
+"t0": 734.626
 },
 {
 "kind": "img",
@@ -1113,7 +1059,7 @@
 "j": 0,
 "name": "e14",
 "src": "img/e14.jpg",
-"t0": 741.951
+"t0": 741.953
 },
 {
 "kind": "img",
@@ -1122,7 +1068,7 @@
 "j": 1,
 "name": "e19",
 "src": "img/e19.jpg",
-"t0": 746.907
+"t0": 746.909
 },
 {
 "kind": "end",
@@ -1131,6 +1077,6 @@
 "j": 2,
 "src": "clips/h27_2.mp4",
 "url": "card.html?k=title&n=FRONTLINE+DAYS&l=SUBSCRIBE+%C2%B7+NEXT%3A+LIFE+IN+A+GERMAN+STALAG",
-"t0": 751.863
+"t0": 751.865
 }
 ]

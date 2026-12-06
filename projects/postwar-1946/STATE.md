@@ -14,9 +14,9 @@
 - [x] 2 ssenari (script.txt)
 - [x] 3 promptlar (90 kadr × 1)
 - [x] 4 şəkillər (Cloudflare 90/90, img/)
-- [ ] 5 yoxlayıcı seçimi (picks.json)
+- [x] 5 yoxlayıcı seçimi (good.json; 5 raund rev1..rev5.json; 93 kadr; çıxarılan: z02 z05 e03 a13 a15 a21 d02 e08 e15)
 - [x] 6 səs (aud/timeline.json, 756 s; vo.wav lokal — itərsə tts.py)
-- [ ] 7 canlı kliplər
+- [x] 7 canlı kliplər (clips_ok.json: LTX z04 a10 a20 b06 c03 c19 d08 + Wan d14; BAD: d15 c10 a17 a02 wan, a06 c15 d12 e09 e13 ltx)
 - [ ] 8 render
 - [ ] 9 yekun yoxlama
 - [ ] 10 video+thumbnail repoda

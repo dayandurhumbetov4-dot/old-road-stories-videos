@@ -1,0 +1,9 @@
+[
+  {"file":"img01.jpg","verdict":"OK","issue":"Glowing glass doors at night on a wet sidewalk, no people or vehicles; the small plaque inside has no readable text"},
+  {"file":"img02.jpg","verdict":"OK","issue":"Calm golden river at sunset, no people or vehicles; minor deviation: a row of town buildings stands on the right bank instead of only forest"},
+  {"file":"img03.jpg","verdict":"BAD","issue":"Two men at the table instead of one; the car sketch looks like a 3D model rising off the paper, not a line drawing; framed certificate on the left wall has pseudo-text"},
+  {"file":"img04.jpg","verdict":"BAD","issue":"Pseudo-text signs on the storefronts on both sides of the road; buildings line the highway, so it is not an empty desert road"},
+  {"file":"img05.jpg","verdict":"OK","issue":"Neat tire stacks, sunbeams through windows, nobody, no text"},
+  {"file":"clip01","verdict":"BAD","issue":"The press head morphs between frames: the round perforated die plate reshapes into a flat-bottomed block and the upper housing changes shape; the die does not visibly lower (f4 it looks higher)"},
+  {"file":"clip02","verdict":"BAD","issue":"No overhead crane anywhere; workers morph or swap identity frame to frame (the white-shirt foreground man in f1 disappears; figures pop in and out near the engines); one worker's arm stretches unnaturally onto an engine in f3"}
+]
