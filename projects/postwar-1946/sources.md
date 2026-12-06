@@ -1,0 +1,11 @@
+- The Henry Ford — Last Ford V-8 for the duration, Feb 10 1942: https://www.thehenryford.org/collections/explore/artifact/204093
+- Mac's Motor City Garage — 1942 blackout cars: https://macsmotorcitygarage.com/gearing-for-war-the-motor-citys-1942-blackout-cars/
+- National WWII Museum — Making automobiles last: https://www.nationalww2museum.org/war/articles/automobile-rationing-world-war-ii
+- Automotive History — July 3, 1945 first postwar cars: https://automotivehistory.org/july-3-1945-the-first-postwar-cars/
+- HowStuffWorks — 1941–1948 Ford Super DeLuxe: https://auto.howstuffworks.com/1941-1948-ford-super-deluxe5.htm
+- TIME, Jan 14 1946 — Autos: Out of Storage: https://time.com/archive/6823069/autos-out-of-storage/
+- 1945–46 GM strike: https://en.wikipedia.org/wiki/1945-46_United_Auto_Workers_strike
+- Mac's Motor City Garage — First by far with a postwar car: https://macsmotorcitygarage.com/first-by-far-with-a-postwar-car-studebaker-for-1947/
+- GAZ-M20 Pobeda: https://en.wikipedia.org/wiki/GAZ-M20_Pobeda
+- Ford — The 1949 Ford: https://www.fromtheroad.ford.com/us/en/articles/2021/the-1949-ford.html
+- EBSCO — American automobile industry in the 1940s: https://www.ebsco.com/research-starters/history/american-automobile-industry-1940s

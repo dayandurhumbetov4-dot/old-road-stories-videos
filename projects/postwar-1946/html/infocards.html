@@ -1,0 +1,58 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- Info kartları (2026-12-05, monetizasiya qaydası: slayd-şou təəssüratını azaltmaq üçün).
+URL: infocards.html?d=<base64url JSON>  (və ya ?j=<urlencoded JSON>)
+Növlər:
+ {"k":"compare","title":"FORD MODEL A vs GAZ-A","left":"USA · 1930","right":"USSR · 1932","rows":[["Engine","3.3 L I4","3.3 L I4"],["Built","4.8 million","41,917"]]}
+ {"k":"timeline","title":"FROM DEARBORN TO MOSCOW","items":[["1929","Ford deal signed"],["1932","Gorky plant opens"],["1945","ZIS-110 prototypes"]]}
+ {"k":"bars","title":"CARS ON THE ROAD · 1928","unit":"","items":[["USA",20000000],["USSR",20000]],"note":"ROUGH FIGURES"}
+ {"k":"quote","text":"No matter where industry prospers...","who":"HENRY FORD, 1929"}
+ {"k":"vs","left":"PACKARD SUPER EIGHT","right":"ZIS-110","sub":"1942 · DETROIT   →   1946 · MOSCOW"}
+window.seek(t) — rec.py ilə kadr-kadr yazılır. -->
+<style>
+html,body{margin:0;width:1280px;height:720px;overflow:hidden;background:#1d150e;font-family:"DejaVu Sans",sans-serif}
+#b{position:absolute;inset:0;transform-origin:50% 50%}
+.bg{position:absolute;inset:-40px;background:radial-gradient(ellipse at center,#3a2a1a 0%,#120c07 78%)}
+.grain{position:absolute;inset:0;opacity:.07;background-image:repeating-radial-gradient(circle at 37% 62%,#fff 0 1px,transparent 1px 3px)}
+.ti{position:absolute;left:0;right:0;top:52px;text-align:center;font:900 46px "DejaVu Serif",serif;color:#f0dcae;letter-spacing:3px;text-shadow:0 4px 0 #000}
+.rule{position:absolute;left:340px;width:600px;height:2px;background:#b9873f;top:118px}
+.o{opacity:0}
+table{position:absolute;left:140px;width:1000px;top:190px;border-collapse:collapse}
+td{padding:16px 10px;border-bottom:1px solid rgba(185,135,63,.45);font:700 30px "DejaVu Sans",sans-serif;color:#f0dcae}
+td.l{color:#b9a789;font-weight:600;font-size:24px;letter-spacing:3px;width:30%}
+td.a,td.c{text-align:center;width:35%}
+th{font:800 26px "DejaVu Sans",sans-serif;color:#d46a3c;letter-spacing:4px;padding-bottom:14px}
+.tl{position:absolute;left:210px;right:210px;top:380px;height:4px;background:#b9873f;transform-origin:0 50%}
+.ev{position:absolute;top:300px;width:220px;margin-left:-110px;text-align:center}
+.ev .y{font:900 44px "DejaVu Serif",serif;color:#f0dcae;text-shadow:0 3px 0 #000}
+.ev .dot{width:22px;height:22px;border-radius:50%;background:#d46a3c;border:3px solid #f0dcae;margin:18px auto 22px}
+.ev .tx{font:600 22px/1.3 "DejaVu Sans",sans-serif;color:#d9c7a3}
+.bar{position:absolute;left:330px;height:70px;background:#b9873f;transform-origin:0 50%}
+.bl{position:absolute;left:90px;width:220px;text-align:right;font:800 30px "DejaVu Sans",sans-serif;color:#f0dcae}
+.bv{position:absolute;font:800 30px "DejaVu Sans",sans-serif;color:#f0dcae}
+.note{position:absolute;left:0;right:0;bottom:70px;text-align:center;font:600 18px sans-serif;color:#8f7d60;letter-spacing:4px}
+.q{position:absolute;left:170px;right:170px;top:190px;font:italic 700 44px/1.35 "DejaVu Serif",serif;color:#f0dcae;text-align:center}
+.qm{position:absolute;left:0;right:0;top:80px;text-align:center;font:900 160px/1 "DejaVu Serif",serif;color:#b9873f}
+.who{position:absolute;left:0;right:0;top:560px;text-align:center;font:800 24px sans-serif;color:#d46a3c;letter-spacing:6px}
+.vsL,.vsR{position:absolute;top:250px;width:520px;text-align:center;font:900 54px/1.1 "DejaVu Serif",serif;color:#f0dcae;text-shadow:0 5px 0 #000}
+.vsL{left:60px}.vsR{right:60px}
+.vsX{position:absolute;left:0;right:0;top:250px;text-align:center;font:900 90px "DejaVu Serif",serif;color:#d46a3c}
+.vsS{position:absolute;left:0;right:0;top:470px;text-align:center;font:700 24px sans-serif;color:#b9a789;letter-spacing:4px}
+</style></head><body><div id="b"><div class="bg"></div><div id="c"></div></div><div class="grain"></div>
+<script>
+const q=new URLSearchParams(location.search);
+let D;try{D=q.get('d')?JSON.parse(decodeURIComponent(escape(atob(q.get('d').replace(/-/g,'+').replace(/_/g,'/'))))):JSON.parse(q.get('j'))}catch(e){D={k:'quote',text:'BAD CARD DATA',who:''}}
+const C=document.getElementById('c');const A=[];// [el, t0, kind]
+function add(h,t0,cls){const e=document.createElement('div');e.innerHTML=h;const n=e.firstElementChild;if(cls)n.classList.add(cls);C.appendChild(n);if(t0!==null)A.push([n,t0]);return n}
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+if(D.title){add(`<div class="ti">${esc(D.title)}</div>`,0.0,'o');add('<div class="rule"></div>',null)}
+let bars=[];
+if(D.k==='compare'){let h=`<table><tr><th></th><th>${esc(D.left)}</th><th>${esc(D.right)}</th></tr>`;D.rows.forEach((r,i)=>h+=`<tr class="o" data-t="${0.8+i*0.6}"><td class="l">${esc(r[0])}</td><td class="a">${esc(r[1])}</td><td class="c">${esc(r[2])}</td></tr>`);h+='</table>';const t=add(h,0.4,'o');t.querySelectorAll('tr[data-t]').forEach(r=>A.push([r,+r.dataset.t]))}
+if(D.k==='timeline'){const L=add('<div class="tl"></div>',null);L.style.transform='scaleX(0)';bars.push([L,0.3,1.0+0.6*D.items.length,'x']);const n=D.items.length;D.items.forEach((it,i)=>{const x=210+860*(n==1?0.5:i/(n-1));const e=add(`<div class="ev o"><div class="y">${esc(it[0])}</div><div class="dot"></div><div class="tx">${esc(it[1])}</div></div>`,0.6+0.6*i);e.style.left=x+'px'})}
+if(D.k==='bars'){const mx=Math.max(...D.items.map(x=>x[1]));const n=D.items.length;const top=200+(400-n*110)/2;D.items.forEach((it,i)=>{const y=top+i*110;const l=add(`<div class="bl o">${esc(it[0])}</div>`,0.3+0.3*i);l.style.top=(y+16)+'px';const w=Math.max(6,600*it[1]/mx);const b=add('<div class="bar"></div>',null);b.style.top=y+'px';b.style.width=w+'px';b.style.transform='scaleX(0)';if(i%2)b.style.background='#d46a3c';const v=add(`<div class="bv o">${Number(it[1]).toLocaleString('en-US')}${esc(D.unit||'')}</div>`,1.0+0.5*i+1.0);v.style.top=(y+16)+'px';v.style.left=(345+w)+'px';bars.push([b,0.6+0.5*i,1.2,'x'])});if(D.note)add(`<div class="note">${esc(D.note)}</div>`,1.5,'o')}
+if(D.k==='quote'){add('<div class="qm">“</div>',0.1,'o');add(`<div class="q">${esc(D.text)}</div>`,0.4,'o');add(`<div class="who">— ${esc(D.who)}</div>`,1.4,'o')}
+if(D.k==='vs'){add(`<div class="vsL">${esc(D.left)}</div>`,0.2,'o');add('<div class="vsX">VS</div>',0.8,'o');add(`<div class="vsR">${esc(D.right)}</div>`,1.2,'o');if(D.sub)add(`<div class="vsS">${esc(D.sub)}</div>`,1.8,'o')}
+window.seek=function(t){
+ for(const [e,t0] of A) e.style.opacity=Math.min(1,Math.max(0,(t-t0)/0.5));
+ for(const [e,t0,d] of bars){const k=Math.min(1,Math.max(0,(t-t0)/d));e.style.transform=`scaleX(${1-Math.pow(1-k,3)})`}
+ document.getElementById('b').style.transform=`scale(${1+0.03*t/6})`};seek(0);
+</script></body></html>

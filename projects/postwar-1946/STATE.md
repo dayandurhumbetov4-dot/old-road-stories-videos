@@ -1,0 +1,23 @@
+# STATE — Old Road Stories
+- Kanal: Old Road Stories (Windsor youtube hesab 144796)
+- Mövzu: Why Every 1946 Car Looked Like a 1942 Car
+- Layihə: projects/postwar-1946
+- Yükləmə: 2026-12-07 12:03 Bakı, private + publish_at 2026-12-07T23:00:00+04:00
+- Başladı: 2026-12-07 00:03 Bakı
+- Quruluş: B — sual ilə başlayan araşdırma ("Why…?", 5 ipucu — CLUE ONE…FIVE, sonda cavab). Əvvəlki ORS stalin-copy = xronoloji PART I–IV → fərqli.
+- Başlıq qəlibi: "Why …" (əvvəlki ORS: "Stalin's Copy: How …")
+- Səs üslubu: A (vacib anlarda musiqi cue-ları). Əvvəlki ORS stalin-copy = davamlı musiqi (B tipli) → fərqli.
+- Uzunluq hədəfi: ~12:45 (1840 söz, 28 abzas)
+- Şərh yerləri: abzas 8 (Detroit-in rasional mərcı, mif vs fakt), 15 (qiymət nəzarəti — bizim qiymət), 21 (Pobeda ironiyası, müqayisə), 26 (nəticə)
+
+- [x] 1 mövzu+araşdırma (sources.md)
+- [x] 2 ssenari (script.txt)
+- [ ] 3 promptlar
+- [ ] 4 şəkillər
+- [ ] 5 yoxlayıcı seçimi (picks.json)
+- [ ] 6 səs
+- [ ] 7 canlı kliplər
+- [ ] 8 render
+- [ ] 9 yekun yoxlama
+- [ ] 10 video+thumbnail repoda
+- [ ] 11 yükləmə
