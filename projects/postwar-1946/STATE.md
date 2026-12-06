@@ -22,3 +22,4 @@
 - [ ] 10 video+thumbnail repoda
 - [ ] 11 yükləmə
 - heartbeat 00:36: raund1 yoxlama 90→67 BAD; raund2 (57 yeni + 10 kəsilmiş + 12 əlavə) yoxlanır; səs hazır (aud/timeline.json 756 s); html klipləri hazır
+- heartbeat 00:55: raund3 yoxlandı → 72 kadr OK; 27 kadr sadə əvəz səhnələrlə raund4-də (prompts_r4.json → img_r4); z02,z05,e03 çıxarıldı; LTX OK: a10,a20,b06,c03,z04; LTX fix (c19,d08,a06) + Wan gözlənilir. QEYD: final render-dən əvvəl clips/i_* sil (müddətlər dəyişib)
