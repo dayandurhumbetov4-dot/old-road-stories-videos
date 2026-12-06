@@ -25,3 +25,4 @@
 - heartbeat 00:55: raund3 yoxlandı → 72 kadr OK; 27 kadr sadə əvəz səhnələrlə raund4-də (prompts_r4.json → img_r4); z02,z05,e03 çıxarıldı; LTX OK: a10,a20,b06,c03,z04; LTX fix (c19,d08,a06) + Wan gözlənilir. QEYD: final render-dən əvvəl clips/i_* sil (müddətlər dəyişib)
 - Musiqi ölçüsü: cue 0s -24.5, 64s -25.0, 186s -25.8, 298s -25.9, 369s -25.3, 463s -26.3, 541s -25.0, 649s -24.9, 712s -24.6 dB; mix orta -13.9 dB; musiqi payı 33%
 - yekun yoxlama 1 (Opus): 6 problem → düzəldildi (FEB 10 kartı, 2 timeline, son kart FRONTLINE→OLD ROAD STORIES, d14 klip kəsildi+kadr kəsildi (izdiham), xəritələr minor); təkrar yoxlama: 0 problem. Render v2 + encode gedir 01:39
+- heartbeat 01:51: encode (HEVC pass) gedir
