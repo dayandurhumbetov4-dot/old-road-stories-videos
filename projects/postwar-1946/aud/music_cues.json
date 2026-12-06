@@ -1,0 +1,50 @@
+[
+{
+"at": 0.0,
+"dur": 30,
+"file": "sfx/m_Investigations.mp3"
+},
+{
+"at": 63.867000000000004,
+"dur": 22,
+"file": "sfx/m_Night_on_the_Docks_-_Sax.mp3",
+"ss": 2
+},
+{
+"at": 185.605,
+"dur": 22,
+"file": "sfx/m_Sneaky_Snitch.mp3"
+},
+{
+"at": 298.045,
+"dur": 24,
+"file": "sfx/m_Hot_Swing.mp3"
+},
+{
+"at": 368.579,
+"dur": 30,
+"file": "sfx/m_Movement_Proposition.mp3"
+},
+{
+"at": 462.547,
+"dur": 28,
+"file": "sfx/m_Rising_Game.mp3"
+},
+{
+"at": 541.179,
+"dur": 25,
+"file": "sfx/m_Ghost_Story.mp3",
+"ss": 3
+},
+{
+"at": 648.805,
+"dur": 25,
+"file": "sfx/m_Wholesome.mp3",
+"ss": 4
+},
+{
+"at": 711.643,
+"dur": 48.22199999999964,
+"file": "sfx/m_Ascending_the_Vale.mp3"
+}
+]
