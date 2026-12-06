@@ -17,8 +17,8 @@
 - [x] 5 yoxlayıcı seçimi (picks.json) — raund 2: 19 kadr×4, 15 seçildi; a01,b09,c03,c13 hamısı BAD → kadrlar çıxarıldı (111 şəkil)
 - [x] 6 səs (aud/timeline.json, 703 s; vo.wav lokal — itərsə tts.py GAP=1.3)
 - [x] 7 canlı kliplər (yekun: c05,c35,d05 ltx; d01 wan; d38 ltx — clips_ok.json; qalanları BAD)
-- [ ] 8 render
-- [ ] 9 yekun yoxlama
+- [x] 8 render (bərpa sessiyası)
+- [x] 9 yekun yoxlama — Opus: 3D vərəqlər + kartlar; 3 kart problemi düzəldildi (h09_2, h10_0, h22_1), təkrar yoxlama 0 problem
 - [ ] 10 video+thumbnail repoda
 - [ ] 11 yükləmə
 - heartbeat 02:51: Modal şəkillər gedir (run 47578350354)
@@ -29,3 +29,4 @@
 - Wan a05,d03,d07 BAD (vid_old/); 3D: c41 → flat. Yeni cəhd: motion_wan_fix.json (c16,d02,d01), motion_ltx_fix.json (d27,b01,d10,d38)
 - bərpa sessiyası işləyir, 2026-12-06 13:07 Bakı (addım 8 render-dən davam)
 - heartbeat 13:19: bərpa — klipler render olundu (vo.wav yenidən yığıldı), assemble gedir
+- Musiqi ölçüsü: cue1 -29.1, cue2 -24.5, cue3 -26.4, cue4 -25.2, cue5 -24.9, cue6 -25.0, cue7 -26.7 dB; miks orta -14.0 dB
