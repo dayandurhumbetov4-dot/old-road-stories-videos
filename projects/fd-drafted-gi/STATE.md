@@ -27,3 +27,4 @@
 - 5 raund 1: 345 namizəd yoxlandı (137 BAD), 96 kadr seçildi (picks.json); 19 kadr raund 2-də (prompts_r2.json → img_r2, _3.._6)
 - LTX yoxlama: OK c05,c35,d05; BAD b06,c07,c29,c36,d19,z04 (atılır). Wan gözlənilir. clips_ok.json
 - Wan a05,d03,d07 BAD (vid_old/); 3D: c41 → flat. Yeni cəhd: motion_wan_fix.json (c16,d02,d01), motion_ltx_fix.json (d27,b01,d10,d38)
+- bərpa sessiyası işləyir, 2026-12-06 13:07 Bakı (addım 8 render-dən davam)
