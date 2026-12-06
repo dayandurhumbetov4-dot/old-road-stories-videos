@@ -15,9 +15,12 @@ items = [it for it in json.load(open(d / pfile)) if not (o / f"{it['name']}.jpg"
 print(f'{len(items)} şəkil lazımdır', flush=True)
 A = open(os.path.expanduser('~/.ors/cf_account')).read().strip(); T = open(os.path.expanduser('~/.ors/cf_ai_token')).read().strip()
 U = f'https://api.cloudflare.com/client/v4/accounts/{A}/ai/run/@cf/black-forest-labs/flux-2-klein-4b'
-stop = {'v': False}; done = []
+import threading
+stop = {'v': False}; done = []; taken = [0]; lk = threading.Lock()
 def cfgen(it):
-    if stop['v'] or len(done) >= cfmax: return None
+    with lk:
+        if stop['v'] or taken[0] >= cfmax: return None
+        taken[0] += 1
     for k in range(3):
         try:
             r = requests.post(U, headers={'Authorization': 'Bearer ' + T}, timeout=180,
