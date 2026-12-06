@@ -1,8 +1,8 @@
 import json,math,os,sys,concurrent.futures as cf
 sys.path.insert(0,'.');import par
 seq=json.load(open('seq.json'))
-FLAT={'c41'}
-HITS={'d03':[0.6,2.4,4.2],'c30':[1.0,3.2],'d02':[1.0,3.0]}
+FLAT={'b04','a05','c19','e13','e03','e09','e17','c06'}
+HITS={'d14':[0.8,2.6,4.4]}
 REG=[None,(0.0,0.12,0.66,0.78),(0.34,0.10,1.0,0.76),None]
 MOV=['push','right','left','pull']
 only=set(sys.argv[1:])
