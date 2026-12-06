@@ -20,10 +20,8 @@ ONE=", only one person"
 IMG={
 # P0 hook
 'z01':f"a young American man in a 1946 double-breasted suit and fedora walking through the open glass doors of a bright 1940s car showroom, polished floor, big windows, seen from behind{IN}",
-'z02':f"{F46}{PARK}, seen from the front in the middle of a bright 1940s car showroom under warm lights, polished checkered floor, big windows behind",
 'z03':f"close view of a young American man in a 1946 suit and fedora frowning in confusion, rubbing his chin, warm showroom lights behind him{IN}{ONE}{NV}",
 'z04':f"{F42}{PARK}, seen from the front on a snowy small-town American street in winter 1942, brick shops behind, dark sky",
-'z05':f"two {OLD} parked side by side with about two meters of space between them, not touching, both seen from the front, identical shapes, one dark blue and one maroon, under a streetlamp at dusk, empty with nobody inside",
 # P1
 'a01':f"a sunny 1946 American main street with several car dealership buildings with big glass windows, a few {OLD} parked along the curb, people in hats walking, seen from far away",
 'a02':"a vast 1943 American war factory hall with long rows of big radial aircraft engines on stands, workers in overalls, overhead cranes, bright lights, no vehicles"+IN,
@@ -120,7 +118,6 @@ IMG={
 'e01':"the same wooden detective desk under a green lamp at night, five old black and white photographs of rounded 1940s cars laid out in a neat row, a magnifying glass on top, no writing anywhere"+IN,
 'e02':"an empty frozen 1942 car assembly line covered with dust and frost, hooks hanging still, cold blue light through high windows, no cars, nobody"+IN,
 # P23
-'e03':"a twin-engine 1940s Lockheed P-38 Lightning fighter plane with twin tail booms flying over white clouds in a blue sky, plain silver plane with no markings, seen from the side",
 'e04':"a 1940s car designer in a white shirt drawing small tail fins on a large side view sketch of a long car, pencil lines only, a small model airplane with twin booms on his desk, lamp light"+IN+ONE+NV,
 'e05':"a long low smooth dark blue late-1940s American sedan with fenders built into its body, parked, seen from the front in front of a small brick dealership at dusk, empty with nobody inside, plain body with no badges",
 # P24
@@ -155,7 +152,7 @@ T=lambda t,s='':('title',t,s)
 M=lambda m:('map',m)
 C=lambda d:('info',d)
 P={
-0:[I('z01'),I('z02'),I('z03'),I('z04'),I('z05')],
+0:[I('z01'),I('c04'),I('z03'),I('z04')],
 1:[I('a01'),I('a02'),I('a03'),T('WHY EVERY 1946 CAR','LOOKED LIKE A 1942 CAR'),I('a04'),I('a05')],
 2:[T('CLUE ONE','THE FROZEN LINE'),I('a06'),S('FEB 10, 1942','THE LAST CIVILIAN FORD','"FOR THE DURATION"'),I('a07'),I('a08')],
 3:[I('a09'),I('a19'),I('a10'),M('rubber'),I('a11')],
@@ -166,7 +163,7 @@ P={
 8:[I('b08'),I('b09'),I('b10'),I('b11'),I('b16')],
 9:[I('b12'),I('b13'),I('b14'),I('b15')],
 10:[T('CLUE THREE','THE FIRST POSTWAR CAR'),I('c01'),I('c02'),I('c03')],
-11:[C({"k":"compare","title":"1942 FORD vs 1946 FORD","left":"1942","right":"1946","rows":[["Body","pre-war","the same"],["Grille","vertical bars","horizontal bars"],["V-8 power","90 hp","100 hp"],["Designed","1940–41","1940–41"]]}),I('c04'),I('c05'),I('c06')],
+11:[C({"k":"compare","title":"1942 FORD vs 1946 FORD","left":"1942","right":"1946","rows":[["Body","pre-war","the same"],["Grille","vertical bars","horizontal bars"],["V-8 power","90 hp","100 hp"],["Designed","1940–41","1940–41"]]}),I('c05'),I('c06')],
 12:[I('c07'),S('75,000','CARS HOPED FOR IN JANUARY 1946','= ALL OF 1945'),I('c08'),I('c09')],
 13:[T('CLUE FOUR','THE STRIKES'),I('c10'),I('c11'),S('113 DAYS','THE GENERAL MOTORS STRIKE','320,000 WORKERS · NOV 1945 – MAR 1946'),I('c12')],
 14:[C({"k":"timeline","title":"THE JAMMED MACHINE","items":[["NOV 1945","GM strike begins"],["JAN 1946","Steel strike"],["MAR 1946","GM strike ends"],["APR 1946","Coal strike"]]}),I('c13'),I('c14'),I('c15')],
@@ -178,7 +175,7 @@ P={
 20:[M('gorky'),I('d12'),I('d13'),I('d14'),I('d15')],
 21:[C({"k":"compare","title":"TWO CARS OF 1946","left":"FORD · USA","right":"POBEDA · USSR","rows":[["Fenders","separate","built into body"],["Shape drawn","1940–41","1943–44"],["Mass production","July 1945","1947"],["Who decided","the buyers","Moscow"]]}),I('d16'),I('d19'),I('d17'),I('d20'),I('d18')],
 22:[T('THE ANSWER','FIVE CLUES · ONE REASON'),I('e01'),I('e15'),C({"k":"timeline","title":"FROM FROZEN TO NEW","items":[["FEB 1942","Car line stops"],["JUL 1945","First postwar Ford"],["APR 1946","New Studebaker"],["JUN 1948","1949 Ford unveiled"]]}),I('e02'),I('e16')],
-23:[I('e03'),I('e04'),I('e05')],
+23:[I('e04'),I('e05')],
 24:[I('e06'),I('e07'),S('1,118,308','1949 FORDS BUILT','THE CAR THAT SAVED THE COMPANY'),I('e08')],
 25:[S('5,000,000','PASSENGER CARS BUILT IN 1949','MORE THAN EVER BEFORE'),I('e09'),I('e17'),I('e10')],
 26:[I('e11'),I('e18'),I('e12'),I('e13')],
