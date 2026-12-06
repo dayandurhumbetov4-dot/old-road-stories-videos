@@ -21,3 +21,7 @@ projects/*/scn/
 projects/*/cand/
 projects/*/cand2/
 projects/*/vframes/
+projects/*/x265.log*
+projects/*/x264*
+projects/*/final*.mp4
+projects/*/scn/
