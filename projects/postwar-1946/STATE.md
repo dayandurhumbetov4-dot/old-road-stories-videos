@@ -12,7 +12,7 @@
 
 - [x] 1 mövzu+araşdırma (sources.md)
 - [x] 2 ssenari (script.txt)
-- [ ] 3 promptlar
+- [x] 3 promptlar (90 kadr × 1)
 - [ ] 4 şəkillər
 - [ ] 5 yoxlayıcı seçimi (picks.json)
 - [ ] 6 səs
