@@ -1,0 +1,12 @@
+[
+ {
+  "name": "a2",
+  "prompt": "Graphic novel comic illustration, full color, muted sepia, olive and rust 1940s palette, bold ink outlines, subtle halftone texture, cinematic lighting, wide 16:9 composition filling the whole image edge to edge with no border, no frame and no margin, historically accurate 1940s vehicles and uniforms, no text, no letters, no numbers, no license plates, no signs, no banners, no flags, no logos. Two friends in plaid jackets driving a 1946 civilian jeep (small open-top utility vehicle with four wheels, pastel green, plain hood with no lettering, vertical-slot grille with two large round headlights, flat fenders, folding windshield, one steering wheel on the left side) on a muddy mountain trail in the 1960s, both seated inside the jeep, autumn forest. Anatomically correct people: every person has exactly one head, two arms and two legs, stands or sits clearly separate from the vehicle and from each other, no merged bodies. Left-hand-drive: the driver sits on the left seat directly behind the steering wheel with both hands on it.",
+  "seed": 1002
+ },
+ {
+  "name": "a3",
+  "prompt": "Graphic novel comic illustration, full color, muted sepia, olive and rust 1940s palette, bold ink outlines, subtle halftone texture, cinematic lighting, wide 16:9 composition filling the whole image edge to edge with no border, no frame and no margin, historically accurate 1940s vehicles and uniforms, no text, no letters, no numbers, no license plates, no signs, no banners, no flags, no logos. a compact WW2 Willys MB jeep (very small short-wheelbase open-top military utility vehicle with four wheels, no roof, no doors, no truck bed, olive drab, plain flat hood with only a single white star and no lettering, narrow vertical-slot steel grille with two round headlights, flat squared fenders, folding flat windshield, one steering wheel on the left side, spare tire mounted on the rear panel) stuck in deep snow, two soldiers each holding one shovel and digging snow away from the wheels, winter forest, breath visible. Anatomically correct people: every person has exactly one head, two arms and two legs, stands or sits clearly separate from the vehicle and from each other, no merged bodies. Left-hand-drive: the driver sits on the left seat directly behind the steering wheel with both hands on it.",
+  "seed": 1003
+ }
+]
