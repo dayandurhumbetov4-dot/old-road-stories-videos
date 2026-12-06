@@ -26,6 +26,21 @@ const CFG={
   labels:[['GERMANY',[11,51],26,'#3b3b36'],['SOVIET UNION',[40,57.5],32,'#7a2a1a'],['MOSCOW',[37.6,56.3],16,'#2c1c10'],['LENINGRAD',[30.3,60.6],16,'#2c1c10'],['KIEV',[30.5,51.6],16,'#2c1c10']],
   dots:[[37.6,55.75],[30.3,59.9],[30.5,50.45]],
   routes:[{c:'#2b2b2b',w:9,t0:0.6,t1:4.2,pts:[[20.5,54.6],[24.1,56.9],[29.5,59.2]]},{c:'#2b2b2b',w:9,t0:0.8,t1:4.6,pts:[[22.5,52.3],[27.6,53.9],[32,54.8],[35.6,55.4]]},{c:'#2b2b2b',w:9,t0:1.0,t1:4.6,pts:[[23.5,50.6],[26.5,50.3],[29.3,50.45]]}]},
+ rubber:{w:'110m',proj:()=>d3.geoNaturalEarth1().rotate([-175,0]).center([0,18]).scale(300).translate([W*0.5,H*0.52]),
+  title:'THE RUBBER IS GONE',sub:'1942 · JAPAN SEIZES SOUTHEAST ASIA',merge:false,hl:{'United States of America':'#c9c3a0',Malaysia:'#8f8f86',Indonesia:'#8f8f86',Thailand:'#8f8f86',Myanmar:'#8f8f86',Vietnam:'#8f8f86',Cambodia:'#8f8f86',Laos:'#8f8f86',Philippines:'#8f8f86',Japan:'#8f8f86'},
+  labels:[['UNITED STATES',[-100,40],22,'#4a4a2a'],['PACIFIC OCEAN',[-160,15],18,'#3e5a6a'],['RUBBER LANDS',[108,-4],18,'#3b3b36'],['JAPAN',[138,38],16,'#3b3b36']],
+  dots:[[102,3],[-118,34]],
+  routes:[{c:'#a3261b',w:5,t0:0.6,t1:4.2,pts:[[102,3],[125,8],[150,15],[180,20],[-150,25],[-118,34]]}]},
+ gorky:{w:'110m',proj:()=>d3.geoNaturalEarth1().rotate([20,0]).center([0,47]).scale(470).translate([W*0.5,H*0.5]),
+  title:'FROM DEARBORN TO THE VOLGA',sub:'THE FORD-BUILT PLANT THAT MADE THE POBEDA · 1946',merge:true,hl:Object.assign({'United States of America':'#c9c3a0'},Object.fromEntries(USSR.filter(x=>!['Lithuania','Latvia','Estonia','Moldova'].includes(x)).map(x=>[x,'#d9b9a6']))),
+  labels:[['UNITED STATES',[-86,35.5],20,'#4a4a2a'],['SOVIET UNION',[50,62],24,'#7a2a1a'],['Dearborn',[-83.2,42.3],18,'#2c1c10',0],['Gorky (GAZ)',[44.0,56.3],18,'#2c1c10',0.9],['ATLANTIC OCEAN',[-40,42],16,'#3e5a6a']],
+  dots:[[-83.2,42.3],[44.0,56.3]],
+  routes:[{c:'#a3261b',w:6,t0:0.6,t1:4.8,pts:[[-83.2,42.3],[-60,50],[-30,56],[0,58],[20,57],[37.6,56.0],[44.0,56.3]]}]},
+ makers:{w:'50m',proj:()=>d3.geoConicConformal().rotate([86,0]).center([0,42]).parallels([38,46]).scale(5200).translate([W*0.5,H*0.55]),
+  title:'WHERE THE NEW SHAPES CAME FROM',sub:'THE GAMBLERS · 1946–1948',hl:{'United States of America':'#e2d3ae',Canada:'#d9cdb8'},
+  labels:[['Detroit · Ford, GM, Chrysler',[-83.05,42.6],19,'#2c1c10',0],['Willow Run · Kaiser-Frazer',[-85.6,41.95],19,'#2c1c10',0],['South Bend · Studebaker',[-86.25,41.45],19,'#2c1c10',0],['Chicago · Tucker',[-87.65,42.15],19,'#2c1c10',0],['CANADA',[-81.5,44.6],22,'#4a4a2a'],['LAKE MICHIGAN',[-87.0,43.6],15,'#3e5a6a']],
+  dots:[[-83.05,42.33],[-83.53,42.24],[-86.25,41.68],[-87.65,41.88]],
+  routes:[]},
 };
 const m=new URLSearchParams(location.search).get('m')||'deal';const cfg=CFG[m];
 document.getElementById('ti').textContent=cfg.title;document.getElementById('su').textContent=cfg.sub;
