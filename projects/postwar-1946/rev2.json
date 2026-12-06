@@ -1,0 +1,397 @@
+[
+ {
+  "file": "img01.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img02.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img03.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img04.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img05.jpg",
+  "verdict": "BAD",
+  "issue": "Pobeda has hood badge and pseudo script lettering on front fender"
+ },
+ {
+  "file": "img06.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img07.jpg",
+  "verdict": "BAD",
+  "issue": "people (3 men) in a scene that should have nobody"
+ },
+ {
+  "file": "img08.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img09.jpg",
+  "verdict": "BAD",
+  "issue": "trucks are fused into rail cars / driving on rails instead of loaded on flatcars; busy street, off-topic"
+ },
+ {
+  "file": "img10.jpg",
+  "verdict": "BAD",
+  "issue": "mid-1950s finned car instead of 1946 Ford; license plate and side lettering with pseudo text"
+ },
+ {
+  "file": "img11.jpg",
+  "verdict": "BAD",
+  "issue": "person visible inside a car on flatcar; pseudo lettering on car sides; cars overlapping/fused on flatcar"
+ },
+ {
+  "file": "img12.jpg",
+  "verdict": "BAD",
+  "issue": "only two jeeps instead of four; enclosed modern-looking trucks with roofs, not open Willys"
+ },
+ {
+  "file": "img13.jpg",
+  "verdict": "BAD",
+  "issue": "complete cars with windshield glass instead of bare bodies; license plate with pseudo text"
+ },
+ {
+  "file": "img14.jpg",
+  "verdict": "BAD",
+  "issue": "model is a 1960s-style GT with pseudo lettering on its fender"
+ },
+ {
+  "file": "img15.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img16.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img17.jpg",
+  "verdict": "BAD",
+  "issue": "cars are complete with wheels, glass and paint, not bare bodies without wheels"
+ },
+ {
+  "file": "img18.jpg",
+  "verdict": "BAD",
+  "issue": "pseudo-text license plates; a person sitting inside the right car"
+ },
+ {
+  "file": "img19.jpg",
+  "verdict": "BAD",
+  "issue": "emblem badges on hood/grille and rear fender"
+ },
+ {
+  "file": "img20.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img21.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img22.jpg",
+  "verdict": "BAD",
+  "issue": "1950s car with script lettering on rear fender and hood emblem"
+ },
+ {
+  "file": "img23.jpg",
+  "verdict": "BAD",
+  "issue": "1950s cars in background with pseudo script lettering on bodies"
+ },
+ {
+  "file": "img24.jpg",
+  "verdict": "BAD",
+  "issue": "modern postwar tanks (not Shermans), side by side rather than a column"
+ },
+ {
+  "file": "img25.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img26.jpg",
+  "verdict": "BAD",
+  "issue": "people standing outside by the cars; two-tone car looks merged from two cars"
+ },
+ {
+  "file": "img27.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img28.jpg",
+  "verdict": "BAD",
+  "issue": "license plate with pseudo text; cars have separate fenders"
+ },
+ {
+  "file": "img29.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img30.jpg",
+  "verdict": "BAD",
+  "issue": "not a P-38: single fuselage with nose propeller plus wing engine, impossible shape"
+ },
+ {
+  "file": "img31.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img32.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img33.jpg",
+  "verdict": "BAD",
+  "issue": "Tucker has only 2 headlights (needs 3); emblem on hood"
+ },
+ {
+  "file": "img34.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img35.jpg",
+  "verdict": "BAD",
+  "issue": "two magnifying glasses (should be one); one photo in color"
+ },
+ {
+  "file": "img36.jpg",
+  "verdict": "BAD",
+  "issue": "hood emblem and side script; separate fenders instead of slab-sided Kaiser"
+ },
+ {
+  "file": "img37.jpg",
+  "verdict": "BAD",
+  "issue": "pseudo lettering on hood side and radiator emblem"
+ },
+ {
+  "file": "img38.jpg",
+  "verdict": "BAD",
+  "issue": "two people in a studio that should be empty"
+ },
+ {
+  "file": "img39.jpg",
+  "verdict": "BAD",
+  "issue": "driver sits right of center (right-hand drive look); hood emblem; 1950-style car"
+ },
+ {
+  "file": "img40.jpg",
+  "verdict": "BAD",
+  "issue": "emblem badge on hood"
+ },
+ {
+  "file": "img41.jpg",
+  "verdict": "BAD",
+  "issue": "hood emblem badge; 1950s car in background"
+ },
+ {
+  "file": "img42.jpg",
+  "verdict": "BAD",
+  "issue": "ghostly human silhouette on right wall in scene that should have nobody"
+ },
+ {
+  "file": "img43.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img44.jpg",
+  "verdict": "BAD",
+  "issue": "two men instead of one; pseudo-text sign 'ROAIN'; a 1960s car in the scene"
+ },
+ {
+  "file": "img45.jpg",
+  "verdict": "BAD",
+  "issue": "cars stand in the middle of the road with no drivers instead of parked at curb"
+ },
+ {
+  "file": "img46.jpg",
+  "verdict": "BAD",
+  "issue": "car front distorted/stretched behind the family (headlight far left beyond grille)"
+ },
+ {
+  "file": "img47.jpg",
+  "verdict": "BAD",
+  "issue": "hood emblem, side script lettering, pseudo-text store sign in background"
+ },
+ {
+  "file": "img48.jpg",
+  "verdict": "BAD",
+  "issue": "mid-1950s car; pseudo-text license plate"
+ },
+ {
+  "file": "img49.jpg",
+  "verdict": "BAD",
+  "issue": "emblem badges on both hoods"
+ },
+ {
+  "file": "img50.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img51.jpg",
+  "verdict": "BAD",
+  "issue": "modern jet-airliner fuselages fused together by a bar; nose emblem"
+ },
+ {
+  "file": "img52.jpg",
+  "verdict": "BAD",
+  "issue": "people visible on the barge in a scene with no people"
+ },
+ {
+  "file": "img53.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img54.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img55.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img56.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img57.jpg",
+  "verdict": "BAD",
+  "issue": "script lettering on left car's fender and emblems on both cars"
+ },
+ {
+  "file": "img58.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img59.jpg",
+  "verdict": "BAD",
+  "issue": "second man present (should be only one); pump has dial; white cap sitting on a pump globe"
+ },
+ {
+  "file": "img60.jpg",
+  "verdict": "BAD",
+  "issue": "emblem badges on hoods; extra cars in background"
+ },
+ {
+  "file": "img61.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img62.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img63.jpg",
+  "verdict": "BAD",
+  "issue": "pseudo-text sign on building at left"
+ },
+ {
+  "file": "img64.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img65.jpg",
+  "verdict": "BAD",
+  "issue": "pedestrians walking on the roadway; town streets rather than a four-lane highway"
+ },
+ {
+  "file": "img66.jpg",
+  "verdict": "BAD",
+  "issue": "license plate on car; working outdoors not inside garage"
+ },
+ {
+  "file": "img67.jpg",
+  "verdict": "BAD",
+  "issue": "driver right of center (right-hand drive look); hood emblem with pseudo text and grille badge"
+ },
+ {
+  "file": "img68.jpg",
+  "verdict": "BAD",
+  "issue": "two identical women instead of a couple; pseudo script on car hood"
+ },
+ {
+  "file": "img69.jpg",
+  "verdict": "BAD",
+  "issue": "thin frame/border visible at image edges"
+ },
+ {
+  "file": "img70.jpg",
+  "verdict": "BAD",
+  "issue": "hood emblem and grille badge, hood ornament"
+ },
+ {
+  "file": "img71.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img72.jpg",
+  "verdict": "BAD",
+  "issue": "emblem badge on hood"
+ },
+ {
+  "file": "img73.jpg",
+  "verdict": "BAD",
+  "issue": "grille is chrome, not painted dark grey; emblem badge on grille"
+ },
+ {
+  "file": "img74.jpg",
+  "verdict": "BAD",
+  "issue": "driver on right side (right-hand drive look); hood emblem and fender script"
+ },
+ {
+  "file": "img75.jpg",
+  "verdict": "BAD",
+  "issue": "tanks are not Shermans and have impossible shapes (extra barrels on turret)"
+ },
+ {
+  "file": "img76.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img77.jpg",
+  "verdict": "BAD",
+  "issue": "trim is chrome not dark painted; emblems on grilles"
+ },
+ {
+  "file": "img78.jpg",
+  "verdict": "OK",
+  "issue": ""
+ },
+ {
+  "file": "img79.jpg",
+  "verdict": "OK",
+  "issue": ""
+ }
+]
