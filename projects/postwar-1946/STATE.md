@@ -27,3 +27,4 @@
 - yekun yoxlama 1 (Opus): 6 problem → düzəldildi (FEB 10 kartı, 2 timeline, son kart FRONTLINE→OLD ROAD STORIES, d14 klip kəsildi+kadr kəsildi (izdiham), xəritələr minor); təkrar yoxlama: 0 problem. Render v2 + encode gedir 01:39
 - heartbeat 01:51: encode (HEVC pass) gedir
 - yükləmə növbəsi: 12:03 Bakı (send_later)
+- HESABAT ÜÇÜN DƏQİQ: 265 şəkil (Cloudflare 90, Modal 175: əlavə 12 + r2 57 + r3 74 + r4 27 + r5 5); 1-ci raund 90-dan 67 BAD (çoxu kapot emblemi, çərçivə, 1950-ci illər maşını); BAD kadrlar yeni seed → sadələşdirilmiş prompt → maşınsız əvəz səhnə ilə əvəzləndi; 9 kadr çıxarıldı (z02 z05 e03 a13 a15 a21 d02 e08 e15). Canlı kliplər 8: LTX z04 a10 a20 b06 c03 c19 d08 + Wan d14 (kəsilmiş). send_later trig_01VcF5XDwdvqDUis3RWBthTg (12:03)
