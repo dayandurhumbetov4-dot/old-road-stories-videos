@@ -20,7 +20,7 @@
 - [x] 8 render (scn/video.mp4 759.8 s, aud/mix.wav; encode gedir)
 - [x] 9 yekun yoxlama (Opus: final_rev1.json 6 problem düzəldildi → təkrar 0 problem; musiqi ölçüsü keçdi)
 - [x] 10 video+thumbnail repoda (videos/OldRoadStories_1946_Looked_Like_1942.mp4 HEVC 93.9 MiB, _h264 ehtiyat; thumbnails/OldRoadStories_1946_Looked_Like_1942.jpg; description_final.txt)
-- [ ] 11 yükləmə
+- [x] 11 yükləmə (https://www.youtube.com/watch?v=bemIAeW_6qc, private, yayım 2026-12-07 23:00 Bakı, HEVC)
 - heartbeat 00:36: raund1 yoxlama 90→67 BAD; raund2 (57 yeni + 10 kəsilmiş + 12 əlavə) yoxlanır; səs hazır (aud/timeline.json 756 s); html klipləri hazır
 - heartbeat 00:55: raund3 yoxlandı → 72 kadr OK; 27 kadr sadə əvəz səhnələrlə raund4-də (prompts_r4.json → img_r4); z02,z05,e03 çıxarıldı; LTX OK: a10,a20,b06,c03,z04; LTX fix (c19,d08,a06) + Wan gözlənilir. QEYD: final render-dən əvvəl clips/i_* sil (müddətlər dəyişib)
 - Musiqi ölçüsü: cue 0s -24.5, 64s -25.0, 186s -25.8, 298s -25.9, 369s -25.3, 463s -26.3, 541s -25.0, 649s -24.9, 712s -24.6 dB; mix orta -13.9 dB; musiqi payı 33%
