@@ -1,0 +1,35 @@
+name: Gündəlik kanal statistikası
+
+on:
+  schedule:
+    - cron: '17 3 * * *'   # hər gün 07:17 Bakı vaxtı
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stats
+  cancel-in-progress: false
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: stats
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q -U yt-dlp
+      - run: python3 stats/snapshot.py
+      - name: Nəticəni repoya yaz
+        run: |
+          git config user.name "stats-bot"
+          git config user.email "stats-bot@users.noreply.github.com"
+          git add stats/channels.csv stats/videos.csv
+          git diff --cached --quiet && exit 0
+          git commit -m "stats: $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 10; done
