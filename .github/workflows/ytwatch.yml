@@ -1,0 +1,21 @@
+name: ytwatch
+on:
+  push:
+    paths: ["requests/ytwatch/*.json"]
+  workflow_dispatch:
+permissions: {contents: write}
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 2}
+      - run: |
+          for f in $(git diff --name-only HEAD~1 HEAD -- requests/ytwatch/ 2>/dev/null); do [ -f "$f" ] && python3 scripts/ytwatch.py "$f"; done
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - run: |
+          git config user.name "github-actions" && git config user.email "actions@github.com"
+          git add analysis && git commit -m "ytwatch result" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
