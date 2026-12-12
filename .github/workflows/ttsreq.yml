@@ -1,0 +1,28 @@
+name: ttsreq
+on:
+  push:
+    paths: ["requests/tts/*.json"]
+permissions: {contents: write}
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 2}
+      - run: sudo apt-get install -y -qq ffmpeg >/dev/null
+      - run: |
+          mkdir -p analysis/tts
+          for f in $(git diff --name-only HEAD~1 HEAD -- requests/tts/); do
+            [ -f "$f" ] || continue; n=$(basename "$f" .json)
+            python3 -c "import json;d=json.load(open('$f'));open('/tmp/t.txt','w').write(d['text']);open('/tmp/s.txt','w').write(d.get('style',''));open('/tmp/v.txt','w').write(d.get('voice','Algenib'))"
+            if [ -s /tmp/s.txt ]; then python3 whatif/pipeline/tts.py /tmp/t.txt "$(cat /tmp/v.txt)" "analysis/tts/$n.wav" "$(cat /tmp/s.txt)" || echo fail > "analysis/tts/$n.fail";
+            else python3 whatif/pipeline/tts.py /tmp/t.txt "$(cat /tmp/v.txt)" "analysis/tts/$n.wav" || echo fail > "analysis/tts/$n.fail"; fi
+          done
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TTS_MODELS: gemini-3.8-flash-tts,gemini-3.1-flash-tts-preview,gemini-2.5-flash-preview-tts
+      - run: |
+          git config user.name "github-actions" && git config user.email "actions@github.com"
+          git add analysis && git commit -m "tts result" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
