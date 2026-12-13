@@ -16,7 +16,8 @@ for _ in range(60):
     if st.get('state') == 'ACTIVE': break
     time.sleep(5)
 out = 'FAILED'
-for m in ('gemini-2.5-pro', 'gemini-2.5-flash', 'gemini-flash-latest'):
+for m in ('gemini-3.8-flash', 'gemini-3.5-flash', 'gemini-flash-latest', 'gemini-3.8-flash', 'gemini-3.5-flash-lite'):
+    time.sleep(3)
     try:
         body = {'contents': [{'parts': [{'file_data': {'file_uri': f['uri'], 'mime_type': 'video/mp4'}}, {'text': spec['prompt']}]}]}
         r = urllib.request.Request(f'{B}/v1beta/models/{m}:generateContent?key={K}', data=json.dumps(body).encode(), headers={'Content-Type': 'application/json'})
