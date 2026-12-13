@@ -218,7 +218,7 @@ def head(ctx, rig, hx, hy):
 def draw(ctx, rig, x, y, scale, upper_only=False):
     b = rig.breath; d = rig.drop
     ctx.save(); ctx.translate(x, y); ctx.scale(scale, scale)
-    hipx, hipy = 0, -250 + d
+    hipx, hipy = 0, -234 + d
     if not upper_only:
         for s in (-1, 1): leg(ctx, rig, s*32, hipy, s)
     ctx.save(); ctx.translate(0, hipy); ctx.rotate(math.radians(rig.lean)); ctx.translate(0, -hipy)
