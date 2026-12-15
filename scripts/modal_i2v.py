@@ -41,13 +41,13 @@ def generate(model, items):
         t = time.time(); img = Image.open(io.BytesIO(it["img"])).convert("RGB")
         g = torch.Generator("cuda").manual_seed(it.get("seed", 7))
         if model == "ltx13":
-            W, H = 768, 448; img = img.resize((W, H))
+            W, H = 448, 768; img = img.resize((W, H))
             fr = pipe(conditions=[LTXVideoCondition(image=img, frame_index=0)], prompt=it["prompt"], negative_prompt=NEG,
                       width=W, height=H, num_frames=121, timesteps=[1000, 993, 987, 981, 975, 909, 725, 0.03],
                       guidance_scale=1.0, decode_timestep=0.05, decode_noise_scale=0.025, image_cond_noise_scale=0.0,
                       generator=g, output_type="pil").frames[0]; fps = 24
         else:
-            W, H = 1280, 704; img = img.resize((W, H))
+            W, H = 704, 1280; img = img.resize((W, H))
             fr = pipe(image=img, prompt=it["prompt"], negative_prompt=NEG, height=H, width=W, num_frames=121,
                       guidance_scale=5.0, num_inference_steps=int(os.environ.get("WAN_STEPS", "20")), generator=g).frames[0]; fps = 24
         f = tempfile.mktemp(suffix=".mp4"); export_to_video(fr, f, fps=fps); out[it["name"]] = open(f, "rb").read()

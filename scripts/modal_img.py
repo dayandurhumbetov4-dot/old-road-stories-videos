@@ -12,7 +12,7 @@ image = (modal.Image.debian_slim(python_version="3.11").apt_install("git")
          .env({"HF_HOME": "/cache/hf", "HF_XET_HIGH_PERFORMANCE": "1"}))
 
 @app.function(image=image, volumes={"/cache": vol}, gpu="L4", timeout=3600)
-def gen(items, W=1280, H=720):
+def gen(items, W=768, H=1344):
     import io, time, torch
     from diffusers import Flux2KleinPipeline
     t0 = time.time()
@@ -20,7 +20,11 @@ def gen(items, W=1280, H=720):
     print(f"loaded {time.time()-t0:.0f}s", flush=True); out = {}
     for it in items:
         t = time.time()
-        img = pipe(prompt=it["prompt"], height=H, width=W, num_inference_steps=4, guidance_scale=1.0,
+        kw = {}
+        if it.get("ref_b"):
+            from PIL import Image
+            kw["image"] = [Image.open(io.BytesIO(b)).convert("RGB") for b in it["ref_b"]]
+        img = pipe(prompt=it["prompt"], **kw, height=H, width=W, num_inference_steps=4, guidance_scale=1.0,
                    generator=torch.Generator("cuda").manual_seed(it.get("seed", 7))).images[0]
         b = io.BytesIO(); img.save(b, "JPEG", quality=93); out[it["name"]] = b.getvalue()
         print(f"{it['name']} {time.time()-t:.1f}s", flush=True)
@@ -62,6 +66,7 @@ def gen_qwen(items, steps=30, fast=False):
 @app.local_entrypoint()
 def main(project: str, prompts: str = "prompts_fix.json", out: str = "img_modal", model: str = "klein", steps: int = 30):
     d = pathlib.Path("projects") / project; items = json.load(open(d / prompts))
+    for it in items: it["ref_b"] = [(d / r).read_bytes() for r in it.get("refs", [])]
     if model in ("qwen", "qwenfast"):
         print(dl_qwen.remote()); res = gen_qwen.remote(items, steps, model == "qwenfast")
     else:
