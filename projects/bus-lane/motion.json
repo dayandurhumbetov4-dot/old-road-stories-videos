@@ -1,0 +1,56 @@
+[
+{
+"name": "a5_1",
+"image": "img1/a5.jpg",
+"prompt": "The motorcycle courier rides forward away from the camera, then steers to the right, crosses the solid white line and enters the empty right bus lane with the word BUS, and keeps riding forward inside the bus lane past the jammed cars. The cars on the left stand still. Realistic video, camera follows smoothly, the painted road lines stay fixed on the asphalt, buildings pass by.",
+"seed": 1
+},
+{
+"name": "a5_2",
+"image": "img1/a5.jpg",
+"prompt": "The motorcycle courier rides forward away from the camera, then steers to the right, crosses the solid white line and enters the empty right bus lane with the word BUS, and keeps riding forward inside the bus lane past the jammed cars. The cars on the left stand still. Realistic video, camera follows smoothly, the painted road lines stay fixed on the asphalt, buildings pass by.",
+"seed": 2
+},
+{
+"name": "a5_3",
+"image": "img1/a5.jpg",
+"prompt": "The motorcycle courier rides forward away from the camera, then steers to the right, crosses the solid white line and enters the empty right bus lane with the word BUS, and keeps riding forward inside the bus lane past the jammed cars. The cars on the left stand still. Realistic video, camera follows smoothly, the painted road lines stay fixed on the asphalt, buildings pass by.",
+"seed": 3
+},
+{
+"name": "a1_1",
+"image": "img1/a1.jpg",
+"prompt": "The motorcycle courier rides forward away from the camera, then steers to the right, crosses the solid white line and enters the empty right bus lane with the word BUS, and keeps riding forward inside the bus lane past the jammed cars. The cars on the left stand still. Realistic video, camera follows smoothly, the painted road lines stay fixed on the asphalt, buildings pass by.",
+"seed": 4
+},
+{
+"name": "b1_1",
+"image": "img1/b1.jpg",
+"prompt": "High traffic camera, static camera. The motorcycle courier rides forward fast along the empty right bus lane, away from the camera, getting smaller toward the horizon. The cars on the left are stuck and move only a little.",
+"seed": 1
+},
+{
+"name": "b2_1",
+"image": "img1/b2.jpg",
+"prompt": "High traffic camera, static camera. The motorcycle courier rides forward fast along the empty right bus lane, away from the camera, getting smaller toward the horizon. The cars on the left are stuck and move only a little.",
+"seed": 2
+},
+{
+"name": "b3_1",
+"image": "img1/b3.jpg",
+"prompt": "High traffic camera, static camera. The motorcycle courier rides forward fast along the empty right bus lane, away from the camera, getting smaller toward the horizon. The cars on the left are stuck and move only a little.",
+"seed": 1
+},
+{
+"name": "c1_1",
+"image": "img1/c1.jpg",
+"prompt": "The red bus drives forward away from the camera freely along the right bus lane, while the cars in the left lanes are stuck in a traffic jam with red brake lights. The bus keeps its shape. Realistic video, camera follows smoothly, the painted road lines stay fixed on the asphalt, buildings pass by.",
+"seed": 1
+},
+{
+"name": "c6_1",
+"image": "img1/c6.jpg",
+"prompt": "The red bus drives forward away from the camera freely along the right bus lane, while the cars in the left lanes are stuck in a traffic jam with red brake lights. The bus keeps its shape. Realistic video, camera follows smoothly, the painted road lines stay fixed on the asphalt, buildings pass by.",
+"seed": 1
+}
+]
