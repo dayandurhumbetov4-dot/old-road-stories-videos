@@ -1,0 +1,24 @@
+name: ttsaz
+on:
+  push:
+    paths: ["requests/tts_az/*.json"]
+permissions: {contents: write}
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 2, sparse-checkout: "scripts\nrequests", sparse-checkout-cone-mode: false}
+      - run: sudo apt-get install -y -qq ffmpeg >/dev/null
+      - run: |
+          for f in $(git diff --name-only HEAD~1 HEAD -- requests/tts_az/); do
+            [ -f "$f" ] || continue; n=$(basename "$f" .json)
+            python3 scripts/tts_az.py "$f" "analysis/tts_az/$n"
+          done
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - run: |
+          git config user.name "github-actions" && git config user.email "actions@github.com"
+          git add analysis && git commit -m "tts_az result" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
