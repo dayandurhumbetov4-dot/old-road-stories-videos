@@ -1,0 +1,28 @@
+analysis/tts_az:
+total 12
+drwxr-xr-x 3 runner runner 4096 Dec 20 05:57 .
+drwxr-xr-x 3 runner runner 4096 Dec 20 05:57 ..
+drwxr-xr-x 2 runner runner 4096 Dec 20 06:06 serbiya12
+
+analysis/tts_az/serbiya12:
+total 19400
+drwxr-xr-x 2 runner runner    4096 Dec 20 06:06 .
+drwxr-xr-x 3 runner runner    4096 Dec 20 06:06 ..
+-rw-r--r-- 1 runner runner    5382 Dec 20 06:06 log.txt
+-rw-r--r-- 1 runner runner     860 Dec 20 06:06 models.json
+-rw-r--r-- 1 runner runner 1290398 Dec 20 05:57 s01.wav
+-rw-r--r-- 1 runner runner 1104638 Dec 20 05:57 s02.wav
+-rw-r--r-- 1 runner runner 1643198 Dec 20 05:58 s03.wav
+-rw-r--r-- 1 runner runner  918398 Dec 20 05:58 s04.wav
+-rw-r--r-- 1 runner runner  997118 Dec 20 05:58 s05.wav
+-rw-r--r-- 1 runner runner  649118 Dec 20 05:58 s06.wav
+-rw-r--r-- 1 runner runner  908318 Dec 20 05:58 s07.wav
+-rw-r--r-- 1 runner runner 1227038 Dec 20 05:59 s08.wav
+-rw-r--r-- 1 runner runner 1090718 Dec 20 06:00 s09.wav
+-rw-r--r-- 1 runner runner 1550558 Dec 20 06:01 s10.wav
+-rw-r--r-- 1 runner runner 1036958 Dec 20 06:02 s11.wav
+-rw-r--r-- 1 runner runner 1033598 Dec 20 06:02 s12.wav
+-rw-r--r-- 1 runner runner 1918238 Dec 20 06:03 s13.wav
+-rw-r--r-- 1 runner runner 1851998 Dec 20 06:04 s14.wav
+-rw-r--r-- 1 runner runner 2020478 Dec 20 06:05 s15.wav
+-rw-r--r-- 1 runner runner  561278 Dec 20 06:06 s16.wav
