@@ -9,16 +9,34 @@ jobs:
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
-        with: {fetch-depth: 2, sparse-checkout: "scripts\nrequests", sparse-checkout-cone-mode: false}
+        with:
+          fetch-depth: 2
+          sparse-checkout: |
+            scripts
+            requests
+            analysis/tts_az
+          sparse-checkout-cone-mode: false
       - run: sudo apt-get install -y -qq ffmpeg >/dev/null
       - run: |
-          for f in $(git diff --name-only HEAD~1 HEAD -- requests/tts_az/); do
+          set -x
+          mkdir -p analysis/tts_az
+          git diff --name-only HEAD~1 HEAD -- requests/tts_az/ | tee /tmp/changed.txt
+          for f in $(cat /tmp/changed.txt); do
             [ -f "$f" ] || continue; n=$(basename "$f" .json)
-            python3 scripts/tts_az.py "$f" "analysis/tts_az/$n"
+            mkdir -p "analysis/tts_az/$n"
+            python3 scripts/tts_az.py "$f" "analysis/tts_az/$n" 2>&1 | tee "analysis/tts_az/$n/log.txt" || true
           done
+          ls -laR analysis/tts_az | tee analysis/tts_az/last_run.txt
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       - run: |
+          set -x
           git config user.name "github-actions" && git config user.email "actions@github.com"
-          git add --sparse analysis && git commit -m "tts_az result" || exit 0
-          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+          git add --sparse -f analysis/tts_az
+          git status --short | head -50
+          git commit -m "tts_az result" || { echo "nothing to commit"; exit 0; }
+          for i in 1 2 3 4; do
+            git push origin HEAD:main && break
+            git fetch --depth=5 origin main && git rebase origin/main || true
+            sleep 5
+          done
