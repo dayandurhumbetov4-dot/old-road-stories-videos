@@ -1,0 +1,6 @@
+2 gemini-3.8-flash-tts
+13 gemini-3.8-flash-tts
+gemini-3.8-flash-tts 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+gemini-3.8-flash-tts 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+15 gemini-3.8-flash-tts
+16 gemini-3.8-flash-tts
