@@ -4,10 +4,11 @@
   python3 musiqi.py siyahi [ÜSLUB]                       hazır trekləri göstərir
   python3 musiqi.py numune KOD[,KOD...] CIXIS.mp4 [--ses SES.wav]
                                                          nömrələnmiş 20 saniyəlik nümunələr (təsdiq üçün)
-  python3 musiqi.py elave VIDEO.mp4 KOD CIXIS.mp4 [--seviyye standart] [--diktor 100]
+  python3 musiqi.py elave VIDEO.mp4 KOD CIXIS.mp4 [--seviyye bir_dis_asagi] [--diktor 100]
                                                          təsdiq olunan treki videoya qoyur
 Səviyyələr: bir_dis_yuxari -16, standart -19, bir_dis_asagi -22, iki_dis_asagi -25 (diktora nisbətən dB).
 --diktor 200: videodakı səs hələ 200% deyilsə yaz. Hazır videoda diktor artıq 200%-dirsə 100 saxla.
+Standart qayda: diktor 200%, musiqi bir_dis_asagi.
 Yoxlama avtomatikdir: danışıq olan hər yarım saniyədə musiqi diktordan ən azı 14 dB aşağıda qalır.
 Lazımdır: ffmpeg, numpy, scipy. Yalnız ffmpeg-in oxuduğu fayllarla işləyir, internet tələb etmir.
 """
@@ -19,7 +20,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 KAT = json.load(open(os.path.join(HERE, 'kataloq.json'), encoding='utf-8'))
 SR = 48000
 SEV = {'bir_dis_yuxari': -16, 'standart': -19, 'bir_dis_asagi': -22, 'iki_dis_asagi': -25}
-MIN_FERQ = 14
+MIN_FERQ = 14    # ümumi səs: musiqi diktordan ən azı bu qədər aşağı
+ZOL_FERQ = 14    # nitqin aydınlıq zolağı (900-4000 Hz): melodiya sözləri örtməsin
 rms = lambda x: float(np.sqrt(np.mean(x.astype(np.float64) ** 2) + 1e-12))
 db = lambda a, b: 20 * np.log10(a / b)
 
@@ -70,6 +72,14 @@ def musiqi(kod, v, seviyye, bas=None):
         q = slice(i * H, (i + 1) * H)
         if act[q].mean() > .4:
             g[i] = min(1, 10 ** ((db(ve, rms(x[q])) - MIN_FERQ) / 20))
+    g = np.minimum(np.minimum(g, np.roll(g, 1)), np.roll(g, -1))
+    x *= np.interp(np.arange(n), np.arange(len(g)) * H + H / 2, g)
+    zol = lambda y: sosfilt(butter(4, [900, 4000], 'bandpass', fs=SR, output='sos'), y)   # aydınlıq zolağı
+    vz, xz = rms(zol(v)[act]) if act.any() else ve, zol(x); g = np.ones(n // H + 2)
+    for i in range(n // H):
+        q = slice(i * H, (i + 1) * H)
+        if act[q].mean() > .4:
+            g[i] = min(1, 10 ** ((db(vz, rms(xz[q])) - ZOL_FERQ) / 20))
     g = np.minimum(np.minimum(g, np.roll(g, 1)), np.roll(g, -1))
     x *= np.interp(np.arange(n), np.arange(len(g)) * H + H / 2, g)
     a = min(int(.4 * SR), n // 4); b = min(int(1.5 * SR), n // 4)
@@ -127,6 +137,6 @@ def siyahi(a):
 if __name__ == '__main__':
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); s = p.add_subparsers(required=True)
     q = s.add_parser('siyahi'); q.add_argument('uslub', nargs='?'); q.set_defaults(f=siyahi)
-    q = s.add_parser('numune'); q.add_argument('kod'); q.add_argument('cixis'); q.add_argument('--ses'); q.add_argument('--guc', type=float, default=0.); q.add_argument('--saniye', type=float, default=20); q.add_argument('--seviyye', choices=SEV, default='standart'); q.set_defaults(f=numune)
-    q = s.add_parser('elave'); q.add_argument('video'); q.add_argument('kod'); q.add_argument('cixis'); q.add_argument('--seviyye', choices=SEV, default='standart'); q.add_argument('--diktor', type=float, default=100); q.set_defaults(f=elave)
+    q = s.add_parser('numune'); q.add_argument('kod'); q.add_argument('cixis'); q.add_argument('--ses'); q.add_argument('--guc', type=float, default=0.); q.add_argument('--saniye', type=float, default=20); q.add_argument('--seviyye', choices=SEV, default='bir_dis_asagi'); q.set_defaults(f=numune)
+    q = s.add_parser('elave'); q.add_argument('video'); q.add_argument('kod'); q.add_argument('cixis'); q.add_argument('--seviyye', choices=SEV, default='bir_dis_asagi'); q.add_argument('--diktor', type=float, default=100); q.set_defaults(f=elave)
     a = p.parse_args(); a.f(a)
