@@ -33,7 +33,12 @@ MP3 `trek/` qovluğuna qoyulur, `kataloq.json`-a eyni quruluşda sətir əlavə 
 Dini videoda yalnız **N** kodları təklif olunur: təbiət səsləri, musiqi aləti yoxdur. Quran ayəsi oxunan yerdə fon səsi qoyulmur, tam sakitlik olur.
 
 ## Həcc və ümrə turu reklamları
-**H** kodları təklif olunur. Kanal sahibinin şərti: **gitara və piano olmaz, fon ərəb ruhlu olsun və musiqi kimi qabarmasın.** H1–H12 ərəb məqamında sözsüz kişi xoru (alət yoxdur), H13–H14 üstəlik yüngül dəf, H15–H19 yalnız təbiət. H1–H14 öz fonumuzdur (`oz_fonlar.py`), müəllif adı tələb etmir. Kəbə, təlbiyə, azan və ayə səslənən yerdə fon kəsilir. Əsas şərt: diktorun izahına mane olmasın, izləyicini narahat etməsin.
+**H** kodları təklif olunur. Kanal sahibinin şərti: **gitara və piano olmaz, fon ərəb ruhlu olsun, parçalar bir-birinə oxşamasın (o, ilk 3 saniyəyə qulaq asır), şablon kimi görünməsin.** H1–H4 ərəb alətləri (ney, kaman, kaman+dəf, orkestr), H5–H9 yalnız təbiət. Ayə, azan, təlbiyə səslənəndə fon kəsilir.
+
+## Yeni fon yaratmaq
+1. `yarat/modal_musiqi.py` (ACE-Step 1.5, MIT; axın `musiqi_modal.yml`, pulsuz Modal limiti). Təsvirdə yalnız istənən alətləri yaz: "no guitar" yazmaq gitaranı artırır.
+2. `yarat/modal_ayir.py` (Demucs; axın `musiqi_ayir.yml`): gitara payını faizlə ölçür və o qatı kəsir.
+3. `yarat/dinle.py`, `yarat/dinle_qrup.py`: Gemini səsə qulaq asır (gitara, kilsə xoru, rəqs havası, ərəb ruhu, ilk 3 saniyələrin müqayisəsi). Ən azı iki model təsdiqləməyən səs kitabxanaya düşmür. Pulsuz limit model başına gündə təxminən 20 sorğudur.
 
 ## Trek seçim qaydası
 Yalnız CC BY və ya CC0. CC BY-NC, CC BY-ND, BY-SA və adi müəllif hüququ olan mahnılar əlavə edilmir: adı yazmaq onlara icazə vermir. Oxunan səs, danışıq, kəskin zərbə və səs sıçrayışı olan treklər götürülmür.
