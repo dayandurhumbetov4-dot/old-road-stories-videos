@@ -33,7 +33,7 @@ MP3 `trek/` qovluğuna qoyulur, `kataloq.json`-a eyni quruluşda sətir əlavə 
 Dini videoda yalnız **N** kodları təklif olunur: təbiət səsləri, musiqi aləti yoxdur. Quran ayəsi oxunan yerdə fon səsi qoyulmur, tam sakitlik olur.
 
 ## Həcc və ümrə turu reklamları
-**H** kodları təklif olunur: sakit, oxusuz musiqilər, H19–H21 tam musiqisiz. Kəbə, təlbiyə, azan və ayə səslənən yerdə fon kəsilir. Əsas şərt: diktorun izahına mane olmasın, izləyicini narahat etməsin.
+**H** kodları təklif olunur. Kanal sahibinin şərti: **gitara və piano olmaz, fon ərəb ruhlu olsun və musiqi kimi qabarmasın.** H1–H12 ərəb məqamında sözsüz kişi xoru (alət yoxdur), H13–H14 üstəlik yüngül dəf, H15–H19 yalnız təbiət. H1–H14 öz fonumuzdur (`oz_fonlar.py`), müəllif adı tələb etmir. Kəbə, təlbiyə, azan və ayə səslənən yerdə fon kəsilir. Əsas şərt: diktorun izahına mane olmasın, izləyicini narahat etməsin.
 
 ## Trek seçim qaydası
 Yalnız CC BY və ya CC0. CC BY-NC, CC BY-ND, BY-SA və adi müəllif hüququ olan mahnılar əlavə edilmir: adı yazmaq onlara icazə vermir. Oxunan səs, danışıq, kəskin zərbə və səs sıçrayışı olan treklər götürülmür.
