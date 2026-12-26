@@ -12,6 +12,9 @@ Videolar üçün hazır fon musiqiləri. Yeni musiqi axtarılmır, həmişə bur
 
 "Standartdan bir diş aşağı" = `--seviyye bir_dis_asagi`. Diktor 200%: hazır videoda artıq 200%-dirsə heç nə yazılmır, deyilsə `--diktor 200`.
 
+## Bütün musiqilərin nümunəsi
+`Musiqi_kitabxanasi_numuneler.mp4` (5:39): 30 trek kodları ilə. Kanal sahibi kodu bu videoya baxıb seçir; yeni trek əlavə olunanda video yenidən yaradılır.
+
 ## Üslublar
 G Sakit gərginlik · A Araşdırma · X Xəbər · D Dramatik xəbər · U Ümidverici · R Ritmli · K Kədərli
 
