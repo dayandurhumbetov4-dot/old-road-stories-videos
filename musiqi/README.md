@@ -17,7 +17,7 @@ Dinləmə səhifəsi (kanal sahibinin Claude hesabında sabitlənib): https://cl
 `Musiqi_kitabxanasi_numuneler.mp4` yalnız ilk 30 treki göstərir.
 
 ## Üslublar
-G Sakit gərginlik · A Araşdırma · X Xəbər · D Dramatik xəbər · U Ümidverici · R Ritmli · K Kədərli · M Məzəli · N Dini izah (musiqisiz)
+G Sakit gərginlik · A Araşdırma · X Xəbər · D Dramatik xəbər · U Ümidverici · R Ritmli · K Kədərli · M Məzəli · H Həcc və Ümrə turları · N Dini izah (musiqisiz)
 
 Tam siyahı: `python3 musiqi.py siyahi` və ya `kataloq.json`.
 
@@ -31,6 +31,9 @@ MP3 `trek/` qovluğuna qoyulur, `kataloq.json`-a eyni quruluşda sətir əlavə 
 
 ## Dini mövzular
 Dini videoda yalnız **N** kodları təklif olunur: təbiət səsləri, musiqi aləti yoxdur. Quran ayəsi oxunan yerdə fon səsi qoyulmur, tam sakitlik olur.
+
+## Həcc və ümrə turu reklamları
+**H** kodları təklif olunur: sakit, oxusuz musiqilər, H19–H21 tam musiqisiz. Kəbə, təlbiyə, azan və ayə səslənən yerdə fon kəsilir. Əsas şərt: diktorun izahına mane olmasın, izləyicini narahat etməsin.
 
 ## Trek seçim qaydası
 Yalnız CC BY və ya CC0. CC BY-NC, CC BY-ND, BY-SA və adi müəllif hüququ olan mahnılar əlavə edilmir: adı yazmaq onlara icazə vermir. Oxunan səs, danışıq, kəskin zərbə və səs sıçrayışı olan treklər götürülmür.
