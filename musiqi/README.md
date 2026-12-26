@@ -17,7 +17,7 @@ Dinləmə səhifəsi (kanal sahibinin Claude hesabında sabitlənib): https://cl
 `Musiqi_kitabxanasi_numuneler.mp4` yalnız ilk 30 treki göstərir.
 
 ## Üslublar
-G Sakit gərginlik · A Araşdırma · X Xəbər · D Dramatik xəbər · U Ümidverici · R Ritmli · K Kədərli · M Məzəli
+G Sakit gərginlik · A Araşdırma · X Xəbər · D Dramatik xəbər · U Ümidverici · R Ritmli · K Kədərli · M Məzəli · N Dini izah (musiqisiz)
 
 Tam siyahı: `python3 musiqi.py siyahi` və ya `kataloq.json`.
 
@@ -29,9 +29,12 @@ git clone --depth 1 --filter=blob:none --sparse https://github.com/dayandurhumbe
 ## Yeni trek əlavə etmək
 MP3 `trek/` qovluğuna qoyulur, `kataloq.json`-a eyni quruluşda sətir əlavə olunur (kod, uslub, ad, fayl, uzunluq, basla, bpm, qeyd, istinad).
 
+## Dini mövzular
+Dini videoda yalnız **N** kodları təklif olunur: təbiət səsləri, musiqi aləti yoxdur. Quran ayəsi oxunan yerdə fon səsi qoyulmur, tam sakitlik olur.
+
 ## Trek seçim qaydası
 Yalnız CC BY və ya CC0. CC BY-NC, CC BY-ND, BY-SA və adi müəllif hüququ olan mahnılar əlavə edilmir: adı yazmaq onlara icazə vermir. Oxunan səs, danışıq, kəskin zərbə və səs sıçrayışı olan treklər götürülmür.
 
 ## Lisenziya
-Hər trekin müəllifi, mənbəyi, lisenziyası və hazır istinad sətri `kataloq.json`-dadır. Müəlliflər: Kevin MacLeod, Chris Zabriskie, Scott Buckley, Lee Rosevere, Jason Shaw (Audionautix), Broke For Free, FreePD. Lisenziyalar: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Dəyişiklik: mono edilib, səs səviyyəsi bərabərləşdirilib, uzun treklər 4:30-da kəsilib.
+Hər trekin müəllifi, mənbəyi, lisenziyası və hazır istinad sətri `kataloq.json`-dadır. Müəlliflər: Kevin MacLeod, Chris Zabriskie, Scott Buckley, Lee Rosevere, Jason Shaw (Audionautix), Broke For Free, FreePD; təbiət səsləri: radio aporee səsyazanları və USC Cinema arxivi (archive.org). Lisenziyalar: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Dəyişiklik: mono edilib, səs səviyyəsi bərabərləşdirilib, uzun treklər 4:30-da kəsilib.
 `numune_ses.mp3` kanalın öz diktor səsidir, yalnız nümunə üçündür.
