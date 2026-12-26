@@ -1,0 +1,193 @@
+[
+{
+"ad": "ney",
+"caption": "solo Arabic ney flute, breathy long notes opening alone, free rhythm taqsim, maqam Hijaz, desert dusk, spacious and spiritual, instrumental, authentic traditional acoustic recording, no guitar, no piano, no synth",
+"bpm": null,
+"key": "D minor",
+"ts": "",
+"seeds": [
+11,
+42
+],
+"sure": 90
+},
+{
+"ad": "qanun",
+"caption": "solo Arabic qanun zither, sparkling tremolo and fast glissando opening, maqam Rast, elegant Hijazi courtyard, warm and bright, instrumental, authentic traditional acoustic recording, no guitar, no piano, no synth",
+"bpm": 84,
+"key": "C major",
+"ts": "4",
+"seeds": [
+11,
+42
+],
+"sure": 90
+},
+{
+"ad": "kaman",
+"caption": "Arabic violin section in unison, Egyptian takht strings with sliding ornaments, maqam Bayati, noble and emotional, starts immediately with strings melody, instrumental, authentic traditional acoustic recording, no guitar, no piano, no synth",
+"bpm": 70,
+"key": "D minor",
+"ts": "4",
+"seeds": [
+11,
+42
+],
+"sure": 90
+},
+{
+"ad": "def",
+"caption": "large Islamic frame drum daf ensemble with jingles, deep hand drum groove opening, dignified Hijazi rhythm, percussion only, celebratory welcoming, instrumental, authentic traditional acoustic recording, no guitar, no piano, no synth",
+"bpm": 92,
+"key": "",
+"ts": "4",
+"seeds": [
+11,
+42
+],
+"sure": 90
+},
+{
+"ad": "rebab",
+"caption": "solo Bedouin rababa bowed one string fiddle, raw nasal desert sound, storytelling, maqam Saba, slow, Arabian desert caravan, instrumental, authentic traditional acoustic recording, no guitar, no piano, no synth",
+"bpm": null,
+"key": "D minor",
+"ts": "",
+"seeds": [
+11,
+42
+],
+"sure": 90
+},
+{
+"ad": "xeliji",
+"caption": "Khaleeji Saudi rhythm with mirwas drums and hand claps, light Gulf percussion with ney flute melody, happy, welcoming travel mood, instrumental, authentic traditional acoustic recording, no guitar, no piano, no synth",
+"bpm": 104,
+"key": "G minor",
+"ts": "4",
+"seeds": [
+11,
+42
+],
+"sure": 90
+},
+{
+"ad": "orkestr",
+"caption": "cinematic Arabic orchestra, sweeping middle eastern strings with ney flute, majestic arrival in Makkah, awe, grand opening swell, maqam Hijaz, instrumental, authentic traditional acoustic recording, no guitar, no piano, no synth",
+"bpm": 66,
+"key": "D minor",
+"ts": "4",
+"seeds": [
+11,
+42
+],
+"sure": 90
+},
+{
+"ad": "qanun_ney",
+"caption": "duet of qanun plucks and ney flute, gentle question and answer, maqam Nahawand, Madinah dawn, peaceful and hopeful, instrumental, authentic traditional acoustic recording, no guitar, no piano, no synth",
+"bpm": 72,
+"key": "C minor",
+"ts": "3",
+"seeds": [
+11,
+42
+],
+"sure": 90
+},
+{
+"ad": "bendir",
+"caption": "slow sufi bendir frame drum heartbeat with low ney drone, night, contemplative, sparse, instrumental, authentic traditional acoustic recording, no guitar, no piano, no synth",
+"bpm": 58,
+"key": "D minor",
+"ts": "4",
+"seeds": [
+11,
+42
+],
+"sure": 90
+},
+{
+"ad": "mizmar",
+"caption": "soft Armenian duduk and Arabic arghul reed duet, warm low woodwind, nostalgic pilgrim memory, very slow, instrumental, authentic traditional acoustic recording, no guitar, no piano, no synth",
+"bpm": 56,
+"key": "G minor",
+"ts": "",
+"seeds": [
+11,
+42
+],
+"sure": 90
+},
+{
+"ad": "riqq",
+"caption": "riqq tambourine and darbuka light brisk groove with qanun riff, modern Arabic advertising, energetic but clean, instrumental, authentic traditional acoustic recording, no guitar, no piano, no synth",
+"bpm": 110,
+"key": "A minor",
+"ts": "4",
+"seeds": [
+11,
+42
+],
+"sure": 90
+},
+{
+"ad": "hicaz_pop",
+"caption": "modern minimal Middle Eastern ambient, soft pulsing darbuka, processed ney phrases, elegant luxury hotel promo in Dubai style, instrumental, authentic traditional acoustic recording, no guitar, no piano, no synth",
+"bpm": 96,
+"key": "E minor",
+"ts": "4",
+"seeds": [
+11,
+42
+],
+"sure": 90
+},
+{
+"ad": "endelus",
+"caption": "Andalusian Moroccan rabab and kamanja ensemble, medieval arab andalusi nuba, stately triple rhythm, instrumental, authentic traditional acoustic recording, no guitar, no piano, no synth",
+"bpm": 88,
+"key": "D minor",
+"ts": "6",
+"seeds": [
+11,
+42
+],
+"sure": 90
+},
+{
+"ad": "kaman_solo",
+"caption": "solo Arabic violin taqsim, crying ornaments, quarter tones, maqam Bayati, intimate and sincere, no accompaniment, instrumental, authentic traditional acoustic recording, no guitar, no piano, no synth",
+"bpm": null,
+"key": "D minor",
+"ts": "",
+"seeds": [
+11,
+42
+],
+"sure": 90
+},
+{
+"ad": "nesid",
+"caption": "Arabic nasheed, warm solo male tenor voice, wordless melismatic vocal \"ah\", maqam Hijaz ornaments, a cappella, large mosque reverb, no instruments, not gregorian, not choir",
+"lyrics": "[Verse]\nآه يا ليل آه\n\n[Chorus]\nآه آه آه",
+"dil": "ar",
+"seeds": [
+11,
+42
+],
+"sure": 90
+},
+{
+"ad": "nesid_def",
+"caption": "Arabic islamic nasheed, group of male voices humming a wordless joyful Hijazi melody with daf frame drum, vocals and duff only, no instruments",
+"lyrics": "[Chorus]\nآه آه آه آه",
+"dil": "ar",
+"bpm": 96,
+"seeds": [
+11,
+42
+],
+"sure": 90
+}
+]

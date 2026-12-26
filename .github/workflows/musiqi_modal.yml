@@ -1,0 +1,24 @@
+name: musiqi-modal
+on:
+  workflow_dispatch:
+    inputs:
+      siyahi: {description: "JSON siyahi", required: true}
+permissions: {contents: write}
+jobs:
+  gen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: musiqi/yarat}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q modal
+      - run: modal run musiqi/yarat/modal_musiqi.py --siyahi "${{ inputs.siyahi }}" --cixis /tmp/out
+        env:
+          MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
+          MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
+      - if: always()
+        run: |
+          mkdir /tmp/b && cd /tmp/b && git init -q && git checkout -q -b musiqi-namized && cp /tmp/out/*.mp3 . && git config user.name "github-actions" && git config user.email "actions@github.com"
+          git add . && git commit -qm "musiqi namizədləri" && git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" musiqi-namized
