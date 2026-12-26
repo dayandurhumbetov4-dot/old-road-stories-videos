@@ -1,0 +1,136 @@
+[
+{
+"ad": "mevval",
+"caption": "solo male Arabic mawwal, a cappella, bright tenor munshid, melismatic ornaments, maqam Hijaz, unaccompanied",
+"lyrics": "[Verse]\nآآآه\n\nآآآه",
+"dil": "ar",
+"seeds": [
+3,
+58,
+91
+],
+"sure": 80
+},
+{
+"ad": "xor_def",
+"caption": "islamic nasheed, vocals and duff only, group of young men, gentle hopeful wordless melody, Gulf nasheed",
+"lyrics": "[Chorus]\nآه آه آه",
+"bpm": 84,
+"dil": "ar",
+"seeds": [
+3,
+58,
+91
+],
+"sure": 80
+},
+{
+"ad": "ahat",
+"caption": "Saudi nasheed ahaat, layered male wordless vocals, vocals only a cappella, positive, airy",
+"lyrics": "[Chorus]\nآه آه آه",
+"bpm": 92,
+"dil": "ar",
+"seeds": [
+3,
+58,
+91
+],
+"sure": 80
+},
+{
+"ad": "daf_tek",
+"caption": "solo daf frame drum, unaccompanied, deep slow strokes, ring jingles shimmer, islamic, percussion only",
+"bpm": 64,
+"key": "",
+"ts": "4",
+"seeds": [
+3,
+58
+],
+"sure": 80
+},
+{
+"ad": "daf_xor",
+"caption": "large group of daf frame drums in unison, powerful processional rhythm, percussion only",
+"bpm": 84,
+"key": "",
+"ts": "4",
+"seeds": [
+3,
+58
+],
+"sure": 80
+},
+{
+"ad": "kawala",
+"caption": "solo Egyptian kawala flute, unaccompanied, low breathy, maqam Bayati taqsim, desert night",
+"bpm": null,
+"key": "G minor",
+"ts": "",
+"seeds": [
+3,
+58
+],
+"sure": 80
+},
+{
+"ad": "rebab2",
+"caption": "solo bedouin rababa, unaccompanied bowed, raw, Najd desert, slow",
+"bpm": null,
+"key": "D minor",
+"ts": "",
+"seeds": [
+3,
+58
+],
+"sure": 80
+},
+{
+"ad": "arqul2",
+"caption": "arghul and mijwiz double reed, continuous drone, Upper Egypt folk, slow",
+"bpm": 56,
+"key": "D minor",
+"ts": "",
+"seeds": [
+3,
+58
+],
+"sure": 80
+},
+{
+"ad": "kaman_daf",
+"caption": "Arabic violin section unison and daf frame drums, Islamic celebration, majestic",
+"bpm": 88,
+"key": "G minor",
+"ts": "4",
+"seeds": [
+3,
+58
+],
+"sure": 80
+},
+{
+"ad": "simli",
+"caption": "Egyptian string orchestra 1960s, unison violins and cellos, dramatic opening phrase, maqam Hijaz",
+"bpm": 72,
+"key": "D minor",
+"ts": "4",
+"seeds": [
+3,
+58
+],
+"sure": 80
+},
+{
+"ad": "ney_daf",
+"caption": "ney flute and daf frame drum duet, sufi, slow, spiritual",
+"bpm": 66,
+"key": "D minor",
+"ts": "4",
+"seeds": [
+3,
+58
+],
+"sure": 80
+}
+]

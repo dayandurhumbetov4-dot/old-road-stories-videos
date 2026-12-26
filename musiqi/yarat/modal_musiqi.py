@@ -1,4 +1,5 @@
 """Fon musiqisi yaradır: ACE-Step 1.5 XL (MIT) Modal GPU-da. modal run musiqi/yarat/modal_musiqi.py --siyahi musiqi/yarat/X.json --cixis out
+DİQQƏT: caption-da "no guitar" yazma, model əksinə gitara qoyur. Yalnız istənən alətləri yaz.
 JSON: [{"ad","caption","bpm","key","ts","seeds":[..],"sure":90,"lyrics":""}]"""
 import json, pathlib, modal
 M = "acestep-v15-xl-sft"
@@ -38,4 +39,10 @@ def yarat(items):
 @app.local_entrypoint()
 def main(siyahi: str, cixis: str = "out"):
     c = pathlib.Path(cixis); c.mkdir(exist_ok=True, parents=True)
-    for n, b in yarat.remote_gen(json.load(open(siyahi))): (c / n).write_bytes(b); print("saxlandi", n, len(b), flush=True)
+    q = [dict(it, seeds=[s]) for it in json.load(open(siyahi)) for s in it["seeds"]]
+    for _ in range(3):          # GPU yarıda alınsa qalanları davam et
+        q = [it for it in q if not (c / f"{it['ad']}_{it['seeds'][0]}.mp3").exists()]
+        if not q: break
+        try:
+            for n, b in yarat.remote_gen(q): (c / n).write_bytes(b); print("saxlandi", n, len(b), flush=True)
+        except Exception as e: print("yenidən:", str(e)[:200], flush=True)
