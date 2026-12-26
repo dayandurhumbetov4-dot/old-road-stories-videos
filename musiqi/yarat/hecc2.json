@@ -1,0 +1,133 @@
+[
+{
+"ad": "celo",
+"caption": "solo Arabic cello, deep dark bowed low notes with quarter-tone slides, maqam Hijaz, opens with one long low cello note, solemn and noble. Traditional Arabic, instrumental, natural acoustic recording. Absolutely no guitar, no lute, no plucked strings, no piano, no synth, no choir.",
+"bpm": 60,
+"key": "D minor",
+"ts": "4",
+"seeds": [
+7,
+23
+],
+"sure": 90
+},
+{
+"ad": "kavala",
+"caption": "Egyptian kawala flute, low husky airy tone, slow Bayati phrase over soft frame drum heartbeat, night in the desert. Traditional Arabic, instrumental, natural acoustic recording. Absolutely no guitar, no lute, no plucked strings, no piano, no synth, no choir.",
+"bpm": 62,
+"key": "G minor",
+"ts": "4",
+"seeds": [
+7,
+23
+],
+"sure": 90
+},
+{
+"ad": "yaylim",
+"caption": "full Egyptian string orchestra playing short staccato bows then soaring unison melody, proud and hopeful, maqam Ajam, travel begins. Traditional Arabic, instrumental, natural acoustic recording. Absolutely no guitar, no lute, no plucked strings, no piano, no synth, no choir.",
+"bpm": 88,
+"key": "C major",
+"ts": "4",
+"seeds": [
+7,
+23
+],
+"sure": 90
+},
+{
+"ad": "daf_asta",
+"caption": "single large daf frame drum, slow majestic strokes with ring shimmer, opens with one deep drum hit, processional, percussion only. Traditional Arabic, instrumental, natural acoustic recording. Absolutely no guitar, no lute, no plucked strings, no piano, no synth, no choir.",
+"bpm": 60,
+"key": "",
+"ts": "4",
+"seeds": [
+7,
+23
+],
+"sure": 90
+},
+{
+"ad": "udu",
+"caption": "udu clay pot drum and soft shakers, warm earthy light groove, caravan walking, airy ney far away. Traditional Arabic, instrumental, natural acoustic recording. Absolutely no guitar, no lute, no plucked strings, no piano, no synth, no choir.",
+"bpm": 84,
+"key": "D minor",
+"ts": "4",
+"seeds": [
+7,
+23
+],
+"sure": 90
+},
+{
+"ad": "kaman_def",
+"caption": "Arabic violins melody with daf frame drums, uplifting islamic celebration, dignified, starts with drum roll of dafs then violins. Traditional Arabic, instrumental, natural acoustic recording. Absolutely no guitar, no lute, no plucked strings, no piano, no synth, no choir.",
+"bpm": 94,
+"key": "G minor",
+"ts": "4",
+"seeds": [
+7,
+23
+],
+"sure": 90
+},
+{
+"ad": "arqul",
+"caption": "double reed mijwiz and arghul drone, rural Egyptian, warm buzzing drone opening, meditative. Traditional Arabic, instrumental, natural acoustic recording. Absolutely no guitar, no lute, no plucked strings, no piano, no synth, no choir.",
+"bpm": 54,
+"key": "D minor",
+"ts": "",
+"seeds": [
+7,
+23
+],
+"sure": 90
+},
+{
+"ad": "kamancha",
+"caption": "kamancheh spike fiddle and ney unison melody, maqam Segah, tender, garden of Madinah, soft. Traditional Arabic, instrumental, natural acoustic recording. Absolutely no guitar, no lute, no plucked strings, no piano, no synth, no choir.",
+"bpm": 66,
+"key": "E minor",
+"ts": "3",
+"seeds": [
+7,
+23
+],
+"sure": 90
+},
+{
+"ad": "mevval",
+"caption": "solo male Arabic mawwal, bright expressive tenor munshid, long wordless \"aah\" with fast melismatic ornaments, maqam Hijaz, a cappella, mosque reverb, no instruments, solo voice only, not choir",
+"lyrics": "[Verse]\nآآآه\n\nآآآه",
+"dil": "ar",
+"seeds": [
+7,
+23
+],
+"sure": 90
+},
+{
+"ad": "xor_def",
+"caption": "islamic nasheed, young men group humming \"mmm\" and \"ooh\" gentle hopeful Arabic melody, soft daf beat, vocals and duff only, modern Gulf nasheed",
+"lyrics": "[Verse]\nاوه اوه اوه",
+"bpm": 80,
+"dil": "ar",
+"seeds": [
+7,
+23
+],
+"sure": 90
+},
+{
+"ad": "heceli",
+"caption": "modern Saudi nasheed background vocals, layered male \"ooh aah\" ahaat, rhythmic vocal percussion, no instruments, airy, positive, travel advertisement",
+"lyrics": "[Verse]\nآه اوه آه اوه",
+"bpm": 92,
+"dil": "ar",
+"seeds": [
+7,
+23
+],
+"sure": 90
+}
+]
