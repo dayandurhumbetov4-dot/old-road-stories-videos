@@ -1,0 +1,21 @@
+name: musiqi-ayir
+on:
+  workflow_dispatch:
+permissions: {contents: write}
+jobs:
+  gen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: musiqi/yarat}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q modal
+      - run: git clone -q --depth 1 -b musiqi-giris https://github.com/${{ github.repository }} /tmp/g && modal run musiqi/yarat/modal_ayir.py --qovluq /tmp/g --cixis /tmp/out
+        env:
+          MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
+          MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
+      - run: |
+          mkdir /tmp/b && cd /tmp/b && git init -q && git checkout -q -b musiqi-namized && cp /tmp/out/* . && git config user.name "github-actions" && git config user.email "actions@github.com"
+          git add . && git commit -qm "ayrılmış qatlar" && git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" musiqi-namized
