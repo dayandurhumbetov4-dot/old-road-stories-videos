@@ -1,0 +1,226 @@
+{
+ "ahat_3.mp3": {
+  "drums": 12.8,
+  "bass": 5.0,
+  "other": 17.1,
+  "vocals": 62.9,
+  "guitar": 2.3,
+  "piano": 0.0
+ },
+ "arqul2_3.mp3": {
+  "drums": 0.0,
+  "bass": 16.0,
+  "other": 76.1,
+  "vocals": 0.0,
+  "guitar": 7.8,
+  "piano": 0.0
+ },
+ "celo_23.mp3": {
+  "drums": 0.0,
+  "bass": 0.0,
+  "other": 18.5,
+  "vocals": 33.6,
+  "guitar": 48.0,
+  "piano": 0.0
+ },
+ "daf_asta_23.mp3": {
+  "drums": 17.8,
+  "bass": 3.1,
+  "other": 68.1,
+  "vocals": 0.0,
+  "guitar": 11.1,
+  "piano": 0.0
+ },
+ "kaman_11.mp3": {
+  "drums": 7.4,
+  "bass": 38.9,
+  "other": 52.5,
+  "vocals": 0.0,
+  "guitar": 1.2,
+  "piano": 0.0
+ },
+ "kaman_42.mp3": {
+  "drums": 0.0,
+  "bass": 19.3,
+  "other": 52.1,
+  "vocals": 0.2,
+  "guitar": 28.4,
+  "piano": 0.0
+ },
+ "kaman_daf_3.mp3": {
+  "drums": 16.3,
+  "bass": 4.4,
+  "other": 79.0,
+  "vocals": 0.1,
+  "guitar": 0.1,
+  "piano": 0.0
+ },
+ "kaman_def_23.mp3": {
+  "drums": 14.2,
+  "bass": 30.0,
+  "other": 55.7,
+  "vocals": 0.0,
+  "guitar": 0.1,
+  "piano": 0.0
+ },
+ "kaman_def_7.mp3": {
+  "drums": 4.3,
+  "bass": 27.7,
+  "other": 60.0,
+  "vocals": 0.0,
+  "guitar": 8.0,
+  "piano": 0.0
+ },
+ "kaman_solo_11.mp3": {
+  "drums": 0.0,
+  "bass": 14.7,
+  "other": 48.8,
+  "vocals": 0.0,
+  "guitar": 36.5,
+  "piano": 0.0
+ },
+ "kaman_solo_42.mp3": {
+  "drums": 0.0,
+  "bass": 20.3,
+  "other": 41.2,
+  "vocals": 4.9,
+  "guitar": 33.5,
+  "piano": 0.0
+ },
+ "kavala_23.mp3": {
+  "drums": 11.4,
+  "bass": 4.9,
+  "other": 15.9,
+  "vocals": 57.6,
+  "guitar": 10.3,
+  "piano": 0.0
+ },
+ "kavala_7.mp3": {
+  "drums": 1.0,
+  "bass": 0.0,
+  "other": 43.6,
+  "vocals": 43.1,
+  "guitar": 12.1,
+  "piano": 0.2
+ },
+ "kawala_3.mp3": {
+  "drums": 0.0,
+  "bass": 12.3,
+  "other": 51.8,
+  "vocals": 35.2,
+  "guitar": 0.5,
+  "piano": 0.2
+ },
+ "mevval_3.mp3": {
+  "drums": 0.0,
+  "bass": 20.8,
+  "other": 4.6,
+  "vocals": 62.7,
+  "guitar": 0.4,
+  "piano": 11.4
+ },
+ "mizmar_11.mp3": {
+  "drums": 12.6,
+  "bass": 34.8,
+  "other": 21.5,
+  "vocals": 0.8,
+  "guitar": 30.3,
+  "piano": 0.0
+ },
+ "mizmar_42.mp3": {
+  "drums": 0.0,
+  "bass": 22.5,
+  "other": 42.5,
+  "vocals": 1.6,
+  "guitar": 33.4,
+  "piano": 0.0
+ },
+ "ney_11.mp3": {
+  "drums": 0.0,
+  "bass": 31.3,
+  "other": 59.4,
+  "vocals": 0.2,
+  "guitar": 8.9,
+  "piano": 0.2
+ },
+ "ney_42.mp3": {
+  "drums": 0.0,
+  "bass": 0.0,
+  "other": 8.8,
+  "vocals": 16.2,
+  "guitar": 75.0,
+  "piano": 0.0
+ },
+ "ney_daf_58.mp3": {
+  "drums": 4.4,
+  "bass": 17.7,
+  "other": 27.1,
+  "vocals": 43.1,
+  "guitar": 7.7,
+  "piano": 0.0
+ },
+ "orkestr_11.mp3": {
+  "drums": 20.6,
+  "bass": 24.2,
+  "other": 37.6,
+  "vocals": 3.1,
+  "guitar": 14.5,
+  "piano": 0.0
+ },
+ "qanun_ney_11.mp3": {
+  "drums": 0.0,
+  "bass": 0.0,
+  "other": 40.6,
+  "vocals": 14.8,
+  "guitar": 44.6,
+  "piano": 0.0
+ },
+ "qanun_ney_42.mp3": {
+  "drums": 0.0,
+  "bass": 1.4,
+  "other": 32.9,
+  "vocals": 30.9,
+  "guitar": 34.8,
+  "piano": 0.0
+ },
+ "rebab_42.mp3": {
+  "drums": 12.5,
+  "bass": 0.0,
+  "other": 64.6,
+  "vocals": 4.9,
+  "guitar": 18.0,
+  "piano": 0.0
+ },
+ "simli_3.mp3": {
+  "drums": 0.0,
+  "bass": 11.6,
+  "other": 86.5,
+  "vocals": 0.0,
+  "guitar": 0.6,
+  "piano": 1.3
+ },
+ "simli_58.mp3": {
+  "drums": 0.0,
+  "bass": 1.5,
+  "other": 97.9,
+  "vocals": 0.0,
+  "guitar": 0.5,
+  "piano": 0.0
+ },
+ "xor_def_3.mp3": {
+  "drums": 7.3,
+  "bass": 16.4,
+  "other": 50.4,
+  "vocals": 19.3,
+  "guitar": 6.7,
+  "piano": 0.0
+ },
+ "xor_def_91.mp3": {
+  "drums": 6.6,
+  "bass": 25.1,
+  "other": 13.0,
+  "vocals": 48.1,
+  "guitar": 7.2,
+  "piano": 0.0
+ }
+}
