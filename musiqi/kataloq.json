@@ -1,0 +1,365 @@
+{
+ "menbe": "incompetech.com, Kevin MacLeod, CC BY 4.0",
+ "uslublar": {
+  "G": {
+   "ad": "Sakit gərginlik",
+   "ne_vaxt": "araşdırma, qanun, cərimə, xəbərdarlıq mövzuları"
+  },
+  "A": {
+   "ad": "Araşdırma",
+   "ne_vaxt": "sənəd, sübut, hesablama, müqayisə"
+  },
+  "X": {
+   "ad": "Xəbər",
+   "ne_vaxt": "günün xəbəri, qısa yenilik, rəqəmlər"
+  },
+  "D": {
+   "ad": "Dramatik xəbər",
+   "ne_vaxt": "ciddi hadisə, böyük gərginlik, həlledici məqam"
+  },
+  "U": {
+   "ad": "Ümidverici",
+   "ne_vaxt": "müsbət xəbər, həll yolu, uğur hekayəsi"
+  },
+  "R": {
+   "ad": "Ritmli",
+   "ne_vaxt": "sürətli Reels, reklam, siyahı videoları"
+  },
+  "K": {
+   "ad": "Kədərli",
+   "ne_vaxt": "itki, haqsızlıq, insan hekayəsi"
+  }
+ },
+ "trekler": [
+  {
+   "kod": "G1",
+   "uslub": "G",
+   "ad": "Stay the Course",
+   "fayl": "G1_Stay_the_Course.mp3",
+   "uzunluq": "4:30",
+   "basla": 0.0,
+   "bpm": "60",
+   "qeyd": "dayanmadan gedən alçaq, qaranlıq fon; elektrik moped videosundakı musiqi",
+   "istinad": "Musiqi: \"Stay the Course\" – Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
+  },
+  {
+   "kod": "G2",
+   "uslub": "G",
+   "ad": "Rising Tide",
+   "fayl": "G2_Rising_Tide.mp3",
+   "uzunluq": "4:30",
+   "basla": 0.0,
+   "bpm": "106",
+   "qeyd": "yavaş-yavaş yüksələn elektron nəbz",
+   "istinad": "Musiqi: \"Rising Tide\" – Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
+  },
+  {
+   "kod": "G3",
+   "uslub": "G",
+   "ad": "I Can Feel it Coming",
+   "fayl": "G3_I_Can_Feel_it_Coming.mp3",
+   "uzunluq": "3:35",
+   "basla": 0.0,
+   "bpm": "94",
+   "qeyd": "gitara və zərblə \"nəsə olacaq\" hissi",
+   "istinad": "Musiqi: \"I Can Feel it Coming\" – Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
+  },
+  {
+   "kod": "G4",
+   "uslub": "G",
+   "ad": "Secrets of the Schoolyard",
+   "fayl": "G4_Secrets_of_the_Schoolyard.mp3",
+   "uzunluq": "2:57",
+   "basla": 0.0,
+   "bpm": "100",
+   "qeyd": "yüngül, sirli və müasir ritm",
+   "istinad": "Musiqi: \"Secrets of the Schoolyard\" – Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
+  },
+  {
+   "kod": "G5",
+   "uslub": "G",
+   "ad": "Ossuary 1 - A Beginning",
+   "fayl": "G5_Ossuary_1_A_Beginning.mp3",
+   "uzunluq": "3:08",
+   "basla": 0.0,
+   "bpm": "54",
+   "qeyd": "çox sakit, uzanan qaranlıq fon, ritm az",
+   "istinad": "Musiqi: \"Ossuary 1 - A Beginning\" – Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
+  },
+  {
+   "kod": "G6",
+   "uslub": "G",
+   "ad": "Thunder Dreams",
+   "fayl": "G6_Thunder_Dreams.mp3",
+   "uzunluq": "3:50",
+   "basla": 4.0,
+   "bpm": null,
+   "qeyd": "ağır, geniş sintez akkordları, bir az ümid qalır",
+   "istinad": "Musiqi: \"Thunder Dreams\" – Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
+  },
+  {
+   "kod": "A1",
+   "uslub": "A",
+   "ad": "Unwritten Return",
+   "fayl": "A1_Unwritten_Return.mp3",
+   "uzunluq": "4:30",
+   "basla": 0.0,
+   "bpm": "80",
+   "qeyd": "piano və sintez, düşündürən sual havası",
+   "istinad": "Musiqi: \"Unwritten Return\" – Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
+  },
+  {
+   "kod": "A2",
+   "uslub": "A",
+   "ad": "Half Mystery",
+   "fayl": "A2_Half_Mystery.mp3",
+   "uzunluq": "4:30",
+   "basla": 0.0,
+   "bpm": "72",
+   "qeyd": "yavaş ritm, sakit maraq",
+   "istinad": "Musiqi: \"Half Mystery\" – Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
+  },
+  {
+   "kod": "A3",
+   "uslub": "A",
+   "ad": "Groove Grove",
+   "fayl": "A3_Groove_Grove.mp3",
+   "uzunluq": "3:25",
+   "basla": 0.0,
+   "bpm": "70",
+   "qeyd": "yumşaq elektrik piano, izah üçün rahat",
+   "istinad": "Musiqi: \"Groove Grove\" – Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
+  },
+  {
+   "kod": "A4",
+   "uslub": "A",
+   "ad": "Unanswered Questions",
+   "fayl": "A4_Unanswered_Questions.mp3",
+   "uzunluq": "2:45",
+   "basla": 0.0,
+   "bpm": "84",
+   "qeyd": "tək simli alət, aydın ritm, \"cavab axtarılır\" hissi",
+   "istinad": "Musiqi: \"Unanswered Questions\" – Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
+  },
+  {
+   "kod": "A5",
+   "uslub": "A",
+   "ad": "Invariance",
+   "fayl": "A5_Invariance.mp3",
+   "uzunluq": "3:36",
+   "basla": 0.0,
+   "bpm": "108",
+   "qeyd": "marimba və zərb, addım-addım irəliləyən",
+   "istinad": "Musiqi: \"Invariance\" – Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
+  },
+  {
+   "kod": "X1",
+   "uslub": "X",
+   "ad": "News Theme",
+   "fayl": "X1_News_Theme.mp3",
+   "uzunluq": "0:27",
+   "basla": 0.0,
+   "bpm": "124",
+   "qeyd": "klassik xəbər studiyası havası",
+   "istinad": "Musiqi: \"News Theme\" – Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
+  },
+  {
+   "kod": "X2",
+   "uslub": "X",
+   "ad": "Industrial Cinematic",
+   "fayl": "X2_Industrial_Cinematic.mp3",
+   "uzunluq": "4:04",
+   "basla": 0.0,
+   "bpm": "110",
+   "qeyd": "sənaye səsli, qətiyyətli ritm",
+   "istinad": "Musiqi: \"Industrial Cinematic\" – Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
+  },
+  {
+   "kod": "X3",
+   "uslub": "X",
+   "ad": "The Complex",
+   "fayl": "X3_The_Complex.mp3",
+   "uzunluq": "4:27",
+   "basla": 0.0,
+   "bpm": "104",
+   "qeyd": "texnoloji gərginlik, sonra böyüyür",
+   "istinad": "Musiqi: \"The Complex\" – Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
+  },
+  {
+   "kod": "X4",
+   "uslub": "X",
+   "ad": "Future Gladiator",
+   "fayl": "X4_Future_Gladiator.mp3",
+   "uzunluq": "3:37",
+   "basla": 0.0,
+   "bpm": "132",
+   "qeyd": "sərt və enerjili, iti xəbər üçün",
+   "istinad": "Musiqi: \"Future Gladiator\" – Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
+  },
+  {
+   "kod": "X5",
+   "uslub": "X",
+   "ad": "Constance",
+   "fayl": "X5_Constance.mp3",
+   "uzunluq": "2:20",
+   "basla": 0.0,
+   "bpm": "83",
+   "qeyd": "aşağı səviyyəli, davamlı gərgin ritm",
+   "istinad": "Musiqi: \"Constance\" – Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
+  },
+  {
+   "kod": "D1",
+   "uslub": "D",
+   "ad": "Oppressive Gloom",
+   "fayl": "D1_Oppressive_Gloom.mp3",
+   "uzunluq": "3:19",
+   "basla": 0.0,
+   "bpm": "58",
+   "qeyd": "ağır simli alətlər, yas yürüşünə yaxın",
+   "istinad": "Musiqi: \"Oppressive Gloom\" – Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
+  },
+  {
+   "kod": "D2",
+   "uslub": "D",
+   "ad": "Controlled Chaos",
+   "fayl": "D2_Controlled_Chaos.mp3",
+   "uzunluq": "4:30",
+   "basla": 0.0,
+   "bpm": "80",
+   "qeyd": "qəribə sintez və kino zərbləri",
+   "istinad": "Musiqi: \"Controlled Chaos\" – Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
+  },
+  {
+   "kod": "D3",
+   "uslub": "D",
+   "ad": "Gloom Horizon",
+   "fayl": "D3_Gloom_Horizon.mp3",
+   "uzunluq": "2:07",
+   "basla": 0.0,
+   "bpm": "100",
+   "qeyd": "simli melodiya, kədərli gərginlik",
+   "istinad": "Musiqi: \"Gloom Horizon\" – Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
+  },
+  {
+   "kod": "D4",
+   "uslub": "D",
+   "ad": "Rising",
+   "fayl": "D4_Rising.mp3",
+   "uzunluq": "2:31",
+   "basla": 2.0,
+   "bpm": "84",
+   "qeyd": "zərb və yüksələn xor, sona doğru güclənir",
+   "istinad": "Musiqi: \"Rising\" – Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
+  },
+  {
+   "kod": "U1",
+   "uslub": "U",
+   "ad": "Inspired",
+   "fayl": "U1_Inspired.mp3",
+   "uzunluq": "4:30",
+   "basla": 0.0,
+   "bpm": "120",
+   "qeyd": "yumşaq nəbz, işıqlı hava",
+   "istinad": "Musiqi: \"Inspired\" – Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
+  },
+  {
+   "kod": "U2",
+   "uslub": "U",
+   "ad": "Perspectives",
+   "fayl": "U2_Perspectives.mp3",
+   "uzunluq": "4:30",
+   "basla": 0.0,
+   "bpm": "59",
+   "qeyd": "geniş, açıq və sakit müsbətlik",
+   "istinad": "Musiqi: \"Perspectives\" – Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
+  },
+  {
+   "kod": "U3",
+   "uslub": "U",
+   "ad": "Long Road Ahead",
+   "fayl": "U3_Long_Road_Ahead.mp3",
+   "uzunluq": "2:26",
+   "basla": 1.0,
+   "bpm": "74",
+   "qeyd": "yol və zəhmət hekayəsi",
+   "istinad": "Musiqi: \"Long Road Ahead\" – Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
+  },
+  {
+   "kod": "U4",
+   "uslub": "U",
+   "ad": "Almost New",
+   "fayl": "U4_Almost_New.mp3",
+   "uzunluq": "3:22",
+   "basla": 0.0,
+   "bpm": "80",
+   "qeyd": "sadə piano, təmiz və xoş",
+   "istinad": "Musiqi: \"Almost New\" – Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
+  },
+  {
+   "kod": "R1",
+   "uslub": "R",
+   "ad": "Brain Dance",
+   "fayl": "R1_Brain_Dance.mp3",
+   "uzunluq": "3:34",
+   "basla": 0.5,
+   "bpm": "124",
+   "qeyd": "sürətli elektron ritm",
+   "istinad": "Musiqi: \"Brain Dance\" – Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
+  },
+  {
+   "kod": "R2",
+   "uslub": "R",
+   "ad": "EDM Detection Mode",
+   "fayl": "R2_EDM_Detection_Mode.mp3",
+   "uzunluq": "4:30",
+   "basla": 0.0,
+   "bpm": "128",
+   "qeyd": "müasir klub ritmi",
+   "istinad": "Musiqi: \"EDM Detection Mode\" – Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
+  },
+  {
+   "kod": "R3",
+   "uslub": "R",
+   "ad": "Beauty Flow",
+   "fayl": "R3_Beauty_Flow.mp3",
+   "uzunluq": "4:30",
+   "basla": 0.0,
+   "bpm": "108",
+   "qeyd": "elektron, axıcı və parlaq",
+   "istinad": "Musiqi: \"Beauty Flow\" – Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
+  },
+  {
+   "kod": "K1",
+   "uslub": "K",
+   "ad": "Heartbreaking",
+   "fayl": "K1_Heartbreaking.mp3",
+   "uzunluq": "1:36",
+   "basla": 0.5,
+   "bpm": "72",
+   "qeyd": "tək piano, açıq kədər",
+   "istinad": "Musiqi: \"Heartbreaking\" – Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
+  },
+  {
+   "kod": "K2",
+   "uslub": "K",
+   "ad": "Reaching Out",
+   "fayl": "K2_Reaching_Out.mp3",
+   "uzunluq": "1:01",
+   "basla": 0.0,
+   "bpm": "109",
+   "qeyd": "sakit kədər, sonda ümid",
+   "istinad": "Musiqi: \"Reaching Out\" – Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
+  },
+  {
+   "kod": "K3",
+   "uslub": "K",
+   "ad": "Man Down",
+   "fayl": "K3_Man_Down.mp3",
+   "uzunluq": "3:18",
+   "basla": 0.0,
+   "bpm": "53",
+   "qeyd": "elektrik piano və simlilər, ağır ayrılıq",
+   "istinad": "Musiqi: \"Man Down\" – Kevin MacLeod (incompetech.com), CC BY 4.0: creativecommons.org/licenses/by/4.0"
+  }
+ ]
+}
