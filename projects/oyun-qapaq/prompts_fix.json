@@ -1,0 +1,66 @@
+[
+ {
+  "name": "med_7",
+  "prompt": "Transform this 3D game render into a real photograph, photorealistic, shot on a full-frame camera, 24mm lens, natural detail, real materials. Keep exactly the same composition, architecture, proportions and camera angle. The Prophet's Mosque in Madinah at sunset: the smooth green dome on its low white drum with a small golden crescent finial, tall ornate stone minaret behind it, red sandstone facade with arched windows, wide polished white marble courtyard with dark stripes and soft reflections. A man in a clean white thobe and white kufi cap in the foreground seen from behind, looking at the dome; pilgrims walking in the distance. Warm golden hour light, soft real clouds, atmospheric haze, real skin, real fabric. No text, no watermark.",
+  "seed": 7,
+  "ref": "med.jpg",
+  "w": 896,
+  "h": 1664
+ },
+ {
+  "name": "med_21",
+  "prompt": "Transform this 3D game render into a real photograph, photorealistic, shot on a full-frame camera, 24mm lens, natural detail, real materials. Keep exactly the same composition, architecture, proportions and camera angle. The Prophet's Mosque in Madinah at sunset: the smooth green dome on its low white drum with a small golden crescent finial, tall ornate stone minaret behind it, red sandstone facade with arched windows, wide polished white marble courtyard with dark stripes and soft reflections. A man in a clean white thobe and white kufi cap in the foreground seen from behind, looking at the dome; pilgrims walking in the distance. Warm golden hour light, soft real clouds, atmospheric haze, real skin, real fabric. No text, no watermark.",
+  "seed": 21,
+  "ref": "med.jpg",
+  "w": 896,
+  "h": 1664
+ },
+ {
+  "name": "med_42",
+  "prompt": "Transform this 3D game render into a real photograph, photorealistic, shot on a full-frame camera, 24mm lens, natural detail, real materials. Keep exactly the same composition, architecture, proportions and camera angle. The Prophet's Mosque in Madinah at sunset: the smooth green dome on its low white drum with a small golden crescent finial, tall ornate stone minaret behind it, red sandstone facade with arched windows, wide polished white marble courtyard with dark stripes and soft reflections. A man in a clean white thobe and white kufi cap in the foreground seen from behind, looking at the dome; pilgrims walking in the distance. Warm golden hour light, soft real clouds, atmospheric haze, real skin, real fabric. No text, no watermark.",
+  "seed": 42,
+  "ref": "med.jpg",
+  "w": 896,
+  "h": 1664
+ },
+ {
+  "name": "med_77",
+  "prompt": "Transform this 3D game render into a real photograph, photorealistic, shot on a full-frame camera, 24mm lens, natural detail, real materials. Keep exactly the same composition, architecture, proportions and camera angle. The Prophet's Mosque in Madinah at sunset: the smooth green dome on its low white drum with a small golden crescent finial, tall ornate stone minaret behind it, red sandstone facade with arched windows, wide polished white marble courtyard with dark stripes and soft reflections. A man in a clean white thobe and white kufi cap in the foreground seen from behind, looking at the dome; pilgrims walking in the distance. Warm golden hour light, soft real clouds, atmospheric haze, real skin, real fabric. No text, no watermark.",
+  "seed": 77,
+  "ref": "med.jpg",
+  "w": 896,
+  "h": 1664
+ },
+ {
+  "name": "mek_7",
+  "prompt": "Transform this 3D game render into a real photograph, photorealistic, shot on a full-frame camera, 24mm lens, natural detail, real materials. Keep exactly the same composition, architecture, proportions and camera angle. The Grand Mosque in Makkah at night: the black cube-shaped Kaaba covered in black silk cloth with one gold embroidered band, crowds of pilgrims walking around it on wet-looking white marble, the arcades behind lit warm, the tall clock tower with a green glowing clock face and the hotel towers rising behind, dark blue night sky. In the foreground men seen from behind wearing two pieces of plain white cloth ihram, right shoulder bare. Floodlights, realistic people, real skin and fabric, cinematic. No text, no watermark.",
+  "seed": 7,
+  "ref": "mek.jpg",
+  "w": 896,
+  "h": 1664
+ },
+ {
+  "name": "mek_21",
+  "prompt": "Transform this 3D game render into a real photograph, photorealistic, shot on a full-frame camera, 24mm lens, natural detail, real materials. Keep exactly the same composition, architecture, proportions and camera angle. The Grand Mosque in Makkah at night: the black cube-shaped Kaaba covered in black silk cloth with one gold embroidered band, crowds of pilgrims walking around it on wet-looking white marble, the arcades behind lit warm, the tall clock tower with a green glowing clock face and the hotel towers rising behind, dark blue night sky. In the foreground men seen from behind wearing two pieces of plain white cloth ihram, right shoulder bare. Floodlights, realistic people, real skin and fabric, cinematic. No text, no watermark.",
+  "seed": 21,
+  "ref": "mek.jpg",
+  "w": 896,
+  "h": 1664
+ },
+ {
+  "name": "mek_42",
+  "prompt": "Transform this 3D game render into a real photograph, photorealistic, shot on a full-frame camera, 24mm lens, natural detail, real materials. Keep exactly the same composition, architecture, proportions and camera angle. The Grand Mosque in Makkah at night: the black cube-shaped Kaaba covered in black silk cloth with one gold embroidered band, crowds of pilgrims walking around it on wet-looking white marble, the arcades behind lit warm, the tall clock tower with a green glowing clock face and the hotel towers rising behind, dark blue night sky. In the foreground men seen from behind wearing two pieces of plain white cloth ihram, right shoulder bare. Floodlights, realistic people, real skin and fabric, cinematic. No text, no watermark.",
+  "seed": 42,
+  "ref": "mek.jpg",
+  "w": 896,
+  "h": 1664
+ },
+ {
+  "name": "mek_77",
+  "prompt": "Transform this 3D game render into a real photograph, photorealistic, shot on a full-frame camera, 24mm lens, natural detail, real materials. Keep exactly the same composition, architecture, proportions and camera angle. The Grand Mosque in Makkah at night: the black cube-shaped Kaaba covered in black silk cloth with one gold embroidered band, crowds of pilgrims walking around it on wet-looking white marble, the arcades behind lit warm, the tall clock tower with a green glowing clock face and the hotel towers rising behind, dark blue night sky. In the foreground men seen from behind wearing two pieces of plain white cloth ihram, right shoulder bare. Floodlights, realistic people, real skin and fabric, cinematic. No text, no watermark.",
+  "seed": 77,
+  "ref": "mek.jpg",
+  "w": 896,
+  "h": 1664
+ }
+]
